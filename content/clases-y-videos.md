@@ -1,7 +1,7 @@
 ---
 title: "Clases grabadas y videos"
 corto: "Clases grabadas"
-subtitle: "Cuarenta grabaciones de la cátedra y los videos de 2026, por tema y con el minuto"
+subtitle: "Cuarenta y una grabaciones de la cátedra y los videos de 2026, por tema y con el minuto"
 ---
 
 > [!IMPORTANT] No hace falta verlas todas
@@ -9,6 +9,7 @@ subtitle: "Cuarenta grabaciones de la cátedra y los videos de 2026, por tema y 
 >
 > - Las de **2024** son las más nuevas: cinco grabaciones, sin subtítulos.
 > - Las de **2021** son treinta y cinco, con subtítulos automáticos en español.
+- Hay una de **2020**, corta, sobre cómo dibujar una lista en una secuencia.
 > - Si una clase dice otra cosa que este sitio, vale lo más nuevo. Mirá [qué cambió](clases-y-videos.md#que-cambio-desde-entonces).
 
 Los enlaces abren la grabación en el minuto que dicen. Si alguna de 2024 arranca desde el principio, corré la barra.
@@ -19,6 +20,7 @@ Los enlaces abren la grabación en el minuto que dicen. Si alguna de 2024 arranc
 |:---|:---|:---|
 | **Préstamo y devolución de un libro**, corregidos paso a paso | Es la corrección más nueva que hay de un caso de uso completo: tarjetas, clases y secuencia | [2024, 0:00](https://drive.google.com/file/d/1hQoKF6m7GaGaishG23zCrOaXUKfO64eu/view), 74 minutos |
 | **Sacar turno**, corregido renglón por renglón | En la clase avisan que es un escenario de **final** | [2021, 0:51](https://youtu.be/SeY9VTw-S-A?t=3060), 45 minutos |
+| **Buscar en una lista**, con el diagrama de secuencia armado paso a paso | La secuencia es lo que más vale del práctico, y casi todas recorren una lista | [2020, 0:00](https://youtu.be/ZjrKSGgusFA), 24 minutos |
 | **Los principios GRASP**, uno por uno | Se preguntan en el oral, y justifican el controlador del práctico | [2024, 0:12](https://drive.google.com/file/d/14-Fjr7Dup13v2iXJk_t7vTsPIF95U2SV/view?t=12m0s), 90 minutos |
 | **Los nueve pasos** y el ejemplo «Evaluar docente» | Es la pregunta favorita del oral, aplicada | [2021, 0:06](https://youtu.be/_YZoDxlGHg4?t=360), media hora |
 | **El Proceso Unificado**, en dos clases | El otro tema favorito del oral | [2021, 0:04](https://youtu.be/lH8YoRTEQtk?t=240) y [2021, 0:17](https://youtu.be/wbaKLDWpsxw?t=1020) |
@@ -105,6 +107,8 @@ Los enlaces abren la grabación en el minuto que dicen. Si alguna de 2024 arranc
 | [`«include»` y `«extend»`](teoria/3.2b-casos-de-uso-e-interaccion.md#relaciones-entre-casos-de-uso) | [2021, 1:06](https://youtu.be/gJLv-1CFCZI?t=3960) |
 | [Colaboración](teoria/3.2b-casos-de-uso-e-interaccion.md#colaboracion) | [2021, 1:23](https://youtu.be/gJLv-1CFCZI?t=4980) y [2021, 0:03](https://youtu.be/dg2zla5SoEc?t=180) |
 | [Secuencia](teoria/3.2b-casos-de-uso-e-interaccion.md#diagrama-de-secuencia): línea de vida y mensajes | [2021, 0:32](https://youtu.be/CkVok80eA58?t=1920) |
+| [Recorrer una lista](guias/3-secuencias.md) sin multiobjeto: el selector `LTE[e]` | [2020, 3:00](https://youtu.be/ZjrKSGgusFA?t=180) y [2020, 8:31](https://youtu.be/ZjrKSGgusFA?t=511) |
+| Guardar los que coinciden: `create`, `opt` y `LEE[*]` | [2020, 16:00](https://youtu.be/ZjrKSGgusFA?t=960) y [2020, 21:00](https://youtu.be/ZjrKSGgusFA?t=1260) |
 | Secuencia: selector, `loop` y `break` | [2021, 1:17](https://youtu.be/CkVok80eA58?t=4620) y [2021, 1:31](https://youtu.be/CkVok80eA58?t=5460) |
 | [Diagrama de comunicación](teoria/3.2b-casos-de-uso-e-interaccion.md#diagrama-de-comunicacion) | [2021, 1:36](https://youtu.be/gJLv-1CFCZI?t=5760) |
 
@@ -264,6 +268,12 @@ Si una clase dibuja algo distinto de lo que ves acá, buscalo en [Discrepancias]
 | [3 de noviembre](https://youtu.be/xt0eSyyyKDg) | 2 h 1 min | Acoplamiento y niveles de cohesión |
 | [10 de noviembre](https://youtu.be/AL25VmtZc0c) | 2 h 12 min | Ejercicios de cohesión y consultas para el segundo parcial |
 
+### La de 2020
+
+| Fecha | Duración | Temas |
+|:---|:---|:---|
+| [26 de mayo, complementaria](https://youtu.be/ZjrKSGgusFA) | 24 min | Buscar un empleado por DNI y buscar varios por apellido: `loop`, selector, `create` y `opt` |
+
 También podés abrir la [lista de reproducción de 2021](https://www.youtube.com/playlist?list=PLMA8cTcxG_6oQsAb12q1uhsQVBYvaEDnl) o la [carpeta de 2024](https://drive.google.com/drive/folders/1OTVFi1A2TyW91GKxrC2gXkDPgto_TDOp).
 
-*Fuentes: grabaciones de las clases de 2021 y de 2024 de la cátedra, leídas por sus subtítulos o transcriptas; videos y bibliografía de las clases 04, 05, 15, 19 a 21, 25, 27 y 28 del Moodle 2026.*
+*Fuentes: grabaciones de las clases de 2020, 2021 y 2024 de la cátedra, leídas por sus subtítulos o transcriptas; videos y bibliografía de las clases 04, 05, 15, 19 a 21, 25, 27 y 28 del Moodle 2026.*

@@ -14,21 +14,21 @@ subtitle: "De dónde sale, cuánto podés confiar y cómo corregirlo"
 | Fuente | Para qué se usó |
 |:---|:---|
 | **Material de la cátedra** (Moodle 2026) | Programa, diapositivas, guías, cuestionarios con su clave y simulaciones. Los archivos están en [Material original](material-original.md) |
-| **Clases grabadas** (35 de 2021 y 5 de 2024) | Los acuerdos del práctico y qué piden en el oral. Están por tema y con el minuto en [Clases grabadas](clases-y-videos.md) |
-| **Guías y apuntes de años anteriores** (2007 a 2025), con un pizarrón de repaso de 2024-2025 que tiene fotos de las diapositivas | Los ejercicios que ya no están en las guías de 2026, y para comparar la teoría |
-| **Apuntes de Deni** | La base de la teoría. Aprobó este final en el verano de 2026 y dejó también los relatos del oral |
+| **Clases grabadas** (una de 2020, 35 de 2021 y 5 de 2024) | Los acuerdos del práctico y qué piden en el oral. Están por tema y con el minuto en [Clases grabadas](clases-y-videos.md) |
+| **Guías y apuntes de años anteriores** (2007 a 2025), con una [pizarra de repaso](originales.md#la-pizarra-de-repaso) de 2024-2025 que tiene fotos de las diapositivas | Los ejercicios que ya no están en las guías de 2026, y para comparar la teoría |
+| **Apuntes de Deni** | La base de la teoría. Aprobó este final en el verano de 2026 y dejó también los relatos del oral. Están [completos](originales.md#los-apuntes-de-deni), y cada cita abre la hoja exacta |
 | **Bibliografía del programa** | Para comprobar cada tema: Rumbaugh, Larman, Jacobson, Gamma, Bass, Sommerville, Pressman y Galitz, y la norma oficial de UML 2.5.1 |
-| **Exámenes que guardan los estudiantes** | Finales, parciales y cuestionarios de 2002 a 2024, muchos en fotos |
+| **Exámenes que guardan los estudiantes** | Finales, parciales y cuestionarios de 2002 a 2024, muchos en fotos. Los archivos están en [Originales](originales.md) |
 
 Cuando dos fuentes no coinciden, manda la **cátedra**, y entre dos materiales suyos, **el más nuevo**. Después van la bibliografía y los apuntes. Los casos están en [Discrepancias](discrepancias.md), con qué conviene contestar.
 
 ## Qué hay
 
-**Todos los exámenes** que aparecieron: nueve finales y once parciales prácticos resueltos, dieciocho exámenes de teoría, quince relatos del oral y los finales de programas anteriores. Los que preguntan temas que ya no se dan también están, con el aviso.
+**Todos los exámenes** que aparecieron: nueve finales y once parciales prácticos resueltos, diecinueve exámenes de teoría, quince relatos del oral y los finales de programas anteriores. Los que preguntan temas que ya no se dan también están, con el aviso.
 
 **Todos los ejercicios de las guías** de trabajos prácticos de 2026, las dos guías de estudio, los extra que se dieron en clase y los de años anteriores que siguen sirviendo. Están resueltos uno por uno.
 
-**Los originales de la cátedra**, para bajar y resolver sin mirar, con la bibliografía de cada clase. Y **las clases grabadas**, con el minuto de cada tema.
+**Los originales**: [los de la cátedra](material-original.md), con la bibliografía de cada clase, y [los exámenes, las entregas corregidas y los apuntes](originales.md) de otros años. Y **las clases grabadas**, con el minuto de cada tema.
 
 ### Los que faltan
 

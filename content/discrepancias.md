@@ -6,7 +6,7 @@ subtitle: "Dónde los apuntes, los cuestionarios y los libros no coinciden"
 > [!IMPORTANT] Cómo se decidió qué es «la verdad»
 > 1. **Primero, la cátedra**, que es quien toma el examen: diapositivas, guías, clases y las respuestas correctas de los cuestionarios. Entre dos materiales suyos, vale **el más nuevo**: 2026, después 2025, después 2024.
 > 2. **Después, la bibliografía** del programa: Rumbaugh y la especificación de UML, Larman, Jacobson, Gamma, Bass, Sommerville, Pressman. Decide cuando la cátedra no lo dice o se contradice.
-> 3. **Después, los apuntes de Deni**, que son la base de casi todo y en general están bien.
+> 3. **Después, [los apuntes de Deni](originales.md#los-apuntes-de-deni)**, que son la base de casi todo y en general están bien.
 >
 > Cuando no coinciden, acá está **qué dice cada uno** y **qué te conviene contestar**.
 
@@ -28,7 +28,7 @@ subtitle: "Dónde los apuntes, los cuestionarios y los libros no coinciden"
 ### ¿Cohesión «secuencial» o «de información»?
 
 - **Cátedra** (guía 10, apunte de diseño estructurado y segundo parcial de 2021): entre la de comunicación y la funcional va la **secuencial**: lo que sale de una parte entra en la otra.
-- **Apuntes de Deni:** en ese lugar ponen la **de información**, que es de otra clasificación.
+- **[Apuntes de Deni](../material/deni/3.3-solid-y-grasp.pdf#page=14):** en ese lugar ponen la **de información**, que es de otra clasificación.
 - **Qué contestar:** secuencial. En un oral pidieron esa, la de comunicación y la funcional, con detalle.
 
 ### ¿El controlador lleva una línea a la clase principal?
@@ -39,7 +39,7 @@ subtitle: "Dónde los apuntes, los cuestionarios y los libros no coinciden"
 
 ### Cohesión y acoplamiento, dados vuelta
 
-- **Apuntes de Deni** (3.3, p. 15): «bajo acoplamiento implica baja cohesión» y «la cohesión es entre clases».
+- **Apuntes de Deni** ([3.3, p. 15](../material/deni/3.3-solid-y-grasp.pdf#page=15)): «bajo acoplamiento implica baja cohesión» y «la cohesión es entre clases».
 - **Larman** (c. 17): suelen ir juntos **alta** cohesión y **bajo** acoplamiento. La **cohesión** es **dentro** de una clase; el **acoplamiento**, **entre** clases.
 - **Qué contestar:** lo de Larman.
 

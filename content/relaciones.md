@@ -127,4 +127,4 @@ Cuidado: un cuestionario de 2024 dio por correcta la versión contraria. Está e
 
 *Seguí en: [calidad y seguridad](teoria/7-calidad-y-seguridad.md).*
 
-*Fuentes: relatos del oral en los apuntes de Deni, p. 1-2; Larman c. 17 y 25 (relación entre GRASP y GoF); Gamma et al.; Jacobson c. 1, 3, 4, 8 y 9; Bass c. 11 y 13.*
+*Fuentes: relatos del oral en [los apuntes de Deni](../material/deni/presentacion.pdf), p. 1-2; Larman c. 17 y 25 (relación entre GRASP y GoF); Gamma et al.; Jacobson c. 1, 3, 4, 8 y 9; Bass c. 11 y 13.*

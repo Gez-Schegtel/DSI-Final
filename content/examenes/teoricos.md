@@ -1,7 +1,7 @@
 ---
 title: "Exámenes de teoría"
 corto: "Cuestionarios"
-subtitle: "Dieciocho, de 2015 a 2026: cómo puntúan, qué se repite y qué claves están mal"
+subtitle: "Diecinueve, de 2015 a 2026: cómo puntúan, qué se repite y qué claves están mal"
 ---
 
 > [!IMPORTANT] Antes de rendir uno
@@ -43,7 +43,7 @@ Hubo dos excepciones en 2026: una pregunta descontó el 40 % y otra no descontó
 > - **Si no sabés nada**, marcá una igual: en blanco y mal valen lo mismo, cero.
 > - **Si ya marcaste una segura**, agregá otra solo si estás bastante más seguro que no. Con dos correctas, ganás media pregunta o perdés media. Con tres o cuatro, ganás menos de lo que podés perder.
 
-## Los dieciocho
+## Los diecinueve
 
 | Examen | Cuándo | Preguntas | De quién es la clave |
 |:---|:---|:---|:---|
@@ -56,6 +56,7 @@ Hubo dos excepciones en 2026: una pregunta descontó el 40 % y otra no descontó
 | [Repaso para el recuperatorio](#examen-rr-2023) | 2023 | 12 | Estudiantes |
 | [Primer parcial](#examen-t1-2023) | 14 de junio de 2023 | 18 | Propia |
 | [Segundo parcial](#examen-t2-2021) | 1 de diciembre de 2021 | 20 | Cátedra |
+| [Primer parcial](#examen-t1-2021) | 7 de julio de 2021 | 20 | Cátedra |
 | [Segundo parcial](#examen-t2-2020) | Noviembre de 2020 | 10 de 20 | Propia |
 | [Segundo parcial](#examen-t2-2015) | 2015 | 10 | Cátedra |
 | [Preguntas sueltas de un parcial](#examen-t-suelto) | Sin fecha | 4 de 18 | Propia |
@@ -69,6 +70,8 @@ Hubo dos excepciones en 2026: una pregunta descontó el 40 % y otra no descontó
 - **Cátedra:** es la respuesta que Moodle o quien corrigió dio por buena.
 - **Estudiantes:** la hoja ya venía contestada por alguien que estudiaba. Cada respuesta se revisó contra la bibliografía.
 - **Propia:** no había ninguna respuesta. Se contestó con la bibliografía, y la fuente está en cada pregunta.
+
+**Los originales**, para verlos como se tomaron: [primer parcial 2024](../../material/examenes/teoria-1p-2024.pdf), [primero](../../material/examenes/teoria-1p-2021.pdf) y [segundo de 2021](../../material/examenes/teoria-2p-2021.pdf), [segundo de 2020](../../material/examenes/teoria-2p-2020.pdf) y los [modelos viejos](../../material/examenes/teoria-modelos-viejos.pdf), que son los que no tienen fecha.
 
 **Los parciales que se tomaron en 2026 no están**: de la copia del Moodle solo quedó la portada. Las dos simulaciones son de la cátedra y tienen el mismo formato. Si tenés alguno, [así se suma](../sobre-este-sitio.md#los-que-faltan).
 
@@ -136,9 +139,10 @@ En las hojas que circulan hay respuestas mal marcadas, y algunas se contradicen 
 | Los objetos se diferencian por el valor de sus atributos | Verdadera | **Falso**. Según la clave de 2024, la identidad viene de existir y no de los valores |
 | UML se puede usar para sistemas no orientados a objetos | Falsa | **Verdadero**. Así lo da la clave de 2026 |
 | Una interfaz puede ser implementada por varias clases | Falsa en una y verdadera en dos | **Verdadero** |
-| Un caso de uso NO es un modelo de objetos | Falsa | **Verdadero**. Larman aclara que no tienen nada de orientado a objetos |
-| Un evento de señal es la recepción de un mensaje sincrónico | Verdadera | **Falso**: es asincrónico. El sincrónico es el de llamada |
-| Qué permite el polimorfismo | «Ambas» respuestas | **Según el objeto que recibe** el mensaje. Elegir por los argumentos es sobrecarga |
+| Un caso de uso NO es un modelo de objetos | Falsa | **Verdadero**. Larman aclara que no tienen nada de orientado a objetos, y la clave de 2021 coincide |
+| Una clase es un objeto | Falsa | **Verdadero**. Así lo da la clave de 2021 |
+| Un evento de señal es la recepción de un mensaje sincrónico | Verdadera | **Falso**, también en la clave de 2021: es asincrónico. El sincrónico es el de llamada |
+| Qué permite el polimorfismo | «Ambas» respuestas | **Según el objeto que recibe** el mensaje, como en la clave de 2021. Elegir por los argumentos es sobrecarga |
 | Cuál es verdadera: una clase implementa varias interfaces, una interfaz implementa varias clases, o una clase abstracta no puede implementar interfaces | «Todas» | **Solo la primera** |
 | Una responsabilidad de la tarjeta CRC debe necesariamente ser mapeada a un método | Verdadera en 2015, y se la tomaron como error | **Falso**: puede necesitar varios, o la ayuda de otros objetos |
 | UML se caracteriza por ser un proceso iterativo e incremental | En 2015 la letra está sobrescrita: parece verdadera, con tilde | **Falso**. Ese es el Proceso Unificado. UML es un lenguaje |

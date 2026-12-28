@@ -124,6 +124,8 @@ Tres que se conservan. Marcá lo que ya sepas contestar en voz alta.
 
 ### 4 de marzo de 2009
 
+Original: [las hojas del examen](../../material/examenes/teoria-modelos-viejos.pdf#page=15).
+
 - [ ] Principios del diseño estructurado. [Fuera del programa](diseno-estructurado.md#que-es)
 - [ ] Brecha semántica (*gap*) y cómo la reduce el diseño estructurado. [Fuera del programa](diseno-estructurado.md#la-brecha-semantica)
 - [ ] Fase, iteración, disciplina y dirigido por casos de uso. [Oral](#oral-puds)
@@ -139,6 +141,8 @@ La misma hoja trae **«otro final»**, de opción múltiple: qué es el diagrama
 
 ### Febrero de 2009
 
+Original: [la hoja del examen](../../material/examenes/teoria-modelos-viejos.pdf#page=14).
+
 - [ ] Enunciar y explicar los principios del diseño estructurado. [Fuera del programa](diseno-estructurado.md#que-es)
 - [ ] Qué es la brecha semántica y cómo el diseño estructurado ayuda a reducirla. [Fuera del programa](diseno-estructurado.md#la-brecha-semantica)
 - [ ] Factores que inciden en el acoplamiento. [Fuera del programa](diseno-estructurado.md#acoplamiento)
@@ -152,7 +156,7 @@ La misma hoja trae **«otro final»**, de opción múltiple: qué es el diagrama
 
 ## La lista de temas que circulaba
 
-Un «preguntero» compartido ordenaba el oral en 26 temas. Los que **siguen en el programa**:
+Un [«preguntero» compartido](../../material/apuntes/preguntero-de-teoria.pdf) ordenaba el oral en 26 temas. Los que **siguen en el programa**:
 
 | Tema | Qué pedía | Dónde está |
 |:---|:---|:---|

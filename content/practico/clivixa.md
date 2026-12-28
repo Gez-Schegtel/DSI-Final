@@ -9,6 +9,8 @@ subtitle: "Finales prácticos"
 
 ## Enunciado
 
+Original: [enunciado](../../material/examenes/escenarios.pdf#page=8).
+
 **Ejercicio 1.** El Lic. Nicolás Gutiérrez, actual Director de Asuntos Institucionales de la corporación CLIVIXA, nos convoca a una reunión de trabajo, telefónicamente nos anticipa que el objetivo de la misma es exponer un problema común a las empresas que componen el conglomerado, relacionado con la atención a sus proveedores.
 
 La corporación maneja nueve compañías dedicadas a los rubros de energía, infraestructura y servicios, y cuentan con una gran cantidad de proveedores a nivel nacional e internacional. Durante la primera reunión mantenida con el Lic. Gutiérrez y dos subgerentes, se ha expresado que en la mayoría de estas empresas se presentan inconvenientes para la atención de los proveedores, especialmente en lo referido a los pagos, comprobantes e impuestos derivados. Para ayudar a mitigar estos problemas han decidido encarar una reingeniería de los procesos involucrados integrando la operatoria, y contemplando los siguientes aspectos:

@@ -13,6 +13,8 @@ subtitle: "Finales prácticos"
 
 ## Enunciado
 
+Original: [enunciado](../../material/examenes/final-glam-eventos.pdf), [una entrega de estudiantes](../../material/examenes/final-glam-eventos.pdf#page=2), [la misma con las correcciones](../../material/examenes/final-glam-eventos.pdf#page=8) y [otra resolución](../../material/examenes/finales-resueltos-en-grupo.pdf#page=4).
+
 La empresa Glam Eventos solicita implementar la solicitud de sus servicios vía web. Esta empresa se dedica a la organización de grandes eventos los cuales pueden clasificarse en:
 
 - Corporativos: convenciones, inauguraciones, ferias, workshops, etc.

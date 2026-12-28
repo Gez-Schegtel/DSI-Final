@@ -9,6 +9,8 @@ subtitle: "Parciales prácticos"
 
 ## Enunciado
 
+Original: [enunciado](../../material/examenes/r1-2020-cielo.pdf). De estudiantes: [clases](../../material/examenes/r1-2020-cielo.pdf#page=2), [secuencia](../../material/examenes/r1-2020-cielo.pdf#page=3) y [otra resolución, con comentarios](../../material/examenes/r1-2020-cielo.pdf#page=4).
+
 La Aerolínea «Cielo» está creando una nueva plataforma de Check In, donde cada pasajero puede realizar el proceso de Check In de un vuelo de manera simple y fácil.
 
 Para ello el pasajero deberá ingresar el código de reserva de su Viaje y su apellido, si la reserva es válida, se presentará el vuelo disponible para seleccionar un asiento.

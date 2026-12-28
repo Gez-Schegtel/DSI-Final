@@ -11,7 +11,7 @@ subtitle: "Escenarios que circularon junto con los exámenes"
 
 ## Cupón3: venta de cupones
 
-Es el «Escenario 1» de la colección de escenarios de la materia.
+Es el «Escenario 1» de la [colección de escenarios](../../material/examenes/escenarios.pdf) de la materia.
 
 Media3 es una empresa de marketing que desea expandirse. Se dedican al marketing directo, creando bases de datos con los datos personales y ubicación de los clientes. Cupón3 se dedicará a la venta de cupones.
 
@@ -31,6 +31,8 @@ Media3 es una empresa de marketing que desea expandirse. Se dedican al marketing
 
 ## Compañía de seguridad
 
+Original: [enunciado](../../material/practica/objetos-y-secuencias.pdf#page=9).
+
 Es el «Escenario 4» de la misma colección.
 
 Una compañía de seguridad tiene una serie de centrales de alarma distribuidas por zonas dentro de una ciudad. Cada central de alarma está conectada con una serie de edificios. Dentro de cada edificio se dispone de dos tipos de alarmas: alarma de incendios y alarma de robo. Cada alarma está conectada con una serie de sensores (de robo y de fuego). Cuando se activa un sensor de fuego, la alarma correspondiente suena y la compañía de seguridad avisa a los bomberos y a la policía, mientras que si se activa un sensor de robo se avisa únicamente a la policía.
@@ -45,6 +47,8 @@ Una compañía de seguridad tiene una serie de centrales de alarma distribuidas 
 
 ## Venta de automotores
 
+Original: [enunciado](../../material/practica/objetos-y-secuencias.pdf#page=13) y [clases de estudiantes](../../material/practica/objetos-y-secuencias.pdf#page=17).
+
 Se trata de una empresa de venta de automotores de segunda mano con las siguientes características: Los coches los suministran distintos proveedores, nos interesa conocer la marca, modelo, matrícula, precio de compra, de venta. Los coches pueden ser turismos, industriales y todo terrenos. Además pueden necesitar ser reparados, por lo que se debe tener un control de las reparaciones hechas, que pueden ser mecánicas, eléctricas o de chapa. En la empresa habrá dos tipos de vendedores: Asalariados y por comisión. De los asalariados nos interesa saber también el salario y de los que van con comisión los coches que han vendido. Además se tendrá un control de los clientes, tanto de los que han comprado un coche, como de los interesados en algún tipo de coche que podrán hacer reservas. Los coches pueden estar en distintas exposiciones, y debemos saber en todo momento donde se encuentra cada coche.
 
 Se necesitan operaciones para realizar una venta de un coche, para reparar los coches que los necesiten, para comprar nuevos coches a los proveedores, etc. También interesa tener operaciones que nos devuelvan que cliente compró un cierto coche, que se realicen listados de los coches que se encuentran en stock en un momento dado.
@@ -57,6 +61,8 @@ Se necesitan operaciones para realizar una venta de un coche, para reparar los c
 > - «Qué cliente compró este coche» se resuelve si `Venta` conoce coche, cliente, vendedor, fecha e importe.
 
 ## Hoja de ruta de una fábrica de muebles
+
+Original: [una resolución de estudiantes](../../material/practica/casos-de-uso-resueltos.pdf#page=6).
 
 El dueño de una fábrica de muebles metálicos quiere organizar la forma de trabajo introduciendo entre otras mejoras a su sistema, la generación de hojas de ruta para las operaciones diarias.
 

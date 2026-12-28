@@ -9,6 +9,8 @@ subtitle: "Finales prácticos"
 
 ## Enunciado
 
+Original: [la reconstrucción](../../material/apuntes/practica-para-el-final.pdf#page=3) que hicieron quienes lo rindieron.
+
 New Education es una plataforma que brinda servicios educativos. Los administradores pueden dar de alta, baja y modificaciones de usuarios, docentes y cursos. Los alumnos pueden registrarse a los cursos, pero para ello es necesario verificar si están registrados. Además, los alumnos pueden automatricularse. Los docentes pueden gestionar sus cursos, es decir, modificarlos, pueden agregar recursos, crear grupos y asignar alumnos a grupos.
 
 Por otra parte, New Education brinda una funcionalidad extra que es la creación de los **Paisajes de aprendizaje**, porque el aprendizaje está dado por dos factores: la **taxonomía de Bloom** (6 niveles) y los **tipos de inteligencia** (8: matemático lógica, emocional, musical, lingüística…). El docente puede crear una actividad que surge del cruce de estos dos factores (es como una matriz). Una vez que el docente selecciona esto, procede a crear la actividad relacionada y le asigna una descripción y el tipo (obligatorio, repaso, opcional).

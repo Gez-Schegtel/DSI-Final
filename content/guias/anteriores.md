@@ -424,9 +424,11 @@ Antes de dibujar, mirá **qué cambió** con respecto al ejercicio 3. El tema es
 
 ## Ejercicio 12. Las pantallas de Sysacad
 
+Original: [consigna](../../material/practica/sysacad.pdf), [las pantallas](../../material/practica/sysacad.pdf#page=3) y [un diagrama de estudiantes](../../material/practica/sysacad.pdf#page=11).
+
 Realizar una análisis objetivo de las pantallas del sysacad desde la vista del usuario “Docente”. La captura de pantallas se adjunta a la asignación. Para realizar el análisis tener en cuenta los criterios de usabilidad de la GUI. Además se deberá entregar el diagrama de navegación.
 
-Las capturas son de 2020 y muestran nombres y notas de personas, así que acá van descriptas:
+Las capturas son de 2020. Esto es lo que tiene cada una:
 
 | Pantalla | Qué tiene |
 |:---|:---|
@@ -474,6 +476,8 @@ Lo que suele salir mal en este ejercicio:
 - Poner en la flecha el nombre de la pantalla de destino («Materia»). Va **lo que hace la persona**: «elegir materia».
 
 ## Ejercicio 13. Un editor gráfico
+
+Original: [la resolución de estudiantes](../../material/practica/objetos-y-secuencias.pdf#page=2).
 
 De esta práctica quedó solo una resolución, sin el enunciado. Esto está armado con lo que dicen sus tarjetas CRC:
 

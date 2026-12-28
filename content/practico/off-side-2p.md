@@ -9,6 +9,8 @@ subtitle: "Parciales prácticos"
 
 ## Enunciado
 
+Original: [tema 1](../../material/examenes/2p-2020-off-side.pdf) y [tema 2](../../material/examenes/2p-2020-off-side.pdf#page=3). Entregas corregidas por la cátedra: [una de 42 puntos](../../material/examenes/2p-2020-off-side.pdf#page=5) y [una de 52](../../material/examenes/2p-2020-off-side.pdf#page=10). De estudiantes: [una resolución](../../material/examenes/2p-2020-off-side.pdf#page=17).
+
 El club «Off-Side» está organizando un campeonato de fútbol 5, y desea desarrollar una aplicación web para permitir la inscripción de los equipos y el seguimiento de los partidos.
 
 Un administrativo del club deberá cargar la información del nuevo torneo, indicando: nombre del torneo, fecha/s en las que se desarrollará, modalidad del torneo (todos contra todos, por grupos, etc.), cantidad de jugadores por equipo, fecha límite de inscripción y arancel de inscripción por equipo.

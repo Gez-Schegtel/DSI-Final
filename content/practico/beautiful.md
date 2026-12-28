@@ -9,6 +9,8 @@ subtitle: "Finales prácticos"
 
 ## Enunciado
 
+Original: [enunciado](../../material/examenes/final-beautiful.pdf).
+
 La estética «Beautiful» requiere una aplicación que le permita a sus clientes realizar consultas en línea, reservar turnos para los diferentes servicios con los que cuentan (depilación, limpieza de cutis, perfilado, belleza de manos y pies, entre otros). La reserva de turnos y las consultas podrán realizarlo aquellos clientes que se encuentren registrados.
 
 Las consultas en línea con los especialistas podrán realizarse en horarios de 9 a 12 y de 16 a 20. Al iniciar, deberá seleccionar qué tipo de consulta que se quiere realizar, indicar la forma de pago en la que se realizará el pago de la consulta (transferencia, tarjeta de crédito). Una vez realizado esto, se habilitará el chatbox para iniciar la consulta.

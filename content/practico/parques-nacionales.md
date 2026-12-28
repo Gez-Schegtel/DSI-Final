@@ -9,6 +9,8 @@ subtitle: "Finales prácticos"
 
 ## Enunciado
 
+Original: [foto del enunciado](../../material/examenes/final-parques-nacionales.pdf). De estudiantes: [una resolución](../../material/examenes/final-parques-nacionales.pdf#page=2) y [otra, comentada](../../material/examenes/final-parques-nacionales.pdf#page=6).
+
 **Ejercicio 1 (75 puntos).** La Administración de Parques Nacionales encarará una enérgica campaña de protección a especies amenazadas, en algunos casos por acción directa del hombre (por ej. la caza furtiva del Yaguareté) o por acción indirecta cuando se afecta el hábitat (por ej. tala de árboles). Como primera medida en cada área protegida de la Argentina se efectuará un relevamiento de los animales antes mencionados. En conjunto con el equipo informático se ha delineado la operatoria general:
 
 Cada guardaparque o persona designada para el rastrillaje, deberá llevar consigo un dispositivo móvil equipado con GPS, por cada animal visualizado se deberá evaluar su estado de conservación y proceder a la registración, para ello primeramente se introducirán dos niveles taxonómicos del árbol filogenético (clasificación de los seres vivos) para ayudar en la búsqueda de la especie en cuestión (por ej. Clase: Mamífero, Familia: Felino), el sistema deberá proporcionar una lista de todas las especies buscadas en esta rama, de la cual se podrá seleccionar una (por ej. Especie: Pantera Onca), esto desplegará detalles del animal incluyendo, el estado de conservación y una foto para su mejor identificación, si la especie se identificó correctamente entonces se confirma la registración (con la obtención automática de las coordenadas).

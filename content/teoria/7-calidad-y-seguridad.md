@@ -102,7 +102,7 @@ E son los errores hallados antes de la entrega y D los defectos hallados despué
 
 ## Verificación, validación y pruebas
 
-*En 2026 la cátedra solo publicó material de calidad (7.1) y de seguridad (7.4). Esta parte está en los apuntes de Deni y conviene saberla.*
+*En 2026 la cátedra solo publicó material de calidad (7.1) y de seguridad (7.4). Esta parte está en [los apuntes de Deni](../../material/deni/7-calidad-y-seguridad.pdf) y conviene saberla.*
 
 - **Verificación**: ¿estamos construyendo **bien** el producto? Contra la especificación.
 - **Validación**: ¿estamos construyendo el producto **correcto**? Contra lo que el cliente necesita.

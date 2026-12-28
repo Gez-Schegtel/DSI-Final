@@ -140,6 +140,6 @@ subtitle: "Todo lo que entra, con el enlace a dónde está explicado"
 - [ ] [Escenarios](teoria/7-calidad-y-seguridad.md#escenario-de-seguridad) y [tácticas](teoria/7-calidad-y-seguridad.md#tacticas-de-seguridad) de seguridad
 
 > [!NOTE] 7.2 y 7.3
-> En los apuntes de Deni hay dos temas más, **verificación y validación** y **pruebas**. En el Moodle 2026 no están publicados. Son cortos y se conectan con el PUDS: están en [esta sección](teoria/7-calidad-y-seguridad.md#verificacion-validacion-y-pruebas).
+> En [los apuntes de Deni](../material/deni/7-calidad-y-seguridad.pdf) hay dos temas más, **verificación y validación** y **pruebas**. En el Moodle 2026 no están publicados. Son cortos y se conectan con el PUDS: están en [esta sección](teoria/7-calidad-y-seguridad.md#verificacion-validacion-y-pruebas).
 
 *Fuente: resúmenes de cada unidad en el Moodle 2026. Los patrones que no tienen sección propia en el programa están agrupados por categoría, como ahí.*

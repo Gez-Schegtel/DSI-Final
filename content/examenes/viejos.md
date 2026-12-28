@@ -12,6 +12,8 @@ Los enunciados son **literales**. Las estructuras y las tablas propuestas son pr
 
 ## Modelo de primer parcial 2017: Todo Limpio
 
+Original: [el modelo](../../material/examenes/1p-2017.pdf) y [una resolución de estudiantes](../../material/examenes/1p-2017.pdf#page=5).
+
 La empresa de venta de artículos de limpieza «Todo Limpio» realiza los envíos de las ventas realizadas desde su sitio web. El área de Despacho de la empresa, diariamente se encarga de hacer envíos al cliente a través de los pedidos generados (en estado de pendiente). Se debe generar los remitos, de acuerdo a los pedidos realizados y al stock disponible. Se debe recordar que los remitos son documentos que prueban la entrega de los artículos al cliente.
 
 | Almacén | Campos |
@@ -103,6 +105,8 @@ DespacharLinea(linea, articulo, entregada)
 ![Diagrama de Warnier del remito](../../assets/diagramas/limpio-warnier.svg)
 
 ## Primer parcial 2015: Latidos SRL
+
+Original: [foto del examen, corregido](../../material/examenes/1p-2015-latidos.pdf).
 
 La clínica «LATIDOS SRL» requiere generar un informe estadístico relacionado con la incidencia de cardiopatías en sus pacientes. La estadística deberá contar con información referida al porcentaje, la cantidad, el promedio de edad, y el promedio de peso de los pacientes afectados.
 
@@ -202,6 +206,8 @@ Eran cuatro puntos: elegir una expresión (2 puntos), completar una tabla de heu
 
 ## Segundo parcial 2008, tema 1
 
+Original: [las dos hojas](../../material/examenes/2p-2008.pdf), [el diagrama con los flujos marcados](../../material/examenes/2p-2008.pdf#page=3) y [una estructura de estudiantes](../../material/examenes/2p-2008.pdf#page=5).
+
 El mismo examen reaparece como «modelo de parcial» en 2013.
 
 ### Ejercicio 1: certificados de un instituto (45 puntos)
@@ -289,6 +295,8 @@ Una organización internacional desea construir una base de datos sobre el tráf
 
 ## Segundo parcial 2002, tema 1
 
+Original: [las dos hojas](../../material/examenes/2p-2002.pdf).
+
 Se trata de un sistema de facturación que dispone básicamente de tres almacenes: CLIENTES, FACTURAS y CUOTAS. Cada cliente puede tener n facturas. Además por cada factura se generan n Cuotas (correspondiente a la forma en que piensa pagar el cliente esa factura) incluyendo el importe y la fecha de vencimiento de cada cuota. Lo que se necesita es una aplicación que muestre tres opciones.
 
 a) Para generar el reporte de «Totales a cobrar por mes», en primer lugar el usuario deberá ingresar dos fechas, una de inicio y otra de finalización que condicionen el proceso a realizar. Se deberán acumular en forma mensual todos los vencimientos entre esas dos fechas, emitiendo en consecuencia los totales a cobrar por mes.
@@ -359,6 +367,8 @@ Los marcados con * los usan varias ramas: tienen **fan-in** alto. El período se
 | Si la cardinalidad mínima de un atributo es 0 indica que el atributo es opcional | **V** |
 
 ## Segundo parcial 2002, tema 2
+
+Original: [las dos hojas](../../material/examenes/2p-2002.pdf#page=3).
 
 El proceso principal consiste en la generación de un almacén resumen por cliente sobre el consumo mensual telefónico. Un Cliente puede tener varios teléfonos de los cuales es el único titular y debe recibir una única factura por el total de los consumos de los diferentes teléfonos que utiliza. El total de pulsos utilizados por cada teléfono se encuentra en el almacén Tot_Llamadas. Las tarifas son diferentes según la categoría acordada para cada teléfono y según las llamadas sean de tipo urbana, interurbana, nacionales o internacionales. Las mismas se encuentran en el almacén Tarifas. Cada número de teléfono tiene un descuento a aplicar sobre el costo de las llamadas urbanas. El mismo deberá ser tenido en cuenta al momento de calcular el valor de este tipo de llamadas. Por finales se debe calcular el valor del IVA teniendo en cuenta el porcentaje que se encuentra en el campo Por_Iva del Cliente. El almacén resumen por cliente a generar deberá contener los totales en pulsos consumidos, como así también el total en dinero a pagar por cada tipo de llamada y el valor del IVA.
 

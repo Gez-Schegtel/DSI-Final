@@ -9,6 +9,8 @@ subtitle: "Parciales prácticos"
 
 ## Enunciado
 
+Original: [foto del enunciado](../../material/examenes/1p-2023-atp.pdf). De estudiantes: [clases](../../material/examenes/1p-2023-atp.pdf#page=2), [secuencia](../../material/examenes/1p-2023-atp.pdf#page=3) e [informe y pantallas](../../material/examenes/1p-2023-atp.pdf#page=4).
+
 En la Administración Tributaria Provincial (ATP), la dirección de Inteligencia Fiscal se encarga de detectar inconsistencias en las declaraciones juradas de los contribuyentes. Las declaraciones juradas cuentan con información como: periodo fiscal declarado (formato: mes-año), actividad, alícuota (de acuerdo a la actividad) monto imponible (lo que el contribuyente facturó), impuesto devengado (monto imponible \* alícuota).
 
 Cada contribuyente con inconsistencias se convierte en un caso asignado a los agentes de esa dirección quienes los analizan detalladamente. Del contribuyente se requiere al menos conocer el CUIT, razón social, fecha de alta y actividad, teniendo en cuenta que un contribuyente puede tener más de una actividad. Los datos del caso incluyen el contribuyente, el rango de períodos a analizar, el agente responsable y se debe indicar si el caso reviste interés fiscal. El agente que realiza el análisis es el encargado de determinar si ese caso es de interés fiscal o no.

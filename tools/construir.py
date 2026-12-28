@@ -11,7 +11,7 @@ Uso:
     tools/construir.py -o otro.html
 
 Si al lado de la salida hay una carpeta pdf/, cada página enlaza el suyo. Los archivos de
-material/ se copian al lado de la salida; con --un-archivo no, y sus enlaces quedan como texto.
+material/ se copian al lado de la salida; con --un-archivo no, y sus enlaces van al sitio publicado.
 En GitHub Actions usa GITHUB_REPOSITORY para los enlaces de «Corregir» y SITIO_URL para la
 vista previa.
 """
@@ -36,8 +36,9 @@ from bs4 import BeautifulSoup, NavigableString
 RAIZ = Path(__file__).resolve().parent.parent
 CONTENIDO = RAIZ / "content"
 DIAGRAMAS = RAIZ / "assets" / "diagramas"
-MATERIAL = RAIZ / "material"  # los archivos originales de la cátedra, para bajar
+MATERIAL = RAIZ / "material"  # los originales de la cátedra y de otros años, para bajar
 SITIO = RAIZ / "site"
+PUBLICADO = "https://gez-schegtel.github.io/DSI-Final"
 
 TIPOS_NOTA = {"IMPORTANT": "clave", "TIP": "consejo", "WARNING": "ojo", "NOTE": "aparte", "EXAMPLE": "ejemplo"}
 TIPOS_PREGUNTA = {"unica", "multiple", "vf", "emparejar"}
@@ -63,9 +64,14 @@ ORDEN = {
                                  "practico/squatgym", "practico/arquitectura-restaurante", "examenes/otros-enunciados"],
     "Exámenes de teoría": ["examenes/teoricos", "examenes/orales", "examenes/preguntas-guia-gaona",
                            "examenes/viejos", "examenes/diseno-estructurado"],
-    "Clases y material de la cátedra": ["clases-y-videos", "material-original"],
+    "Clases y originales": ["clases-y-videos", "originales", "material-original"],
     "Sobre el material": ["discrepancias", "sobre-este-sitio"],
 }
+# Las citas «Deni 5.1, p. 19-20» se enlazan solas a esa hoja: la unidad, el archivo de material/deni/ y cuántas hojas tiene.
+DENI = {"1.1": ("1.1-metodologias", 15), "2.1": ("2.1-entradas-y-salidas", 10), "2.2": ("2.2-interfaces-graficas", 49),
+        "2.3": ("2.3-interfaces-web", 19), "3.1": ("3.1-orientacion-a-objetos", 17), "3.2": ("3.2-uml", 105),
+        "3.3": ("3.3-solid-y-grasp", 19), "4": ("4-arquitectura", 49), "5.1": ("5.1-proceso-unificado", 142),
+        "5.2": ("5.2-metodologias-agiles", 6), "6.1": ("6-patrones", 65), "7": ("7-calidad-y-seguridad", 4)}
 VISTAS = {"inicio", "leer", "examenes", "oral", "preguntas", "tarjetas"}  # las pestañas del sitio
 
 errores: list[str] = []
@@ -171,6 +177,29 @@ def ascii_id(texto: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", t).strip("-")
 
 
+def citar(texto: str, donde: str) -> str:
+    """Convierte cada «Deni 5.1, p. 19-20 y 47» en enlaces a esas hojas. Recibe y devuelve HTML."""
+    def cita(m: re.Match) -> str:
+        if m[2] not in DENI:
+            error(donde, f"no hay apunte de Deni para la unidad {m[2]}")
+            return m[0]
+        nombre, hojas = DENI[m[2]]
+        archivo = MATERIAL / "deni" / f"{nombre}.pdf"
+        if not archivo.is_file():
+            error(donde, f"archivo que no existe: {archivo.relative_to(RAIZ)}")
+        enlazados.add(archivo)
+
+        def hoja(n: re.Match) -> str:
+            desde, hasta = int(n[2]), int(n[3] or n[2])
+            if not desde <= hasta <= hojas or not desde:
+                error(donde, f"«{m[0]}»: ese apunte tiene {hojas} hojas")
+            return (f'<a class="archivo" href="material/deni/{nombre}.pdf#page={desde}" rel="noopener" target="_blank">'
+                    f'{n[1]}{n[0].removeprefix(n[1])}</a>')
+        primera = re.match(r"(Deni\s[\d.]+,\sp\.\s)(\d+)(?:-(\d+))?", m[0])
+        return hoja(primera) + re.sub(r"()(\d+)(?:-(\d+))?", hoja, m[0][primera.end():])
+    return re.sub(r"(Deni\s(\d(?:\.\d)?),\sp\.\s\d+(?:-\d+)?(?:(?:,\s|\sy\s)\d+(?:-\d+)?(?![\d.]*\w))*)", cita, texto)
+
+
 def arreglar(fragmento: str, donde: str, carpeta: Path, rutas: dict[Path, str]) -> BeautifulSoup:
     """Enlaces entre notas, diagramas y tablas."""
     sopa = BeautifulSoup(fragmento, "html.parser")
@@ -189,10 +218,13 @@ def arreglar(fragmento: str, donde: str, carpeta: Path, rutas: dict[Path, str]) 
             else:
                 error(donde, f"enlace roto: {h}")
         elif "/material/" in h:
-            archivo = (carpeta / h).resolve()
+            ruta, numeral, hoja = h.partition("#")  # «#page=7» abre el PDF en esa hoja
+            archivo = (carpeta / ruta).resolve()
+            if hoja and not re.fullmatch(r"page=\d+", hoja):
+                error(donde, f"después del # va page=número: {h}")
             if archivo.is_file() and archivo.is_relative_to(MATERIAL):
                 enlazados.add(archivo)
-                a["href"] = "material/" + archivo.relative_to(MATERIAL).as_posix()
+                a["href"] = "material/" + archivo.relative_to(MATERIAL).as_posix() + numeral + hoja
                 a["target"], a["rel"], a["class"] = "_blank", "noopener", "archivo"
             else:
                 error(donde, f"archivo que no existe: {h}")
@@ -202,6 +234,9 @@ def arreglar(fragmento: str, donde: str, carpeta: Path, rutas: dict[Path, str]) 
             internos.append((donde, h[1:]))
         else:
             error(donde, f"enlace raro: {h}")
+    for t in sopa.find_all(string=re.compile(r"Deni\s\d")):
+        if not t.find_parent(["a", "code", "h2", "h3"]):
+            t.replace_with(BeautifulSoup(citar(html.escape(t, quote=False), donde), "html.parser"))
     for e in sopa.find_all(id=re.compile(r"^cb\d+(-\d+)?$")):  # y un id que se repite en todas las páginas
         del e["id"]
         if e.name == "span" and not e.attrs:
@@ -398,7 +433,7 @@ def leer_preguntas(ruta: Path, rutas: dict[Path, str]) -> list[dict]:
         elif not k.endswith("/e") and re.search(r"<[ou]l\b", h[k]):
             error(f"{donde} {k.split('/')[0]}", f"empieza con un número o un guion y quedó como lista: {partes[k][:50]!r}")
     return [{"id": q, "u": str(meta["unidad"]), "tipo": t, "q": sin_p(h[f"{q}/q"]), "x": h.get(f"{q}/x", ""),
-             "o": [sin_p(h[f"{q}/{i}"]) for i in range(n)], "ok": bien, "e": h.get(f"{q}/e", ""), "f": f, "ex": salio,
+             "o": [sin_p(h[f"{q}/{i}"]) for i in range(n)], "ok": bien, "e": h.get(f"{q}/e", ""), "f": citar(html.escape(f, quote=False), f"{donde} {q}"), "ex": salio,
              **({"fi": [sin_p(h[f"{q}/f{i}"]) for i in range(m)]} if m else {})}
             for q, t, f, n, m, bien, salio in crudo]
 
@@ -583,7 +618,7 @@ def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("-o", "--salida", type=Path, default=RAIZ / "build" / "index.html")
     ap.add_argument("--control", action="store_true", help="controla sin escribir")
-    ap.add_argument("--un-archivo", action="store_true", help="no copia material/: sus enlaces quedan como texto")
+    ap.add_argument("--un-archivo", action="store_true", help="no copia material/: sus enlaces van al sitio publicado")
     args = ap.parse_args()
 
     ORDEN["Teoría"] = sorted(p.relative_to(CONTENIDO).with_suffix("").as_posix() for p in (CONTENIDO / "teoria").glob("*.md"))
@@ -646,8 +681,6 @@ def main() -> int:
 
     articulos = "\n".join(
         f'<article class="pagina" id="pag-{p["id"]}" data-pagina="{p["id"]}" hidden>\n{p.pop("html")}\n</article>' for p in paginas)
-    if args.un_archivo:
-        articulos = re.sub(r'<a\b[^>]*\bclass="archivo"[^>]*>(.*?)</a>', r'<span class="archivo">\1</span>', articulos, flags=re.S)
     for p in paginas:
         pdf = f"pdf/{p['md'].removeprefix('content/').removesuffix('.md')}.pdf"
         p["pdf"] = pdf if (args.salida.parent / pdf).exists() else ""
@@ -673,6 +706,9 @@ def main() -> int:
                          "/*APP*/": (SITIO / "app.js").read_text(encoding="utf-8")}.items():
         assert salida.count(marca) == 1, marca
         salida = salida.replace(marca, valor)
+    if args.un_archivo:
+        for comilla in ('"', '\\"'):  # en las páginas, y adentro de los datos
+            salida = salida.replace(f"href={comilla}material/", f"href={comilla}{url or PUBLICADO}/material/")
     args.salida.write_text(salida, encoding="utf-8")
     if not args.un_archivo and MATERIAL.is_dir():
         shutil.copytree(MATERIAL, args.salida.parent / "material", dirs_exist_ok=True)

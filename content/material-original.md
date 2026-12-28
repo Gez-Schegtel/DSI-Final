@@ -57,7 +57,26 @@ Los escribió la propia cátedra: son cortos y están en castellano. Sirven para
 | [El Proceso Unificado](../material/anteriores/proceso-unificado-2007.pdf) (2007, 55) | Fases, iteraciones y flujos de trabajo, con artefactos y trabajadores | Nada. A los dos últimos hitos los llama «capacidad operativa inicial» y «lanzamiento del producto» |
 | [Patrones de diseño](../material/anteriores/patrones-2018.pdf) (2018, 16) | Qué es un patrón, qué tipos hay y cómo se describe | Trae siete. Faltan *Factory Method*, *Adapter*, *Proxy*, *Iterator* y *Strategy*, que [ahora se dan](teoria/6.1-patrones-de-diseno.md) |
 | [Entradas y salidas](../material/anteriores/entradas-y-salidas-2023.pdf) (2023, 8) | El resumen de cuenta con su Warnier-Orr | Nada |
+| [El Proceso Unificado, en diapositivas](../material/anteriores/proceso-unificado-diapositivas.pdf) (86) | Lo mismo que el apunte, con los gráficos de cada disciplina | Nada |
+| [Introducción a UML, en diapositivas](../material/anteriores/introduccion-a-uml.pdf) (94) | Las vistas con un ejemplo de cada diagrama | Lo mismo que en el apunte de UML |
+| [Patrones de diseño, en diapositivas](../material/anteriores/patrones-diapositivas.pdf) (26) | Los patrones con su estructura | Trae menos patrones que los que se dan hoy |
+| [Tarjetas CRC](../material/anteriores/tarjetas-crc.pdf) (13) | Qué son, cómo se llenan y cómo se simula con ellas | Nada |
+| [Frameworks orientados a objetos](../material/anteriores/frameworks.pdf) (12) | Qué es un *framework* y en qué se diferencia de un patrón | Ya no es un tema aparte |
 | Interfaces gráficas, [parte 1](../material/anteriores/interfaces-graficas-1-2020.pdf) (2020, 10) y [parte 2](../material/anteriores/interfaces-graficas-2-2020.pdf) (2020, 18) | Estilos de interacción, principios, ventanas, menús y controles | Nada |
+
+### Guías de otros años
+
+| Archivo | Qué trae |
+|---|---|
+| [Las guías 1 a 4 de 2025](../material/anteriores/guias-2025.pdf) (31 páginas) | Entradas y salidas, objetos, interacciones y casos de uso, como estaban un año antes |
+| [Realización de casos de uso, 2021](../material/anteriores/guia-realizacion-de-casos-de-uso-2021.pdf) (11) | Los nueve pasos y sus ejercicios |
+| [Guías de 2015](../material/anteriores/guias-2015.pdf) (24) | [Entradas y salidas](../material/anteriores/guias-2015.pdf), [objetos](../material/anteriores/guias-2015.pdf#page=10), [interacciones](../material/anteriores/guias-2015.pdf#page=14) y [casos de uso](../material/anteriores/guias-2015.pdf#page=18) |
+
+Los ejercicios que ya no están en las guías de 2026 y siguen sirviendo están resueltos en [Guías de años anteriores](guias/anteriores.md).
+
+### Del programa viejo
+
+Solo si rendís con un programa anterior a 2026: [diseño estructurado de sistemas](../material/anteriores/diseno-estructurado.pdf) (94), [herramientas de análisis y diseño estructurado](../material/anteriores/diseno-estructurado-extra.pdf) (103), [los modelos del sistema](../material/anteriores/modelos-del-sistema.pdf) (6), [leer, buscar y BusLeer](../material/anteriores/leer-buscar-busleer.pdf) (2) y las [guías de estructura modular](../material/anteriores/guias-de-diseno-estructurado.pdf), [acoplamiento](../material/anteriores/guias-de-diseno-estructurado.pdf#page=8) y [cohesión](../material/anteriores/guias-de-diseno-estructurado.pdf#page=15). El tema está explicado en [Diseño estructurado](examenes/diseno-estructurado.md).
 
 ### Qué cambió del apunte de UML
 
@@ -69,11 +88,12 @@ Los escribió la propia cátedra: son cortos y están en castellano. Sirven para
 
 ## Qué leer para cada clase
 
-Es la bibliografía que da la cátedra en 2026. **En negrita, los libros principales** de cada tema. Los que tienen enlace se leen gratis.
+Es la bibliografía que da la cátedra en 2026. **En negrita, los libros principales** de cada tema. Los que tienen enlace se leen gratis. Donde dice **aula**, el PDF está en esa clase del aula virtual.
 
 ### Unidad 1. Metodologías
 
-- **Pressman y Maxim (2019)**, *Software Engineering: A Practitioner's Approach*, capítulos 1 y 2.
+- **Pressman y Maxim (2019)**, *Software Engineering: A Practitioner's Approach*, capítulos 1 y 2 (aula, clase 1).
+- Pfleeger, capítulos 1 y 2, y Sommerville, capítulo 2 (aula, clase 1).
 - García-Peñalvo y otros (2026), [*Introducción a la Ingeniería del Software*](https://doi.org/10.5281/zenodo.18544463).
 - Booch (2018), [«The history of software engineering»](https://ieeecs-media.computer.org/media/marketing/cedge_newsletter/ce9boo.pdf).
 - IEEE Computer Society (2025), [SWEBOK 4.0a](https://www.computer.org/education/bodies-of-knowledge/software-engineering).
@@ -82,13 +102,15 @@ Es la bibliografía que da la cátedra en 2026. **En negrita, los libros princip
 
 ### Unidad 2. Entradas y salidas
 
-- **Kendall y Kendall**, *Análisis y diseño de sistemas*, capítulo 11. La 8.ª edición (2011) explica mejor la salida impresa. La 10.ª (2020) tiene los ejemplos al día.
-- Valacich y George (2020), *Modern Systems Analysis and Design*, 9.ª edición, capítulo 10.
+- **Kendall y Kendall**, *Análisis y diseño de sistemas*, capítulo 11. La 8.ª edición (2011) explica mejor la salida impresa. La 10.ª (2020) tiene los ejemplos al día. Están las dos (aula, clase 2).
+- Valacich y George (2020), *Modern Systems Analysis and Design*, 9.ª edición, capítulo 10 (aula, clase 2).
+- Dos textos cortos sobre los diagramas de Warnier-Orr (aula, clase 2).
 
 ### Unidad 2. Interfaces gráficas
 
-- **Galitz (2007)**, *The Essential Guide to User Interface Design*, capítulos 1 y 2.
-- **Shneiderman y otros (2016)**, *Designing the User Interface*, capítulo 7.
+- **Galitz (2007)**, *The Essential Guide to User Interface Design*, capítulos 1 y 2 (aula, clase 3).
+- **Shneiderman y otros (2016)**, *Designing the User Interface*, capítulo 7 (aula, clase 3).
+- [Guía de interfaces de GNOME 2.0](../material/bibliografia/guia-de-interfaces-gnome-2.0.pdf) (168 páginas, en inglés). La cátedra la daba en años anteriores: sirve para ver principios, ventanas, menús y controles con ejemplos.
 - Nielsen Norman Group: [manipulación directa](https://www.nngroup.com/articles/direct-manipulation/) y [usabilidad 101](https://www.nngroup.com/articles/usability-101-introduction-to-usability/).
 
 ### Unidad 2. Web y experiencia de usuario
@@ -121,14 +143,14 @@ Para una duda puntual, la norma: [UML 2.5.1](https://www.omg.org/spec/UML/2.5.1/
 
 ### Unidad 3. SOLID y GRASP
 
-- **Carmona García (2012)**, [*SOLID y GRASP: buenas prácticas hacia el éxito en el desarrollo de software*](https://juan-garcia-carmona.blogspot.com/2012/11/solid-y-grasp-buenas-practicas-hacia-el.html), con [el PDF](https://drive.google.com/file/d/0Bwrrutuw6jsQTkEtYjZhbkNpS3c/view?usp=sharing&resourcekey=0-AVaeFkOGuS-kbdNGh-rczw).
-- **Larman (2004)**, *Applying UML and Patterns*, 3.ª edición, capítulos 17, 18 y 25.
+- **Carmona García (2012)**, [*SOLID y GRASP: buenas prácticas hacia el éxito en el desarrollo de software*](https://juan-garcia-carmona.blogspot.com/2012/11/solid-y-grasp-buenas-practicas-hacia-el.html), con [el PDF](../material/apuntes/solid-y-grasp.pdf).
+- **Larman (2004)**, *Applying UML and Patterns*, 3.ª edición, capítulos 17, 18 y 25. El 17 está en castellano (aula, clase 17).
 - Leiva (2021), [Principios SOLID](https://devexpert.io/principios-solid/).
 - Wirfs-Brock (2009), [«Principles in Practice»](https://www.wirfs-brock.com/PDFs/PrinciplesInPractice.pdf).
 
 ### Unidad 4. Arquitectura
 
-- **Bass, Clements y Kazman (2021)**, *Software Architecture in Practice*, 4.ª edición, capítulos 1, 2, 3, 8 y 9.
+- **Bass, Clements y Kazman (2021)**, *Software Architecture in Practice*, 4.ª edición, capítulos 1, 2, 3, 8 y 9. Está completo (aula, clases 19 y 20).
 - **Sommerville (2016)**, *Software Engineering*, 10.ª edición, capítulos 6 y 17.
 - Sommerville (2020), *Engineering Software Products*, capítulo 6.
 - Richards y Ford (2020), *Fundamentals of Software Architecture*, capítulo 17.
@@ -143,7 +165,7 @@ Para una duda puntual, la norma: [UML 2.5.1](https://www.omg.org/spec/UML/2.5.1/
 
 ### Unidad 6. Patrones
 
-- **Gamma y otros (2002)**, *Patrones de diseño*.
+- **Gamma y otros (2002)**, *Patrones de diseño*. Está completo, en inglés (aula, clase 25).
 - Freeman y Robson (2020), *Head First Design Patterns*, 2.ª edición.
 - [Refactoring Guru](https://refactoring.guru/design-patterns) y [DoFactory](https://www.dofactory.com/net/design-patterns), con ejemplos de código.
 

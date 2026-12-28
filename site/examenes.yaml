@@ -96,6 +96,12 @@ teoricos:
     cuando: 14 de junio de 2023
     clave: propia
     nota: Lo reconstruyeron de memoria quienes lo rindieron. Recordaban el tema de cada pregunta, no siempre las opciones.
+  - id: t1-2021
+    titulo: Primer parcial 2021
+    corto: primer parcial 2021
+    cuando: 7 de julio de 2021
+    clave: oficial
+    nota: Objetos, UML y Proceso Unificado. En la 2 las opciones eran dos, sin «Ambas»; y en la 8 no estaban «Todas» ni «Ninguna». De la 17, la captura muestra dos correctas y que faltaba otra.
   - id: t2-2021
     titulo: Segundo parcial 2021
     corto: segundo parcial 2021

@@ -17,3 +17,6 @@ Thumbs.db
 
 # Se baja aparte y solo hace falta para volver a dibujar
 tools/plantuml.jar
+
+# Los libros de la bibliografía, para leerlos en esta computadora
+/libros/

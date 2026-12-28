@@ -9,6 +9,8 @@ subtitle: "Finales prácticos"
 
 ## Enunciado
 
+Original: [enunciado](../../material/examenes/final-agropecuario.pdf) y [una resolución de estudiantes](../../material/examenes/final-agropecuario.pdf#page=2).
+
 Desde la empresa Agropecuario+ se requiere realizar un sistema que permita realizar el seguimiento completo de las cargas realizadas en sus diferentes campos adheridos a la empresa. Esta aplicación relaciona las empresas agropecuarias, de faenado y empresas de transporte. Cada una de las empresas adheridas deberá registrarse en el sistema, consignando los datos que lo identifican y que pueden ser validados a través de la AFIP. Por el lado de las empresas de transporte podrán agregar los camiones con los cuales cuenta para realizar los traslados. Deberá indicar características de los camiones, como por ejemplo si son simples o dobles, cantidad de animales que pueda cargar, patente, datos del conductor, provincias a las que puede realizar el transporte, entre otros.
 
 Las empresas agropecuarias podrán realizar las búsquedas de los transportes disponibles para realizar el envío con criterios tales como: cantidad que desea enviar, el lugar de destino, etc. Una vez seleccionada la empresa de transporte y acordado el traslado, esto incluye el día y la hora en la que se va a realizar la carga, se informa a la empresa de destino los datos del traslado. La empresa de origen deberá informar, también desde la aplicación la cantidad de animales efectivamente cargados y alguna observación si fuera necesario. Es importante en este punto, tener cargada la información de los permisos para movilizar animales tales como la guía de traslado que se obtiene a través de la ATP.

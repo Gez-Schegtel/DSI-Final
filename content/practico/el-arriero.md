@@ -9,6 +9,8 @@ subtitle: "Parciales prácticos"
 
 ## Enunciado
 
+Original: [enunciado](../../material/examenes/escenarios.pdf#page=7).
+
 «El Arriero» es una empresa discográfica que se encarga de producir álbumes de grupos folclóricos.
 
 Cada grupo musical que se acerca a la recepción de la empresa con un disco de demostración, puede recibir un comprobante de «Recepción de Demo». Este comprobante se emite únicamente para aquellas bandas que cumplan con los criterios enviados semanalmente por el área de marketing. En cada disco de demostración deben incluir el nombre del grupo, los integrantes, el tipo de música que tocan, su antigüedad y los temas incluidos. La decisión de extender el comprobante está a cargo de un Administrador de Cuentas (AC) que se encuentre disponible en base a lo que escuche en el demo.

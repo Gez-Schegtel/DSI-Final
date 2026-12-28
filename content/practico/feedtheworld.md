@@ -9,6 +9,8 @@ subtitle: "Parciales prácticos"
 
 ## Enunciado
 
+Original: [foto del enunciado](../../material/examenes/1p-2022-feedtheworld.pdf). De estudiantes: [clases](../../material/examenes/1p-2022-feedtheworld.pdf#page=2), [secuencia](../../material/examenes/1p-2022-feedtheworld.pdf#page=3), [pantallas](../../material/examenes/1p-2022-feedtheworld.pdf#page=4) y [otra resolución](../../material/examenes/1p-2022-feedtheworld.pdf#page=5).
+
 FeedTheWorld es una empresa emergente cuya misión es reducir el desperdicio de comida en el mundo, esta idea surgió cuando sus dos socios descubrieron la cantidad de comida que era desechada al final del día y que aún estaba en condiciones de ser consumida. Ya han preparado su plan de negocios, pero necesitan una plataforma tecnológica que les ayude a cumplir sus objetivos. Para ello quieren desarrollar una aplicación tanto para Google Play como para el Apple Store, que les permita conectar a los consumidores y los negocios con exceso de mercadería.
 
 Los consumidores se inscriben en la aplicación indicando datos de contacto más comunes, con la única restricción de ser mayor de edad. Los negocios pueden inscribirse indicando su nombre, CUIT, una breve descripción, rubro (restaurant, comida rápida, pastelería, supermercado, frutería, etc.), y su ubicación.

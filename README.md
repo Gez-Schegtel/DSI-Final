@@ -4,7 +4,7 @@
 
 Todo para preparar el final de DSI (UTN FRRe, programa 2026) en un solo lugar. Lo hicimos estudiantes, para estudiantes.
 
-**[Entrar al sitio](../../deployments/github-pages)**. Anda en la computadora y en el celular, no pide cuenta y se acuerda de por dónde vas.
+**Entrar al sitio: [gez-schegtel.github.io/DSI-Final](https://gez-schegtel.github.io/DSI-Final/)**. Anda en la computadora y en el celular, no pide cuenta y se acuerda de por dónde vas.
 
 ## Qué hay
 
@@ -16,9 +16,11 @@ Todo para preparar el final de DSI (UTN FRRe, programa 2026) en un solo lugar. L
 | **9 finales y 11 parciales prácticos** | Enunciado y solución completa, tapada hasta que la pidas. Varios, con las correcciones reales |
 | **Las guías de trabajos prácticos** | Las de 2026 y las de años anteriores, ejercicio por ejercicio, con la resolución tapada |
 | **El material original de 2026** | Guías, consignas, diapositivas y resoluciones de la cátedra, en PDF, y qué leer para cada clase |
-| **40 clases grabadas** | Por tema y con el minuto exacto |
-| **18 exámenes de teoría** | Con las preguntas tal como se tomaron, para rendirlos con reloj y con el puntaje de Moodle, o bajarlos y hacerlos en papel |
-| **461 preguntas y 316 tarjetas** | Explicadas, y dicen en qué examen salieron |
+| **Los apuntes de Deni** | Aprobó este final en el verano de 2026. Están completos, y cada cita de la teoría abre la hoja exacta |
+| **Los exámenes originales** | Los enunciados como se tomaron, entregas corregidas por la cátedra, cuadernos y apuntes de otros años |
+| **41 clases grabadas** | Por tema y con el minuto exacto |
+| **19 exámenes de teoría** | Con las preguntas tal como se tomaron, para rendirlos con reloj y con el puntaje de Moodle, o bajarlos y hacerlos en papel |
+| **472 preguntas y 316 tarjetas** | Explicadas, y dicen en qué examen salieron |
 
 ## Encontré un error, o tengo un examen que falta
 
@@ -35,7 +37,8 @@ Al proponer un cambio se controla solo que no quede nada roto: un enlace, un dia
 | La lista de exámenes | `site/examenes.yaml` |
 | Qué entra en cada bloque | `site/plan.yaml` |
 | Un diagrama | `assets/diagramas/`; en `src/`, de dónde sale cada uno |
-| Un archivo original de la cátedra | `material/`, y se enlaza desde `content/material-original.md` |
+| Un archivo original de la cátedra | `material/2026` o `material/anteriores`, y se enlaza desde `content/material-original.md` |
+| Un examen, una entrega o un apunte de estudiantes | `material/`, en su carpeta, y se enlaza desde `content/originales.md`. Antes de subirlo, tapá los nombres |
 
 Una pregunta de opción múltiple es esto. `examen` dice en cuáles salió y con qué número; si no salió en ninguno, no va.
 
@@ -73,7 +76,7 @@ No hace falta para estudiar. Sirve para ver un cambio antes de proponerlo.
 ```sh
 tools/construir.py            # controla todo y arma build/index.html, que se abre con doble clic
 tools/construir.py --control  # solo controla
-tools/construir.py --un-archivo -o copia.html  # una copia suelta, sin los PDF de material/
+tools/construir.py --un-archivo -o copia.html  # una copia suelta: los PDF de material/ los abre del sitio
 tools/pdf.py                  # los PDF que cambiaron, en build/pdf/
 tools/pdf.py teoria/3.3 oral  # solo algunos
 tools/diagramas.sh            # vuelve a dibujar los diagramas; necesita PlantUML

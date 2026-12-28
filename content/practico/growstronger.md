@@ -9,6 +9,8 @@ subtitle: "Finales prácticos"
 
 ## Enunciado
 
+Original: [enunciado](../../material/examenes/final-growstronger.pdf). De estudiantes: [una resolución](../../material/examenes/final-growstronger.pdf#page=5), [otra con errores](../../material/examenes/final-growstronger.pdf#page=8), para que los encuentres, y [tres más](../../material/examenes/finales-resueltos-en-grupo.pdf).
+
 La empresa «GrowStronger» dedicada a dar solución a la caída del cabello ha lanzado un nuevo servicio que deberá contar con un sitio web desde donde se podrá contratar la opción que más se ajuste a sus clientes.
 
 La idea principal es que se pueda elegir entre las siguientes opciones de tratamiento: para revertir la caída del pelo (uso diario, espuma), para estimular el crecimiento (uso diario, espuma más pastilla) y un combo para maximizar resultados (uso diario, 1 pastilla más espuma 2 veces). Cada una de estas opciones tiene un precio que puede optarse por pagar mensualmente o trimestralmente, luego del cual la suscripción se renueva automáticamente. En caso de querer dar de baja la suscripción podría hacerse en cualquier momento, teniendo en cuenta los tiempos de renovación automática.

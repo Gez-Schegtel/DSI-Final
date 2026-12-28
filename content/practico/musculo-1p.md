@@ -9,6 +9,8 @@ subtitle: "Parciales prácticos"
 
 ## Enunciado
 
+Original: [enunciado](../../material/examenes/1p-2021-musculo.pdf). Entregas corregidas por la cátedra: [una](../../material/examenes/1p-2021-musculo.pdf#page=2) y [otra](../../material/examenes/1p-2021-musculo.pdf#page=7). De estudiantes: [una sin corregir](../../material/examenes/1p-2021-musculo.pdf#page=10) y [diagramas con comentarios](../../material/examenes/1p-2021-musculo.pdf#page=15).
+
 Músculo, es una empresa dedicada al streaming de videos de series de ejercicios en la Web. Cada serie, tiene disponible una lista de rutinas y un nivel asociado, los cuales pueden ser, Principiante, Medio y Avanzado. También, cada Serie tiene, un Nombre de la Serie, una categoría a la cual pertenece y la duración en días, es decir una Serie, puede durar 10 días, 20 días, etc.
 
 Las rutinas de ejercicios tienen una descripción breve sobre lo que trata la rutina, una descripción breve del beneficio obtenido con ella, un video con la rutina, el equipamiento necesario para llevarlo a cabo, y un instructor que guía la rutina. El Instructor, tiene un nombre y apellido, una descripción biográfica, las series en las cuales participa con alguna rutina.

@@ -36,7 +36,7 @@ Por dónde seguir:
 
 ### Finales de 2026
 
-Esto contaron quienes rindieron. Los relatos están en los apuntes de Deni, junto a dos fechas de mesa: 18/02/2026 y 24/02/2026.
+Esto contaron quienes rindieron. Los relatos están en [los apuntes de Deni](../material/deni/presentacion.pdf), junto a dos fechas de mesa: 18/02/2026 y 24/02/2026.
 
 > **Relato 1.** «Me dio a elegir un tema y elegí patrones GRASP y los normales (GoF). De ahí pidió los principios de POO, me hizo relacionar el patrón State con las relaciones de la vista estática y uno de los principios SOLID. Me preguntó para qué servían los GRASP y es para **mantenibilidad** y no para eficiencia.»
 
@@ -105,4 +105,4 @@ No está en ninguna de las fuentes. Preguntalo en la cátedra:
 - **Cuánto dura** el práctico y qué **herramientas** o materiales permiten. Para tener una idea: el parcial práctico de 2021, que era parecido, se hacía a mano y duraba **dos horas**.
 - Si hay que **aprobar** el práctico para pasar al oral, y con cuánto. En la escala de 2023, el **6** (de 60 a 69 puntos) es «Aprobado».
 
-*Fuentes: presentación de los apuntes de Deni, que aprobó este final en el verano de 2026, p. 1-3; modelos de final y «Preguntero de teoría» (Bonus tracks); programa 2026.*
+*Fuentes: [presentación de los apuntes de Deni](../material/deni/presentacion.pdf), que aprobó este final en el verano de 2026, p. 1-3; modelos de final y «Preguntero de teoría» (Bonus tracks); programa 2026.*

@@ -489,7 +489,7 @@ const opcionesHtml = (q, orden, r, corregida) => q.fi ? parejasHtml(q, orden, r,
   const si = q.ok.includes(i), m = r?.includes(i), t = !corregida ? '' : corregida === 'clave' ? (si ? 'Correcta' : '') : si ? (m ? 'Bien' : q.tipo === 'multiple' ? 'También era correcta' : 'Era esta') : m ? 'No era' : '';
   return `<li><label class="opcion ${corregida ? (si ? 'si' : m ? 'no' : '') : ''}"><input type="${q.tipo === 'multiple' ? 'checkbox' : 'radio'}" name="op-${q.id}" id="op-${q.id}-${i}" value="${i}" ${m ? 'checked' : ''} ${corregida ? 'disabled' : ''}><span>${q.o[i]}${t ? `<em class="fallo">${t}</em>` : ''}</span></label></li>`; }).join('')}</ul>`;
 const salioEn = (q, menos) => { const l = [...new Set(q.ex.map(([x]) => x))].filter(x => x !== menos); return l.length ? `${menos ? 'También salió en' : 'Salió en'}: ${l.map(x => `<a href="#examen-${x}">${EXAM[x].corto}</a>`).join(', ')}. ` : ''; };
-const explicar = (q, menos) => `<div class="explica">${q.e}</div><p class="fuentes">${FUERA.has(q.u) ? 'Fuera del programa 2026. ' : ''}${salioEn(q, menos)}Fuente: ${esc(q.f)}.</p>`;
+const explicar = (q, menos) => `<div class="explica">${q.e}</div><p class="fuentes">${FUERA.has(q.u) ? 'Fuera del programa 2026. ' : ''}${salioEn(q, menos)}Fuente: ${q.f}.</p>`;
 const sesPreguntas = (s, foco) => {
   if (s.i >= s.ids.length) return finPreguntas(s);
   const q = PREG[s.ids[s.i]], sim = s.modo === 'simulacro', ver = s.fase === 'ver', r = s.resp[q.id], ultimaQ = s.i === s.ids.length - 1;

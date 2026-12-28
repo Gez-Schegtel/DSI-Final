@@ -9,6 +9,8 @@ subtitle: "Finales prácticos"
 
 ## Enunciado
 
+Original: [enunciado](../../material/examenes/escenarios.pdf#page=9).
+
 **Ejercicio 1.** La Asociación Argentina de Astronomía desea implementar un sistema para el manejo de hallazgos de meteoritos en territorio argentino. En una reunión mantenida con el presidente de la entidad nos ha delineado las funcionalidades y características principales de dicho sistema:
 
 - Disponibilidad web.

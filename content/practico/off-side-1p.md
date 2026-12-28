@@ -9,6 +9,8 @@ subtitle: "Parciales prácticos"
 
 ## Enunciado del tema 1
 
+Original: [tema 1](../../material/examenes/1p-2020-off-side.pdf) y [tema 2](../../material/examenes/1p-2020-off-side.pdf#page=2). Entregas corregidas por la cátedra: [una de 84 puntos](../../material/examenes/1p-2020-off-side.pdf#page=3), [una de 90](../../material/examenes/1p-2020-off-side.pdf#page=6) y [una tercera](../../material/examenes/1p-2020-off-side.pdf#page=9).
+
 El club «Off-Side» está organizando un campeonato de fútbol 5, y desea desarrollar una aplicación web para permitir la pre-inscripción de los equipos y el seguimiento de los partidos. El jugador debe darse de alta ingresando sus datos incluyendo DNI, Nombre y Apellido, Teléfono, y Fecha de Nacimiento. Para poder agregar jugadores a un equipo es necesario que el equipo se encuentre dado de alta previamente. Se debe considerar la posibilidad de agregar jugador a un equipo con el DNI y nombre del equipo se deberá verificar que la persona y el equipo existan. También se debe considerar que la persona que se quiere agregar al equipo no esté en otro equipo y que además el equipo al que se quiere agregar no esté completo (en cada equipo se podrán anotar de 5 a 7 jugadores, indicando si son titulares o suplentes) para luego dar de alta. Si se cumplen las condiciones se confirma la transacción y se le imprimirá un comprobante.
 
 A partir del día previo al comienzo del torneo los participantes podrán consultar la fecha, hora, cancha y oponente del partido, como así también ir conociendo los resultados a medida que transcurre la competencia.

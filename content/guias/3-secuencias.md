@@ -13,7 +13,7 @@ Para resolver sin ver las respuestas, bajá el original: [guía 3, en PDF](../..
 
 ## Antes de empezar: cómo se nombra una lista
 
-En una clase de 2020 la cátedra explicó con dos búsquedas cómo se dibuja una lista en UML 2. Hay una `Empresa` que **tiene** muchos `Empleado`, y se busca uno por DNI y varios por apellido.
+En [una clase de 2020](https://youtu.be/ZjrKSGgusFA) la cátedra explicó con dos búsquedas cómo se dibuja una lista en UML 2. Hay una `Empresa` que **tiene** muchos `Empleado`, y se busca uno por DNI y varios por apellido.
 
 ![Buscar un empleado por DNI: se recorre la lista y se guarda el que coincide](../../assets/diagramas/g3-empleado-dni.svg)
 

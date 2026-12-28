@@ -9,6 +9,8 @@ subtitle: "Parciales prácticos"
 
 ## Enunciado
 
+Original: [enunciado](../../material/examenes/r1-2021-club-ecuestre.pdf). De estudiantes: [clases](../../material/examenes/r1-2021-club-ecuestre.pdf#page=2) e [informe con su Warnier-Orr](../../material/examenes/r1-2021-club-ecuestre.pdf#page=3).
+
 Un club ecuestre a través de su sitio web pone a disposición de sus socios la reserva de establos para guardar los caballos, además ofrece cursos de equitación y paseos. Para poder ser socio es necesario registrarse a través de completar un formulario con datos personales y seleccionar la forma de pago de la cuota mensual (puede hacerse desde el sitio web a través de las plataformas habilitadas o seleccionar débito automático).
 
 La reserva de los establos que solo pueden realizar los socios se realiza seleccionando los espacios disponibles y cuenta con varios servicios de limpieza y atención a los caballos.
