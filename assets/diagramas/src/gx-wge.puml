@@ -1,0 +1,63 @@
+@startuml
+!include _estilo.iuml
+class Juego {
+  - nivelActual: int
+  + iniciar(): void
+  + pasarDeNivel(): void
+  + terminar(): void
+}
+class Heroe {
+  - vidas: int = 3
+  - posicion: Punto
+  + mover(d: Direccion): void
+  + saltar(): void
+  + disparar(): void
+  + perderVida(): void
+  + estaVivo(): boolean
+}
+class Nivel {
+  - numero: int
+  - nombre: string
+  + agregarElemento(e: Elemento): void
+  + actualizar(): void
+  + estaSuperado(): boolean
+}
+abstract class Elemento {
+  # posicion: Punto
+  # tamanio: Tamanio
+  + dibujar(): void
+  + {abstract} actualizar(): void
+}
+abstract class Enemigo {
+  # velocidad: int
+  + actualizar(): void
+  + {abstract} mover(): void
+  + {abstract} disparar(): void
+  + chocar(h: Heroe): void
+}
+class Decorado {
+  - animacion: Animacion [0..1]
+  + actualizar(): void
+}
+class Monstruo {
+  + mover(): void
+  + disparar(): void
+}
+class Nave {
+  + mover(): void
+  + disparar(): void
+}
+class Tanque {
+  + mover(): void
+  + disparar(): void
+}
+Juego "1   " *-- "10" Nivel
+Juego "1" *-right- "1" Heroe
+Nivel "1   " *-- "1..*" Elemento
+Elemento <|-- Enemigo
+Elemento <|-- Decorado
+Enemigo <|-- Monstruo
+Enemigo <|-- Nave
+Enemigo <|-- Tanque
+Enemigo ..> Heroe : <<use>>
+@enduml

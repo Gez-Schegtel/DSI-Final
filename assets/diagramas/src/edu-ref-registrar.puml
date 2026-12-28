@@ -1,0 +1,20 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+participant ":CTRLAgregarPaisaje" as C
+participant ":NewEducation" as S
+participant "p: PaisajeAprendizaje" as P
+participant "a: Actividad" as AC
+participant "cur: Curso" as K
+C -> S ++ : agregarPaisaje(cur, nombre, LD)
+create P
+S --> P : create(nombre)
+loop por cada d en LD
+  create AC
+  S --> AC : create(d.descripcion, d.ta, d.n, d.i)
+  S -> P : add(a)
+end
+S -> K : setPaisaje(p)
+return p
+@enduml

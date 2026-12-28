@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="744" viewBox="-14.0 -14.0 880.0 744.0" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>DevTrack: clases que realizan «Registrar ticket»</title><rect x="-14.0" y="-14.0" width="880.0" height="744.0" fill="#ffffff"/><rect x="0.0" y="0.0" width="205.0" height="115.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="102.5" y="18.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">UIRegistrarTicket</text>
+<path d="M0.0 26.0 L205.0 26.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M0.0 38.0 L205.0 38.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="9.0" y="54.0" font-size="13" text-anchor="start" fill="#1f2933">+ create()</text>
+<text x="9.0" y="71.0" font-size="13" text-anchor="start" fill="#1f2933">+ pedirDatos(LPr, LPri)</text>
+<text x="9.0" y="88.0" font-size="13" text-anchor="start" fill="#1f2933">+ mostrarResumen(resumen)</text>
+<text x="9.0" y="105.0" font-size="13" text-anchor="start" fill="#1f2933">+ mostrarConfirmacion(t)</text>
+<rect x="262.0" y="0.0" width="250.0" height="98.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="387.0" y="18.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">CTRLRegistrarTicket</text>
+<path d="M262.0 26.0 L512.0 26.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M262.0 38.0 L512.0 38.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="271.0" y="54.0" font-size="13" text-anchor="start" fill="#1f2933">+ create()</text>
+<text x="271.0" y="71.0" font-size="13" text-anchor="start" fill="#1f2933">+ ingresarDatos(desc, pr, pri, enlace)</text>
+<text x="271.0" y="88.0" font-size="13" text-anchor="start" fill="#1f2933">+ confirmar()</text>
+<rect x="590.0" y="0.0" width="262.0" height="112.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="721.0" y="18.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">DevTrack</text>
+<path d="M590.0 26.0 L852.0 26.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="599.0" y="42.0" font-size="13" text-anchor="start" fill="#1f2933">- nombre: string</text>
+<text x="599.0" y="59.0" font-size="13" text-anchor="start" fill="#1f2933">- prioridades: List&lt;string&gt;</text>
+<path d="M590.0 69.0 L852.0 69.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="599.0" y="85.0" font-size="13" text-anchor="start" fill="#1f2933">+ getPrioridades()</text>
+<text x="599.0" y="102.0" font-size="13" text-anchor="start" fill="#1f2933">+ agregarTicket(desc, pr, pri, enlace, d)</text>
+<rect x="0.0" y="190.0" width="160.0" height="64.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="80.0" y="208.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">CTRLSesion</text>
+<path d="M0.0 216.0 L160.0 216.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M0.0 228.0 L160.0 228.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="9.0" y="244.0" font-size="13" text-anchor="start" fill="#1f2933">+ getUsuario()</text>
+<rect x="262.0" y="190.0" width="190.0" height="78.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="357.0" y="208.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">PasarelaTrello</text>
+<path d="M262.0 216.0 L452.0 216.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="271.0" y="232.0" font-size="13" text-anchor="start" fill="#1f2933">- url: string</text>
+<path d="M262.0 242.0 L452.0 242.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="271.0" y="258.0" font-size="13" text-anchor="start" fill="#1f2933">+ existeTarjeta(enlace)</text>
+<rect x="0.0" y="370.0" width="176.0" height="95.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="88.0" y="388.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Desarrollador</text>
+<path d="M0.0 396.0 L176.0 396.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="9.0" y="412.0" font-size="13" text-anchor="start" fill="#1f2933">- nombre: string</text>
+<text x="9.0" y="429.0" font-size="13" text-anchor="start" fill="#1f2933">- email: string</text>
+<path d="M0.0 439.0 L176.0 439.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="9.0" y="455.0" font-size="13" text-anchor="start" fill="#1f2933">+ getEquipo()</text>
+<rect x="262.0" y="370.0" width="236.0" height="163.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="380.0" y="388.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Ticket</text>
+<path d="M262.0 396.0 L498.0 396.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="271.0" y="412.0" font-size="13" text-anchor="start" fill="#1f2933">- numero: int</text>
+<text x="271.0" y="429.0" font-size="13" text-anchor="start" fill="#1f2933">- descripcion: string</text>
+<text x="271.0" y="446.0" font-size="13" text-anchor="start" fill="#1f2933">- prioridad: string</text>
+<text x="271.0" y="463.0" font-size="13" text-anchor="start" fill="#1f2933">- estado: string</text>
+<text x="271.0" y="480.0" font-size="13" text-anchor="start" fill="#1f2933">- enlaceTrello: string</text>
+<text x="271.0" y="497.0" font-size="13" text-anchor="start" fill="#1f2933">- fecha: Date</text>
+<path d="M262.0 507.0 L498.0 507.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="271.0" y="523.0" font-size="13" text-anchor="start" fill="#1f2933">+ create(desc, pr, pri, enlace, d)</text>
+<rect x="628.0" y="370.0" width="170.0" height="69.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="713.0" y="388.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Proyecto</text>
+<path d="M628.0 396.0 L798.0 396.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="637.0" y="412.0" font-size="13" text-anchor="start" fill="#1f2933">- nombre: string</text>
+<text x="637.0" y="429.0" font-size="13" text-anchor="start" fill="#1f2933">- cliente: string</text>
+<rect x="300.0" y="600.0" width="160.0" height="78.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="380.0" y="618.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Equipo</text>
+<path d="M300.0 626.0 L460.0 626.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="309.0" y="642.0" font-size="13" text-anchor="start" fill="#1f2933">- nombre: string</text>
+<path d="M300.0 652.0 L460.0 652.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="309.0" y="668.0" font-size="13" text-anchor="start" fill="#1f2933">+ getProyectos()</text>
+<path d="M205.0 40.0 L262.0 40.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="211.0" y="34.0" font-size="13" text-anchor="start" fill="#1f2933">1</text>
+<text x="250.0" y="34.0" font-size="13" text-anchor="start" fill="#1f2933">1</text>
+<path d="M512.0 40.0 L590.0 40.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M579.0 34.0 L590.0 40.0 L579.0 46.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="518.0" y="34.0" font-size="13" text-anchor="start" fill="#1f2933">1</text>
+<text x="566.0" y="34.0" font-size="13" text-anchor="start" fill="#1f2933">1</text>
+<path d="M357.0 98.0 L357.0 190.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M363.0 179.0 L357.0 190.0 L351.0 179.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="366.0" y="114.0" font-size="13" text-anchor="start" fill="#1f2933">1</text>
+<text x="366.0" y="179.0" font-size="13" text-anchor="start" fill="#1f2933">1</text>
+<path d="M292.0 98.0 L292.0 146.0 L80.0 146.0 L80.0 190.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M86.0 179.0 L80.0 190.0 L74.0 179.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="278.0" y="114.0" font-size="13" text-anchor="start" fill="#1f2933">1</text>
+<text x="89.0" y="179.0" font-size="13" text-anchor="start" fill="#1f2933">1</text>
+<path d="M80.0 254.0 L80.0 370.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M86.0 359.0 L80.0 370.0 L74.0 359.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="89.0" y="270.0" font-size="13" text-anchor="start" fill="#1f2933">1</text>
+<text x="89.0" y="359.0" font-size="13" text-anchor="start" fill="#1f2933">1</text>
+<text x="94.0" y="316.0" font-size="12" text-anchor="start" fill="#1f2933" font-style="italic">autenticó a</text>
+<path d="M620.0 130.0 L620.0 330.0 L380.0 330.0 L380.0 370.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="620.0,112.0 614.5,121.0 620.0,130.0 625.5,121.0" fill="#1f2933" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="629.0" y="137.0" font-size="13" text-anchor="start" fill="#1f2933">1</text>
+<text x="388.0" y="362.0" font-size="13" text-anchor="start" fill="#1f2933">*</text>
+<text x="450.0" y="324.0" font-size="12" text-anchor="start" fill="#1f2933" font-style="italic">registra</text>
+<path d="M828.0 130.0 L828.0 716.0 L30.0 716.0 L30.0 465.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="828.0,112.0 822.5,121.0 828.0,130.0 833.5,121.0" fill="#1f2933" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M380.0 716.0 L380.0 678.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="836.0" y="137.0" font-size="13" text-anchor="start" fill="#1f2933">1</text>
+<text x="38.0" y="481.0" font-size="13" text-anchor="start" fill="#1f2933">*</text>
+<text x="388.0" y="694.0" font-size="13" text-anchor="start" fill="#1f2933">1..*</text>
+<path d="M262.0 410.0 L176.0 410.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M187.0 416.0 L176.0 410.0 L187.0 404.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="250.0" y="404.0" font-size="13" text-anchor="start" fill="#1f2933">*</text>
+<text x="190.0" y="404.0" font-size="13" text-anchor="start" fill="#1f2933">0..1</text>
+<text x="219.0" y="426.0" font-size="12" text-anchor="middle" fill="#1f2933" font-style="italic">asignado a</text>
+<path d="M498.0 410.0 L628.0 410.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M617.0 404.0 L628.0 410.0 L617.0 416.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="504.0" y="404.0" font-size="13" text-anchor="start" fill="#1f2933">*</text>
+<text x="604.0" y="404.0" font-size="13" text-anchor="start" fill="#1f2933">1</text>
+<text x="563.0" y="426.0" font-size="12" text-anchor="middle" fill="#1f2933" font-style="italic">es de</text>
+<path d="M110.0 465.0 L110.0 640.0 L300.0 640.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M289.0 634.0 L300.0 640.0 L289.0 646.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="118.0" y="481.0" font-size="13" text-anchor="start" fill="#1f2933">1..*</text>
+<text x="276.0" y="634.0" font-size="13" text-anchor="start" fill="#1f2933">1</text>
+<text x="205.0" y="656.0" font-size="12" text-anchor="middle" fill="#1f2933" font-style="italic">integra</text>
+<path d="M460.0 640.0 L713.0 640.0 L713.0 439.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M707.0 450.0 L713.0 439.0 L719.0 450.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="466.0" y="634.0" font-size="13" text-anchor="start" fill="#1f2933">1</text>
+<text x="722.0" y="461.0" font-size="13" text-anchor="start" fill="#1f2933">1..*</text>
+<text x="586.5" y="656.0" font-size="12" text-anchor="middle" fill="#1f2933" font-style="italic">trabaja en</text></svg>

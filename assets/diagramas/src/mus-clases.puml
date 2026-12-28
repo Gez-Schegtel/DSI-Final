@@ -1,0 +1,83 @@
+@startuml
+!include _estilo.iuml
+class Musculo {
+  - url: string
+  + UnirUsuarioASeriePorEmail(email, nombreSerie)
+}
+class Usuario {
+  - nombreApellido: string
+  - fechaNacimiento: Date
+  - ciudad: string
+  - pais: string
+  - email: string
+  - contrasena: string
+  + tieneSuscripcionActiva()
+  + unirseASerie(s, fecha)
+  - add(pa)
+}
+class Suscripcion {
+  - fechaInicio: Date
+  - fechaFin: Date
+  - estado: string
+  + estaActiva()
+}
+class TipoSuscripcion {
+  - nombre: string
+  - meses: int
+  - precio: decimal
+}
+class Serie {
+  - nombre: string
+  - dias: int
+  + getPrimeraRutina()
+}
+class Categoria {
+  - nombre: string
+}
+class Nivel {
+  - nombre: string
+}
+class Rutina {
+  - titulo: string
+  - descripcion: string
+  - beneficio: string
+  + getVideo()
+}
+class Video {
+  - url: string
+  - duracion: int
+}
+class Equipamiento {
+  - nombre: string
+}
+class Instructor {
+  - nombreApellido: string
+  - biografia: string
+}
+class Participacion {
+  - fechaInicio: Date
+  - fechaFin: Date
+  + create(s, fecha)
+  + cerrar(fecha)
+}
+class Avance {
+  - fecha: Date
+  - finalizada: boolean
+}
+Musculo "1" *--> "*" Usuario : registra
+Musculo "1" *--> "*" Serie : ofrece
+Musculo "1" *--> "*" Instructor : contrata
+Musculo "1" *--> "3" TipoSuscripcion : vende
+Usuario "1" *--> "*" Suscripcion : contrata
+Usuario "1" *--> "*" Participacion : se une con
+Suscripcion "*" --> "1" TipoSuscripcion : es
+Participacion "*" -> "1" Serie : a la
+Participacion "1" *--> "*" Avance : registra
+Avance "*" --> "1" Rutina : de la
+Serie "*" --> "1" Categoria : pertenece a
+Serie "*" --> "1" Nivel : tiene
+Serie "*" --> "1..*" Rutina : incluye
+Rutina "1" *--> "1" Video : se ve en
+Rutina "*" --> "*" Equipamiento : necesita
+Instructor "1" <-- "*" Rutina : la guía
+@enduml

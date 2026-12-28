@@ -1,0 +1,33 @@
+@startsalt
+skinparam defaultFontName "Liberation Sans"
+skinparam defaultFontSize 14
+{
+  {+
+    { <b>CIELO</b> | . | Check-in }
+    ==
+    { Código de reserva * | "AB12CD      " }
+    { Apellido * | "Sosa            " }
+    { [Buscar mi vuelo] }
+  } | {+
+    { <b>CIELO</b> | . | Paso 2 de 3 }
+    ==
+    { <b>CL 204 Resistencia - Córdoba</b> }
+    { 14/11 a las 09:30 · Ana Sosa }
+    {#
+      . | A | B | . | C | D
+      10 | [X] | [ ] | . | [ ] | [X]
+      11 | [ ] | (X) | . | [X] | [X]
+      12 E | [ ] | [ ] | . | [ ] | [ ]
+    }
+    { [X] ocupado | (X) elegido | E: fila de emergencia }
+    { Asiento elegido: <b>11 B, pasillo</b> }
+    { [Volver] | [Confirmar asiento 11 B] }
+  } | {+
+    { <b>CIELO</b> | . | Paso 3 de 3 }
+    ==
+    { <b>Listo: tenés el asiento 11 B</b> }
+    { Te mandamos el boarding pass a a…@correo.com }
+    { [Descargar boarding pass] | [Terminar] }
+  }
+}
+@endsalt

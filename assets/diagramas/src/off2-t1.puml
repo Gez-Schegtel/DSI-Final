@@ -1,0 +1,56 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+actor "Jugador" as A
+participant ":UIAgregarJugador" as UI
+participant ":CTRLAgregarJugador" as C
+participant ":OffSide" as S
+participant "p: Persona" as P
+participant "eq: Equipo" as E
+create C
+A --> C : create()
+activate C
+create UI
+C --> UI : create()
+C -> UI ++ : pedirEmail()
+UI -> A : pide el correo
+A --> UI : correo
+UI -> C : ingresarEmail(email)
+deactivate UI
+C -> S ++ : getPersona(email)
+return p
+C -> UI ++ : pedirContrasena()
+UI -> A : pide la contraseña
+A --> UI : contraseña
+UI -> C : ingresarContrasena(c)
+deactivate UI
+C -> P ++ : validarContrasena(c)
+return verdadero
+C -> UI ++ : pedirEquipo()
+UI -> A : pide equipo y clave
+A --> UI : nombre y clave
+UI -> C : ingresarEquipo(nombre, clave)
+deactivate UI
+C -> S ++ : getEquipo(nombre)
+return eq
+C -> E ++ : validarClave(clave)
+return verdadero
+C -> E ++ : estaCompleto()
+return falso
+C -> UI ++ : mostrarResumen(p, eq)
+UI -> A : resumen
+A --> UI : confirma
+UI -> C : confirmar()
+deactivate UI
+C -> S ++ : agregarJugador(p, eq)
+S -> E : add(p)
+S -> P : add(eq)
+return
+C -> UI ++ : mostrarConfirmacion()
+UI -> A : ya estás en el equipo
+deactivate UI
+C -> UI : destroy()
+destroy UI
+destroy C
+@enduml

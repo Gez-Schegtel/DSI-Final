@@ -1,0 +1,39 @@
+@startuml
+!include _estilo.iuml
+skinparam roundCorner 22
+skinparam nodesep 30
+skinparam ranksep 40
+hide empty description
+state "Ingreso" as I
+state "Sesión iniciada" as S {
+  state "Inicio" as H
+  state "Materias dictadas" as M
+  state "Tribunales" as T
+  state "Actas de examen" as A
+  state "Contraseña" as C : cambiar / guardar la nueva
+  state "Correo" as E : cambiar / guardar el nuevo
+  state "Una materia" as MA : exportar notas / descargar la planilla
+  state "Notas de un parcial" as N
+  state "Regularidad" as R
+  state "Importar notas" as IM : examinar / elegir el archivo
+  state "Estadísticas" as ES
+  state "Alumnos del acta" as AA
+  [*] --> H
+  M --> MA : elegir materia
+  MA --> N : notas
+  N --> MA : grabar
+  MA --> IM : importar
+  MA --> ES : estadísticas
+  MA --> R : regularidad
+  R --> MA : grabar
+  A --> AA : ver alumnos
+}
+[*] --> I
+I --> S : acceder\n[datos válidos]
+S --> I : salir
+S --> M : materias
+S --> T : tribunales
+S --> A : actas
+S --> C : contraseña
+S --> E : correo
+@enduml

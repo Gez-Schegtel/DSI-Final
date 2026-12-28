@@ -1,0 +1,71 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+actor "Responsable\ndel grupo" as A
+participant ":UISolicitarCompra" as UI
+participant ":CTRLSolicitarCompra" as C
+participant ":SecretariaCyT" as S
+participant ":CTRLSesion" as CS
+participant "resp: Responsable" as RE
+participant "LG(g): Grupo" as G
+participant "LR(r): Rubro" as R
+create C
+A --> C : create()
+activate C
+create UI
+C --> UI : create()
+C -> CS ++ : getResponsable()
+return resp
+C -> RE ++ : getGrupos()
+return LG
+C -> S ++ : getAreas()
+return LA
+C -> UI ++ : mostrarGrupos(LG, LA)
+UI -> A : grupos y áreas
+A --> UI : grupo y área
+UI -> C : elegirGrupo(g, a)
+C -> G ++ : getProyectos()
+return LP
+C -> UI : mostrarProyectos(LP)
+UI -> A : proyectos del grupo
+A --> UI : proyecto
+UI -> C : elegirProyecto(p)
+deactivate UI
+C -> S ++ : getRubros()
+return LR
+C -> S ++ : getProveedores()
+return LPv
+C -> UI ++ : mostrarRubros(LR)
+UI -> A : rubros
+loop mientras agregue artículos
+  A --> UI : rubro
+  UI -> C : elegirRubro(r)
+  C -> R ++ : getArticulos()
+  return LAr
+  C -> UI : mostrarArticulos(LAr)
+  UI -> A : artículos del rubro
+  A --> UI : artículo y sus datos
+  UI -> C : ingresarArticulo(art, d)
+  C -> UI : pedirProveedores(total, LPv)
+  UI -> A : total y proveedores
+  A --> UI : tres proveedores o más
+  UI -> C : sugerirProveedores(LPS)
+  C -> UI : mostrarParcial(LI, total)
+  UI -> A : lo cargado y el total
+end
+A --> UI : terminar
+UI -> C : terminar()
+C -> UI : mostrarResumen(LI, total)
+UI -> A : resumen
+A --> UI : confirma
+UI -> C : confirmar()
+deactivate UI
+ref over C, S : Registrar solicitud\n(devuelve sol)
+C -> UI ++ : mostrarConfirmacion(sol)
+UI -> A : número y fecha
+deactivate UI
+C -> UI : destroy()
+destroy UI
+destroy C
+@enduml

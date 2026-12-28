@@ -1,0 +1,23 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+participant ":CTRLAgregarOdontograma" as C
+participant ":SonrisaFeliz" as S
+participant "o: Odontograma" as O
+participant "it: Item" as I
+participant "p: Paciente" as P
+C -> S ++ : agregarOdontograma(p, od, LD)
+create O
+S --> O : create(od)
+loop por cada dato de LD
+  create I
+  S --> I : create(dato)
+  note right: ItemDental si trae diente,\nItemGeneral si trae frecuencia
+  S -> O : add(it)
+end
+S -> P : setOdontograma(o)
+S -> O ++ : imprimir()
+return
+return o
+@enduml

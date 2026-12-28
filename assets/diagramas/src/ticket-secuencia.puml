@@ -1,0 +1,51 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+actor "Desarrollador" as A
+participant ":UIRegistrarTicket" as UI
+participant ":CTRLRegistrarTicket" as C
+participant ":CTRLSesion" as SE
+participant "d: Desarrollador" as D
+participant "eq: Equipo" as EQ
+participant ":PasarelaTrello" as PT
+participant ":DevTrack" as S
+create C
+A --> C : create()
+activate C
+create UI
+C --> UI : create()
+C -> SE ++ : getUsuario()
+return d
+C -> D ++ : getEquipo()
+return eq
+C -> EQ ++ : getProyectos()
+return LPr
+C -> S ++ : getPrioridades()
+return LPri
+C -> UI ++ : pedirDatos(LPr, LPri)
+UI -> A : formulario
+A --> UI : descripción, proyecto,\nprioridad, enlace
+UI -> C : ingresarDatos(\ndesc, pr, pri, enlace)
+deactivate UI
+C -> PT ++ : existeTarjeta(enlace)
+return verdadero
+C -> UI ++ : mostrarResumen(resumen)
+UI -> A : resumen
+A --> UI : confirma
+UI -> C : confirmar()
+deactivate UI
+C -> S ++ : agregarTicket(desc, pr, pri, enlace, d)
+participant "t: Ticket" as T
+participant "LT(*): Ticket" as LT
+create T
+S --> T : create(...)
+S -> LT : add(t)
+return t
+C -> UI ++ : mostrarConfirmacion(t)
+UI -> A : número de ticket
+deactivate UI
+C -> UI : destroy()
+destroy UI
+destroy C
+@enduml

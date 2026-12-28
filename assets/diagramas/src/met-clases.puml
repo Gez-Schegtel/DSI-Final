@@ -1,0 +1,69 @@
+@startuml
+!include _estilo.iuml
+class UIReportarMeteorito {
+  + create()
+  + pedirDatos(LCL)
+  + pedirContacto()
+  + mostrarResumen(datos, fechaHora)
+  + mostrarConfirmacion(m)
+}
+class CTRLReportarMeteorito {
+  + create()
+  + ingresarDatos(datos, n1, n2)
+  + ingresarContacto(fechaHora)
+  + confirmar()
+}
+class AsociacionAstronomia {
+  - sitioWeb: string
+  + getClasificaciones()
+  + estaEnArgentina(lat, lon)
+  + agregarMeteorito(rep, datos, n2, fechaHora)
+}
+class Persona {
+  - dni: int
+  - nombreApellido: string
+  - email: string
+  - telefono: string
+  + add(m)
+}
+class Meteorito {
+  - numero: int
+  - fechaHallazgo: Date
+  - latitud: decimal
+  - longitud: decimal
+  - foto: Imagen
+  - tamanio: decimal
+  - peso: decimal
+  - contacto: Date
+  - estado: string
+  + create(rep, datos, n2, fechaHora)
+  + add(an)
+}
+class Clasificacion {
+  - nombre: string
+  - nivel: int
+  + getSubniveles()
+}
+class Analisis {
+  - fecha: Date
+  - resultado: string
+  - esConcluyente: boolean
+  + create(lab, fecha)
+}
+class Laboratorio {
+  - nombre: string
+  - esAltaComplejidad: boolean
+}
+UIReportarMeteorito "1" - "1" CTRLReportarMeteorito
+CTRLReportarMeteorito "1" -> "1" AsociacionAstronomia
+AsociacionAstronomia "1" *--> "*" Persona : registra
+AsociacionAstronomia "1" *--> "*" Meteorito : recibe
+AsociacionAstronomia "1" *--> "*" Clasificacion : usa
+AsociacionAstronomia "1" *--> "*" Laboratorio : trabaja con
+Meteorito "*" <--> "1" Persona : lo reporta
+Meteorito "*" --> "1" Clasificacion : es
+Meteorito "1" *--> "*" Analisis : pasa por
+Clasificacion "0..1" *--> "*" Clasificacion : contiene
+Analisis "*" --> "0..1" Laboratorio : se hace en
+Analisis "*" --> "0..1" Persona : lo hace
+@enduml

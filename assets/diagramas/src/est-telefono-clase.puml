@@ -1,0 +1,29 @@
+@startuml
+!include _estilo.iuml
+skinparam roundCorner 22
+hide empty description
+state "Colgado" as C
+state "En uso" as U {
+  state "Con tono" as T
+  state "Marcando" as M
+  state "Conectando" as X : do / intentar conectar
+  state "Hablando" as H
+  state fin <<end>>
+  [*] --> T : / dar tono
+  T --> M : dígito /\nagregar dígito
+  T --> fin : after(15 s)
+  M --> M : dígito /\nagregar dígito
+  M --> fin : after(15 s)
+  M --> X : [número completo]
+  X --> fin : [ocupado]
+  X --> H : [no ocupado] /\nconectar
+  H --> fin : cuelga el otro /\navisar
+}
+state "Desconectado" as D : do / dar tono de desconexión
+[*] --> C : inicializar
+C --> [*] : desenchufar
+C --> U : descolgar
+U --> C : colgar /\ndesconectar
+U --> D
+D --> C : colgar
+@enduml

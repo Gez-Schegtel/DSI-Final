@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="688" height="458" viewBox="-14.0 -14.0 688.0 458.0" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Layout de la grilla de la bienal: corte de control por fecha y, adentro, por escenario</title><rect x="-14.0" y="-14.0" width="688.0" height="458.0" fill="#ffffff"/><rect x="0" y="0" width="660" height="430" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="16.0" y="14.0" width="150.0" height="30.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="91.0" y="33.0" font-size="11" text-anchor="middle" fill="#1f2933">Fundación Urunday</text>
+<text x="518.0" y="28.0" font-size="11" text-anchor="start" fill="#1f2933">Página</text>
+<path d="M558 21 V30 H588 V21" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="594.0" y="28.0" font-size="11" text-anchor="start" fill="#1f2933">de</text>
+<path d="M612 21 V30 H642 V21" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="518.0" y="50.0" font-size="11" text-anchor="start" fill="#1f2933">Emitido el</text>
+<path d="M576 43 V52 H642 V43" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="167.0" y="80.0" font-size="13" text-anchor="start" fill="#1f2933" font-weight="bold">Bienal de Esculturas</text>
+<path d="M302.83367187500005 73 V82 H352.83367187500005 V73" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="327.8" y="79.0" font-size="11" text-anchor="middle" fill="#1f2933">año</text>
+<text x="360.8" y="80.0" font-size="13" text-anchor="start" fill="#1f2933" font-weight="bold">: grilla de actividades</text>
+<path d="M12.0 96.0 L648.0 96.0" fill="none" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+<text x="16.0" y="118.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Fecha:</text>
+<path d="M60 111 V120 H230 V111" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="28.0" y="140.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Escenario:</text>
+<path d="M94 133 V142 H294 V133" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="310.0" y="140.0" font-size="12" text-anchor="start" fill="#1f2933">Ubicación:</text>
+<path d="M376 133 V142 H644 V133" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="67.0" y="162.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Desde</text>
+<text x="131.0" y="162.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Hasta</text>
+<text x="293.0" y="162.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Actividad</text>
+<text x="478.0" y="162.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Tipo</text>
+<text x="591.0" y="162.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">A cargo de</text>
+<path d="M40 177 V186 H94 V177" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M104 177 V186 H158 V177" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M168 177 V186 H418 V177" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M428 177 V186 H528 V177" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M538 177 V186 H644 V177" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="67.0" y="206.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="131.0" y="206.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="293.0" y="206.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="478.0" y="206.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="591.0" y="206.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<path d="M40 221 V230 H94 V221" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M104 221 V230 H158 V221" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M168 221 V230 H418 V221" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M428 221 V230 H528 V221" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M538 221 V230 H644 V221" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="28.0" y="258.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Escenario:</text>
+<path d="M94 251 V260 H294 V251" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="310.0" y="258.0" font-size="12" text-anchor="start" fill="#1f2933">Ubicación:</text>
+<path d="M376 251 V260 H644 V251" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="67.0" y="280.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Desde</text>
+<text x="131.0" y="280.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Hasta</text>
+<text x="293.0" y="280.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Actividad</text>
+<text x="478.0" y="280.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Tipo</text>
+<text x="591.0" y="280.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">A cargo de</text>
+<path d="M40 295 V304 H94 V295" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M104 295 V304 H158 V295" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M168 295 V304 H418 V295" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M428 295 V304 H528 V295" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M538 295 V304 H644 V295" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="67.0" y="324.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="131.0" y="324.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="293.0" y="324.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="478.0" y="324.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="591.0" y="324.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<path d="M40 339 V348 H94 V339" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M104 339 V348 H158 V339" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M168 339 V348 H418 V339" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M428 339 V348 H528 V339" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M538 339 V348 H644 V339" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M12.0 368.0 L648.0 368.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<text x="16.0" y="390.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Fecha:</text>
+<path d="M60 383 V392 H230 V383" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="28.0" y="412.0" font-size="12" text-anchor="start" fill="#1f2933">…</text></svg>

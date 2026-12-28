@@ -1,0 +1,29 @@
+@startsalt
+skinparam defaultFontName "Liberation Sans"
+skinparam defaultFontSize 14
+{
+  {+
+    { <b>OFF-SIDE</b> | . | Los Pumas | <u>Salir</u> }
+    ==
+    { <b>Mis partidos</b> | . | Torneo: | ^Apertura 2020^ }
+    {#
+      Fecha | Hora | Cancha | Oponente | Resultado
+      12/11 | 20:00 | 2 | La Naranja | 3 - 1
+      19/11 | 21:00 | 1 | Deportivo Sur | A jugar
+      26/11 | 20:00 | 2 | Los Cuervos | A jugar
+    }
+    { Elegí un partido para ver el detalle }
+    { [Ver tabla de posiciones] }
+  } | {+
+    { <b>OFF-SIDE</b> | . | Los Pumas | <u>Salir</u> }
+    ==
+    { <b>Los Pumas - Deportivo Sur</b> }
+    { Jueves 19/11 a las 21:00 · Cancha 1 }
+    { Grupo B · Todavía no se jugó }
+    {^"Cómo le fue a Deportivo Sur"
+      { 12/11 | Deportivo Sur 2 - 2 Los Cuervos }
+    }
+    { [Volver a mis partidos] }
+  }
+}
+@endsalt

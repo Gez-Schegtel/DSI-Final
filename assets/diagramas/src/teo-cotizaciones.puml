@@ -1,0 +1,22 @@
+@startuml
+!include _estilo.iuml
+hide empty members
+interface GetQuotes <<interface>> {
+  getQuote(name: String): Money
+}
+interface UpdatePrices <<interface>> {
+  getPrice(name: String): Money
+  updateChanges(list: SecurityList)
+}
+interface PeriodicUpdatePrices <<interface>> {
+  periodicUpdate(list: SecurityList, period: Time)
+}
+class FinancialPlanner
+class QuoteQuery
+class QuoteServer
+UpdatePrices .up.> GetQuotes
+UpdatePrices <|-- PeriodicUpdatePrices
+FinancialPlanner .right.> UpdatePrices
+UpdatePrices <|.. QuoteQuery
+PeriodicUpdatePrices <|.. QuoteServer
+@enduml

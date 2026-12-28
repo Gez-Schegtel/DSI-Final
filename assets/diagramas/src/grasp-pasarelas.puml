@@ -1,0 +1,32 @@
+@startuml
+!include _estilo.iuml
+class ProcesadorPago {
+  + procesar(v: Venta): boolean
+}
+interface PasarelaPago <<interface>> {
+  + cobrar(monto: Money): boolean
+}
+class MercadoPagoAdapter {
+  + cobrar(monto: Money): boolean
+}
+class BancoAdapter {
+  + cobrar(monto: Money): boolean
+}
+class "API de Mercado Pago" as API1
+class "API del banco" as API2
+ProcesadorPago -right-> PasarelaPago : - pasarela
+PasarelaPago <|.. MercadoPagoAdapter
+PasarelaPago <|.. BancoAdapter
+MercadoPagoAdapter --> API1
+BancoAdapter --> API2
+note bottom of ProcesadorPago
+  Fabricación Pura
+end note
+note right of PasarelaPago
+  Variaciones Protegidas
+  y Polimorfismo
+end note
+note right of BancoAdapter
+  Indirección
+end note
+@enduml

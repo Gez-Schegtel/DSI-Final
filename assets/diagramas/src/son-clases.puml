@@ -1,0 +1,101 @@
+@startuml
+!include _estilo.iuml
+class UIAgregarOdontograma {
+  + create()
+  + mostrarPacientes(LP)
+  + mostrarOdontograma(p, LTR)
+  + mostrarMonto(monto, total)
+  + pedirGenerales(LTG)
+  + mostrarResumen(LD, total)
+  + mostrarConfirmacion(o)
+}
+class CTRLAgregarOdontograma {
+  + create()
+  + elegirPaciente(p)
+  + agregarTrabajo(diente, cara, tr)
+  + terminarDientes()
+  + agregarGenerales(LG)
+  + confirmar()
+}
+class SonrisaFeliz {
+  - direccion: string
+  - telefono: string
+  + getPacientesDelDia(odontologo)
+  + getTrabajos()
+  + getTrabajosGenerales()
+  + agregarOdontograma(p, od, LD)
+}
+class Odontologo {
+  - matricula: string
+  - nombreApellido: string
+  + getTurnos()
+}
+class Turno {
+  - fechaHora: Date
+  + esDe(fecha)
+  + getPaciente()
+}
+class Paciente {
+  - dni: int
+  - nombreApellido: string
+  - fechaNacimiento: Date
+  - sexo: string
+  - nroAfiliado: string
+  + tieneOdontograma()
+  + setOdontograma(o)
+}
+class DatosMujer {
+  - embarazada: boolean
+  - meses: int [0..1]
+  - medicamento: string [0..1]
+  - presionAlta: boolean
+}
+class ObraSocial {
+  - nombre: string
+}
+class Odontograma {
+  - fecha: Date
+  + create(od)
+  + add(it)
+  + getTotal()
+  + imprimir()
+}
+abstract class Item {
+  - fecha: Date
+  - monto: decimal
+  - realizado: boolean
+  + {abstract} describir()
+}
+class ItemDental {
+  - diente: int
+  - cara: string
+  + create(dato)
+  + describir()
+}
+class ItemGeneral {
+  - frecuencia: string
+  + create(dato)
+  + describir()
+}
+class Trabajo {
+  - nombre: string
+  - precio: decimal
+  - esGeneral: boolean
+  + getPrecio()
+}
+UIAgregarOdontograma "1" - "1" CTRLAgregarOdontograma
+CTRLAgregarOdontograma "1" -> "1" SonrisaFeliz
+SonrisaFeliz "1" *--> "*" Odontologo : tiene
+SonrisaFeliz "1" *--> "*" Paciente : atiende
+SonrisaFeliz "1" *--> "*" Trabajo : ofrece
+Odontologo "1" --> "*" Turno : atiende
+Paciente "1" <-- "*" Turno : es de
+Paciente "1   " *-> "   0..1" DatosMujer
+Paciente "*" --> "0..1" ObraSocial : tiene
+Paciente "1" *--> "0..1" Odontograma : tiene
+Odontologo "1" <-- "*" Odontograma : lo hizo
+Odontograma "1" *--> "1..*" Item : contiene
+Trabajo "1" <-- "*" Item : indica
+Item <|-- ItemDental
+Item <|-- ItemGeneral
+@enduml

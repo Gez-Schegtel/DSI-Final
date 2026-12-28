@@ -1,0 +1,15 @@
+@startuml
+!include _estilo.iuml
+skinparam roundCorner 22
+hide empty description
+left to right direction
+state "Pendiente de pago" as P : pagar [rechazado] / informar rechazo
+state "Efectiva" as E
+state "Dada de baja" as B
+[*] --> P : preinscribir /\nenviar comprobante
+P --> E : pagar [aprobado]
+P --> B : after(10 días)
+P --> B : when(fecha límite del torneo)
+E --> [*]
+B --> [*]
+@enduml

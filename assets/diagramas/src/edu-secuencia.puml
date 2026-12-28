@@ -1,0 +1,56 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+actor "Docente" as A
+participant ":UIAgregarPaisaje" as UI
+participant ":CTRLAgregarPaisaje" as C
+participant ":NewEducation" as S
+participant "d: Docente" as D
+participant "cur: Curso" as K
+create C
+A --> C : create()
+activate C
+create UI
+C --> UI : create()
+C -> D ++ : getCursos()
+return LC
+C -> UI ++ : mostrarCursos(LC)
+UI -> A : código y nombre de cada curso
+A --> UI : curso y nombre del paisaje
+UI -> C : elegirCurso(cur, nombre)
+deactivate UI
+C -> K ++ : tienePaisaje()
+return falso
+C -> S ++ : getNiveles()
+return LN
+C -> S ++ : getInteligencias()
+return LI
+C -> S ++ : getTiposActividad()
+return LTA
+C -> UI ++ : mostrarMatriz(LN, LI)
+UI -> A : matriz de 6 × 8
+loop mientras agregue actividades
+  A --> UI : una celda
+  UI -> C : elegirCruce(n, i)
+  C -> UI : pedirActividad(LTA)
+  UI -> A : formulario
+  A --> UI : descripción y tipo
+  UI -> C : ingresarActividad(descripcion, ta)
+end
+A --> UI : terminó
+UI -> C : terminar()
+deactivate UI
+C -> UI ++ : mostrarResumen(nombre, LD)
+UI -> A : resumen
+A --> UI : confirma
+UI -> C : confirmar()
+deactivate UI
+ref over C, K : Registrar paisaje\n(devuelve p)
+C -> UI ++ : mostrarConfirmacion(p)
+UI -> A : paisaje agregado al curso
+deactivate UI
+C -> UI : destroy()
+destroy UI
+destroy C
+@enduml

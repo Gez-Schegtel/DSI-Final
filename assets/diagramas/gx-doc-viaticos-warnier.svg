@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="407" height="520" viewBox="-14.0 -11.7 407.4 520.5" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Warnier-Orr de la autorización de viáticos: todo aparece una vez y no hay nivel de página</title><rect x="-14.0" y="-11.7" width="407.4" height="520.5" fill="#ffffff"/><text x="0.0" y="245.3" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Autorización</text>
+<text x="0.0" y="260.4" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">de viáticos</text>
+<path d="M92.66375 3 H87.66375 V494.7 H92.66375 M87.66375 248.85 H81.66375" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="98.7" y="14.3" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cabecera</text>
+<text x="98.7" y="29.3" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M172.695625 3 H167.695625 V32.699999999999996 H172.695625 M167.695625 17.849999999999998 H161.695625" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="178.7" y="14.5" font-size="12" text-anchor="start" fill="#1f2933">Fecha (1 vez)</text>
+<text x="98.7" y="189.7" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cuerpo</text>
+<text x="98.7" y="204.7" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M160.661875 38.699999999999996 H155.661875 V347.7 H160.661875 M155.661875 193.2 H149.661875" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="166.7" y="53.2" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Agente</text>
+<text x="166.7" y="68.2" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M227.32875 38.699999999999996 H222.32875 V74.69999999999999 H227.32875 M222.32875 56.699999999999996 H216.32875" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="233.3" y="50.2" font-size="12" text-anchor="start" fill="#1f2933">Apellido y nombre (1 vez)</text>
+<text x="233.3" y="71.2" font-size="12" text-anchor="start" fill="#1f2933">Dependencia (1 vez)</text>
+<text x="166.7" y="168.7" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Viaje</text>
+<text x="166.7" y="183.7" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M223.333125 80.69999999999999 H218.333125 V263.7 H223.333125 M218.333125 172.2 H212.333125" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="229.3" y="92.2" font-size="12" text-anchor="start" fill="#1f2933">Origen (1 vez)</text>
+<text x="229.3" y="113.2" font-size="12" text-anchor="start" fill="#1f2933">Destino (1 vez)</text>
+<text x="229.3" y="134.2" font-size="12" text-anchor="start" fill="#1f2933">Días de viáticos (1 vez)</text>
+<text x="229.3" y="155.2" font-size="12" text-anchor="start" fill="#1f2933">Medio de ida (1 vez)</text>
+<text x="229.3" y="176.2" font-size="12" text-anchor="start" fill="#1f2933">Medio de vuelta (1 vez)</text>
+<text x="229.3" y="197.2" font-size="12" text-anchor="start" fill="#1f2933">Importe del pasaje (0,1 vez)</text>
+<text x="229.3" y="218.2" font-size="12" text-anchor="start" fill="#1f2933">Almuerzos y cenas (1 vez)</text>
+<text x="229.3" y="239.2" font-size="12" text-anchor="start" fill="#1f2933">Tareas (1 vez)</text>
+<text x="229.3" y="260.2" font-size="12" text-anchor="start" fill="#1f2933">Fecha de inicio (1 vez)</text>
+<text x="166.7" y="305.2" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Imputación</text>
+<text x="166.7" y="320.2" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M250.659375 269.7 H245.659375 V347.7 H250.659375 M245.659375 308.7 H239.659375" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="256.7" y="281.2" font-size="12" text-anchor="start" fill="#1f2933">Área que paga (1 vez)</text>
+<text x="256.7" y="302.2" font-size="12" text-anchor="start" fill="#1f2933">Convenio (0,1 vez)</text>
+<text x="256.7" y="323.2" font-size="12" text-anchor="start" fill="#1f2933">Fuente (1 vez)</text>
+<text x="256.7" y="344.2" font-size="12" text-anchor="start" fill="#1f2933">Medio de cobro (1 vez)</text>
+<text x="98.7" y="420.7" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Pie</text>
+<text x="98.7" y="435.7" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M155.33499999999998 353.7 H150.33499999999998 V494.7 H155.33499999999998 M150.33499999999998 424.2 H144.33499999999998" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="161.3" y="365.2" font-size="12" text-anchor="start" fill="#1f2933">Dueño (1 vez)</text>
+<text x="161.3" y="386.2" font-size="12" text-anchor="start" fill="#1f2933">Rubro (0,1 vez)</text>
+<text x="161.3" y="407.2" font-size="12" text-anchor="start" fill="#1f2933">Número (1 vez)</text>
+<text x="161.3" y="428.2" font-size="12" text-anchor="start" fill="#1f2933">Año (1 vez)</text>
+<text x="161.3" y="449.2" font-size="12" text-anchor="start" fill="#1f2933">Copia (1 vez)</text>
+<text x="161.3" y="470.2" font-size="12" text-anchor="start" fill="#1f2933">Código único (1 vez)</text>
+<text x="161.3" y="491.2" font-size="12" text-anchor="start" fill="#1f2933">Código de barras (1 vez)</text></svg>

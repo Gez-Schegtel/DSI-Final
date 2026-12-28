@@ -1,0 +1,38 @@
+@startsalt
+skinparam defaultFontName "Liberation Sans"
+skinparam defaultFontSize 14
+{
+  {+
+    { <b>Profesionales</b> | . | [Nuevo profesional] }
+    ==
+    { Buscar | "Apellido o matrícula" | Profesión | ^Todas^ | [Buscar] }
+    {#
+      Apellido y nombre | Matrícula | Profesión | Contacto primario | .
+      Benítez, Laura | 10452 | Cardiología | 362 455-1020 | <u>Ver</u>  <u>Editar</u>
+      Cáceres, Hugo | 9871 | Pediatría | hcaceres@correo.com | <u>Ver</u>  <u>Editar</u>
+      Duarte, Inés | 12030 | Cardiología | Belgrano 80, Barranqueras | <u>Ver</u>  <u>Editar</u>
+    }
+    { 1 a 3 de 48 | . | [Anterior] | [Siguiente] }
+  } | {+
+    { <b>Nuevos profesionales</b> }
+    ==
+    { Desde | "01/10/2026" | Hasta | "31/10/2026" | [Ver] }
+    {#
+      Alta | Apellido y nombre | Profesión
+      03/10/2026 | Benítez, Laura | Cardiología
+      17/10/2026 | Cáceres, Hugo | Pediatría
+    }
+    { <b>2 profesionales nuevos</b> | . | [Imprimir] }
+    ==
+    { <b>Profesionales por localidad</b> }
+    {T
+      + <b>Resistencia</b>: 31
+      ++ Benítez, Laura
+      ++ Sosa, Marta…
+      + <b>Barranqueras</b>: 17
+      ++ Duarte, Inés…
+    }
+    { <b>Total: 48</b> }
+  }
+}
+@endsalt

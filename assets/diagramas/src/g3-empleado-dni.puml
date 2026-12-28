@@ -1,0 +1,17 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+participant ":CTRL" as C
+participant ":Empresa" as E
+participant "LTE[e]: Empleado" as L
+C -> E ++ : BuscarEmpleadoPorDNI(dni)
+loop foreach e in LTE
+  E -> L ++ : GetDNI()
+  return DNIEmp
+  opt DNIEmp == dni
+    E -> E : unEmpleado = e
+  end
+end
+return unEmpleado
+@enduml

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="834" height="502" viewBox="-14.0 -14.0 833.7 502.0" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Restaurante, vista de componentes y conectores: las aplicaciones entran por un API Gateway a los servicios de clientes, menú, reservas y pedidos, cada uno con su base; reservas y pedidos publican eventos que recibe notificaciones</title><rect x="-14.0" y="-14.0" width="833.7" height="502.0" fill="#ffffff"/><rect x="210.0" y="0.0" width="130.0" height="36.0" rx="4" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="275.0" y="22.7" font-size="13" text-anchor="middle" fill="#1f2933">app web</text>
+<rect x="400.0" y="0.0" width="130.0" height="36.0" rx="4" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="465.0" y="22.7" font-size="13" text-anchor="middle" fill="#1f2933">app móvil</text>
+<rect x="200.0" y="84.0" width="340.0" height="36.0" rx="4" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="370.0" y="106.7" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">API Gateway</text>
+<path d="M275.0 36.0 L275.0 73.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="275.0,84.0 280.5,72.0 269.5,72.0" fill="#1f2933"/>
+<path d="M465.0 36.0 L465.0 73.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="465.0,84.0 470.5,72.0 459.5,72.0" fill="#1f2933"/>
+<text x="283.0" y="66.0" font-size="12" text-anchor="start" fill="#1f2933">HTTPS</text>
+<rect x="0.0" y="176.0" width="140.0" height="44.0" rx="4" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="70.0" y="202.7" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">clientes</text>
+<path d="M240.0 120.0 L240.0 140.0 L70.0 140.0 L70.0 165.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="70.0,176.0 75.5,164.0 64.5,164.0" fill="#1f2933"/>
+<path d="M13.0 260 v30 a31.0 8 0 0 0 62 0 v-30" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/><ellipse cx="44" cy="260" rx="31.0" ry="8" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="44.0" y="285.0" font-size="12" text-anchor="middle" fill="#1f2933">BD</text>
+<path d="M44.0 220.0 L44.0 252.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<rect x="190.0" y="176.0" width="140.0" height="44.0" rx="4" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="260.0" y="202.7" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">menú</text>
+<path d="M327.0 120.0 L327.0 148.0 L260.0 148.0 L260.0 165.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="260.0,176.0 265.5,164.0 254.5,164.0" fill="#1f2933"/>
+<path d="M203.0 260 v30 a31.0 8 0 0 0 62 0 v-30" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/><ellipse cx="234" cy="260" rx="31.0" ry="8" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="234.0" y="285.0" font-size="12" text-anchor="middle" fill="#1f2933">BD</text>
+<path d="M234.0 220.0 L234.0 252.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<rect x="390.0" y="176.0" width="140.0" height="44.0" rx="4" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="460.0" y="202.7" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">pedidos</text>
+<path d="M414.0 120.0 L414.0 148.0 L460.0 148.0 L460.0 165.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="460.0,176.0 465.5,164.0 454.5,164.0" fill="#1f2933"/>
+<path d="M403.0 260 v30 a31.0 8 0 0 0 62 0 v-30" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/><ellipse cx="434" cy="260" rx="31.0" ry="8" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="434.0" y="285.0" font-size="12" text-anchor="middle" fill="#1f2933">BD</text>
+<path d="M434.0 220.0 L434.0 252.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<rect x="580.0" y="176.0" width="140.0" height="44.0" rx="4" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="650.0" y="202.7" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">reservas</text>
+<path d="M501.0 120.0 L501.0 140.0 L650.0 140.0 L650.0 165.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="650.0,176.0 655.5,164.0 644.5,164.0" fill="#1f2933"/>
+<path d="M593.0 260 v30 a31.0 8 0 0 0 62 0 v-30" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/><ellipse cx="624" cy="260" rx="31.0" ry="8" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="624.0" y="285.0" font-size="12" text-anchor="middle" fill="#1f2933">BD</text>
+<path d="M624.0 220.0 L624.0 252.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M390.0 198.0 L341.0 198.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="330.0,198.0 342.0,203.5 342.0,192.5" fill="#1f2933"/>
+<text x="360.0" y="190.0" font-size="12" text-anchor="middle" fill="#1f2933" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">precios</text>
+<rect x="190.0" y="352.0" width="530.0" height="32.0" rx="4" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="455.0" y="372.7" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">bus de eventos</text>
+<path d="M502.0 220.0 L502.0 352.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<path d="M508.0 341.0 L502.0 352.0 L496.0 341.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="509.0" y="318.0" font-size="12" text-anchor="start" fill="#1f2933" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">PedidoConfirmado</text>
+<path d="M692.0 220.0 L692.0 352.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<path d="M698.0 341.0 L692.0 352.0 L686.0 341.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="699.0" y="336.0" font-size="12" text-anchor="start" fill="#1f2933" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">ReservaConfirmada</text>
+<rect x="390.0" y="430.0" width="150.0" height="44.0" rx="4" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="465.0" y="456.7" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">notificaciones</text>
+<path d="M465.0 384.0 L465.0 430.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<path d="M471.0 419.0 L465.0 430.0 L459.0 419.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="620.0" y="430.0" width="150.0" height="44.0" rx="4" fill="#ffffff" stroke="#1f2933" stroke-width="1.3" stroke-dasharray="6 4"/>
+<text x="695.0" y="448.8" font-size="12" text-anchor="middle" fill="#1f2933">correo y avisos</text>
+<text x="695.0" y="463.8" font-size="12" text-anchor="middle" fill="#1f2933">(externo)</text>
+<path d="M540.0 452.0 L609.0 452.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="620.0,452.0 608.0,446.5 608.0,457.5" fill="#1f2933"/>
+<path d="M0.0 440.0 L35.0 440.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="46.0,440.0 34.0,434.5 34.0,445.5" fill="#1f2933"/>
+<text x="56.0" y="444.0" font-size="12" text-anchor="start" fill="#1f2933">pedido y respuesta (REST)</text>
+<path d="M0.0 464.0 L46.0 464.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<path d="M35.0 458.0 L46.0 464.0 L35.0 470.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="56.0" y="468.0" font-size="12" text-anchor="start" fill="#1f2933">evento (publicar y suscribirse)</text></svg>

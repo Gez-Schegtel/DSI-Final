@@ -1,0 +1,41 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+skinparam SequenceDividerBackgroundColor #e8edf2
+skinparam SequenceDividerBorderColor #1f2933
+hide footbox
+participant ":CTRLNombreCU" as C
+participant ":Sistema" as S
+participant "LX(*): X" as L
+participant "LX(i): X" as E
+== 1. Lista completa, sin filtro ==
+C -> S ++ : getListaX()
+return LX
+== 2. Buscar por clave (DNI, legajo, código) ==
+C -> S ++ : getX(clave)
+S -> L ++ : get(clave)
+return x
+return x
+== 3. Filtrar: hay que recorrer ==
+C -> S ++ : getXDisponibles()
+participant "LXD(*): X" as D
+create D
+S --> D : create()
+loop por cada elemento i
+  S -> L ++ : get(i)
+  return LX(i)
+  S -> E ++ : estaDisponible()
+  return d
+  opt d = verdadero
+    S -> D : add(LX(i))
+  end
+end
+return LXD
+== 4. Alta: siempre a través del sistema ==
+C -> S ++ : agregarX(datos)
+participant "x: X" as N
+create N
+S --> N : create(datos)
+S -> L : add(x)
+return x
+@enduml

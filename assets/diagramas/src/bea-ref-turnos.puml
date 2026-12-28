@@ -1,0 +1,23 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+participant ":CTRLReservarServicio" as C
+participant ":Beautiful" as S
+participant "s: Servicio" as SV
+participant "LTS(i): Turno" as TS
+participant "LT(*): Turno" as LT
+C -> S ++ : getTurnosLibres(s)
+create LT
+S --> LT : create()
+S -> SV ++ : getTurnos()
+return LTS
+loop por cada turno i
+  S -> TS ++ : estaLibre()
+  return libre
+  opt libre = verdadero
+    S -> LT : add(LTS(i))
+  end
+end
+return LT
+@enduml

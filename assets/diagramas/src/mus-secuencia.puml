@@ -1,0 +1,49 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+participant ":Musculo" as M
+participant "LU(*): Usuario" as LU
+participant "u: Usuario" as U
+participant "su: Suscripcion" as SU
+participant "LS(*): Serie" as LS
+participant "vieja: Participacion" as PV
+participant "pa: Participacion" as PA
+participant "s: Serie" as SE
+participant "ru: Rutina" as RU
+[-> M ++ : UnirUsuarioASeriePorEmail(\nemail, nombreSerie)
+M -> LU ++ : get(email)
+return u
+alt u ≠ nada
+  M -> U ++ : tieneSuscripcionActiva()
+  U -> SU ++ : estaActiva()
+  return activa
+  return activa
+  alt activa = verdadero
+    M -> LS ++ : get(nombreSerie)
+    return s
+    alt s ≠ nada
+      M -> U ++ : unirseASerie(s, hoy)
+      opt ya estaba en otra serie
+        U -> PV : cerrar(hoy)
+      end
+      create PA
+      U --> PA : create(s, hoy)
+      U -> U : add(pa)
+      deactivate U
+      M -> SE ++ : getPrimeraRutina()
+      return ru
+      M -> RU ++ : getVideo()
+      return vi
+      [<-- M : vi
+    else
+      [<-- M : "La serie no existe"
+    end
+  else
+    [<-- M : "La suscripción no está activa"
+  end
+else
+  [<-- M : "El usuario no existe"
+end
+deactivate M
+@enduml

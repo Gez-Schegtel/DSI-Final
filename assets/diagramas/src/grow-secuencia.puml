@@ -1,0 +1,59 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+actor "Cliente" as A
+participant ":UIContratarServicio" as UI
+participant ":CTRLContratarServicio" as C
+participant ":GrowStronger" as S
+participant "LCl(*): Cliente" as LCL
+participant ":PasarelaObraSocial" as PO
+participant ":PasarelaPago" as PP
+create C
+A --> C : create()
+activate C
+create UI
+C --> UI : create()
+C -> S ++ : getTratamientos()
+return LT
+C -> UI ++ : mostrarTratamientos(LT)
+UI -> A : tratamientos y precios
+A --> UI : tratamiento elegido
+UI -> C : elegirTratamiento(t)
+deactivate UI
+C -> UI ++ : pedirDatosPersonales()
+UI -> A : formulario
+A --> UI : datos y obra social
+UI -> C : ingresarDatosPersonales(dp)
+deactivate UI
+C -> S ++ : tieneSolicitudEnCurso(dni)
+S -> LCL ++ : get(dni)
+return nada
+return falso
+C -> PO ++ : verificarAfiliado(nombre, nro)
+return verdadero
+C -> UI ++ : pedirDatosMedicos()
+UI -> A : formulario
+A --> UI : datos médicos
+UI -> C : ingresarDatosMedicos(dm)
+deactivate UI
+C -> UI ++ : pedirFormaPago()
+UI -> A : formulario
+A --> UI : datos de pago
+UI -> C : ingresarFormaPago(dfp)
+deactivate UI
+C -> PP ++ : verificarFormaPago(dfp)
+return verdadero
+C -> UI ++ : mostrarResumen(resumen)
+UI -> A : resumen
+A --> UI : confirma
+UI -> C : confirmar()
+deactivate UI
+ref over C, S : Registrar\nsolicitud\n(devuelve s)
+C -> UI ++ : mostrarConfirmacion(s)
+UI -> A : número de solicitud
+deactivate UI
+C -> UI : destroy()
+destroy UI
+destroy C
+@enduml

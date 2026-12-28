@@ -1,0 +1,32 @@
+@startuml
+!include _estilo.iuml
+abstract class Sujeto {
+  + agregar(o: Observador): void
+  + quitar(o: Observador): void
+  + notificar(): void
+}
+abstract class Observador {
+  + {abstract} actualizar(): void
+}
+class SujetoConcreto {
+  - estado
+  + getEstado()
+  + setEstado(e): void
+}
+class ObservadorConcreto {
+  - estadoObservado
+  + actualizar(): void
+}
+Sujeto "1" -right-> "0..* " Observador : - observadores
+Sujeto <|-- SujetoConcreto
+Observador <|-- ObservadorConcreto
+SujetoConcreto <-right- ObservadorConcreto : - sujeto
+note bottom of SujetoConcreto
+  setEstado() termina con notificar(),
+  que hace: para cada o en observadores
+     o.actualizar();
+end note
+note bottom of ObservadorConcreto
+  estadoObservado = sujeto.getEstado();
+end note
+@enduml

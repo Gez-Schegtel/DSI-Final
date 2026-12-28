@@ -1,0 +1,20 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+participant ":CTRL" as C
+participant ":Empresa" as E
+participant "LTE[e]: Empleado" as L
+participant "LEE[*]: Empleado" as R
+C -> E ++ : BuscarEmpleadoPorApellido(unApellido)
+create R
+E --> R : create()
+loop foreach e in LTE
+  E -> L ++ : GetApellido()
+  return apellidoEmp
+  opt unApellido == apellidoEmp
+    E -> R : Add(e)
+  end
+end
+return LEE[*]
+@enduml

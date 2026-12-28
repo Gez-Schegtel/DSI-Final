@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="688" height="626" viewBox="-14.0 -14.0 688.0 626.0" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Layout de la recaudación mensual: tres secciones con columnas distintas, comercios adheridos, cajas municipales y operadores, cada una con su subtotal, y total del mes</title><rect x="-14.0" y="-14.0" width="688.0" height="626.0" fill="#ffffff"/><rect x="0" y="0" width="660" height="598" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="16.0" y="14.0" width="150.0" height="30.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="91.0" y="33.0" font-size="11" text-anchor="middle" fill="#1f2933">Municipalidad</text>
+<text x="518.0" y="28.0" font-size="11" text-anchor="start" fill="#1f2933">Página</text>
+<path d="M558 21 V30 H588 V21" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="594.0" y="28.0" font-size="11" text-anchor="start" fill="#1f2933">de</text>
+<path d="M612 21 V30 H642 V21" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="518.0" y="50.0" font-size="11" text-anchor="start" fill="#1f2933">Emitido el</text>
+<path d="M576 43 V52 H642 V43" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="118.6" y="80.0" font-size="13" text-anchor="start" fill="#1f2933" font-weight="bold">Recaudación del estacionamiento medido:</text>
+<path d="M390.239375 73 V82 H460.239375 V73" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="425.2" y="79.0" font-size="11" text-anchor="middle" fill="#1f2933">mes</text>
+<text x="468.2" y="80.0" font-size="13" text-anchor="start" fill="#1f2933" font-weight="bold">de</text>
+<path d="M491.40875 73 V82 H541.40875 V73" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="516.4" y="79.0" font-size="11" text-anchor="middle" fill="#1f2933">año</text>
+<path d="M12.0 96.0 L648.0 96.0" fill="none" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+<text x="16.0" y="118.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Comercios adheridos</text>
+<text x="63.0" y="140.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Número</text>
+<text x="203.0" y="140.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Comercio</text>
+<text x="413.0" y="140.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Dirección</text>
+<text x="586.0" y="140.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Recaudado</text>
+<path d="M28 155 V164 H98 V155" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M108 155 V164 H298 V155" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M308 155 V164 H518 V155" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M528 155 V164 H644 V155" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="63.0" y="184.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="203.0" y="184.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="413.0" y="184.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="586.0" y="184.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<path d="M28 199 V208 H98 V199" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M108 199 V208 H298 V199" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M308 199 V208 H518 V199" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M528 199 V208 H644 V199" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="518.0" y="228.0" font-size="12" text-anchor="end" fill="#1f2933">Subtotal</text>
+<path d="M528 221 V230 H644 V221" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M12.0 250.0 L648.0 250.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<text x="16.0" y="272.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Caja municipal</text>
+<text x="63.0" y="294.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Número</text>
+<text x="413.0" y="294.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Dirección</text>
+<text x="586.0" y="294.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Recaudado</text>
+<path d="M28 309 V318 H98 V309" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M308 309 V318 H518 V309" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M528 309 V318 H644 V309" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="63.0" y="338.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="413.0" y="338.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="586.0" y="338.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<path d="M28 353 V362 H98 V353" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M308 353 V362 H518 V353" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M528 353 V362 H644 V353" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="518.0" y="382.0" font-size="12" text-anchor="end" fill="#1f2933">Subtotal</text>
+<path d="M528 375 V384 H644 V375" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M12.0 404.0 L648.0 404.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<text x="16.0" y="426.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Operadores EMI</text>
+<text x="63.0" y="448.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Legajo</text>
+<text x="203.0" y="448.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Operador</text>
+<text x="413.0" y="448.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Zona y posta</text>
+<text x="586.0" y="448.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Recaudado</text>
+<path d="M28 463 V472 H98 V463" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M108 463 V472 H298 V463" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M308 463 V472 H518 V463" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M528 463 V472 H644 V463" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="63.0" y="492.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="203.0" y="492.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="413.0" y="492.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="586.0" y="492.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<path d="M28 507 V516 H98 V507" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M108 507 V516 H298 V507" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M308 507 V516 H518 V507" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M528 507 V516 H644 V507" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="518.0" y="536.0" font-size="12" text-anchor="end" fill="#1f2933">Subtotal</text>
+<path d="M528 529 V538 H644 V529" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M12.0 558.0 L648.0 558.0" fill="none" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+<text x="518.0" y="580.0" font-size="12" text-anchor="end" fill="#1f2933" font-weight="bold">Total del mes</text>
+<path d="M528 573 V582 H644 V573" fill="none" stroke="#1f2933" stroke-width="1.2"/></svg>

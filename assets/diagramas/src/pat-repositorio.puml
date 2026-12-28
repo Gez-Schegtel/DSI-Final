@@ -1,0 +1,33 @@
+@startuml
+!include _estilo.iuml
+class SistemaProyectos <<Cliente>>
+interface Repositorio <<Sujeto>> {
+  + leer(ruta: string): string
+  + modificar(ruta: string, texto: string): void
+  + eliminar(ruta: string): void
+}
+class RepositorioCodigo <<Sujeto real>> {
+  + leer(ruta: string): string
+  + modificar(ruta: string, texto: string): void
+  + eliminar(ruta: string): void
+}
+class RepositorioProtegido <<Proxy>> {
+  + leer(ruta: string): string
+  + modificar(ruta: string, texto: string): void
+  + eliminar(ruta: string): void
+  - autorizar(operacion: string): bool
+}
+class Usuario {
+  - nombre: string
+  + puede(operacion: string): bool
+}
+class RegistroDeRechazos {
+  + registrar(u: Usuario, operacion: string, ruta: string): void
+}
+SistemaProyectos -right-> Repositorio
+Repositorio <|.. RepositorioCodigo
+Repositorio <|.. RepositorioProtegido
+RepositorioCodigo "1" <-right- "1" RepositorioProtegido : - real
+RepositorioProtegido ---> "1" Usuario : - usuario
+RepositorioProtegido ---> "1" RegistroDeRechazos : - registro
+@enduml

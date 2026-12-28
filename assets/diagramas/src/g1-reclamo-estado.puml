@@ -1,0 +1,41 @@
+@startsalt
+skinparam defaultFontName "Liberation Sans"
+skinparam defaultFontSize 14
+{
+  {+
+    { <b>Atención al público</b> | . | Reclamo 1834 }
+    ==
+    { Ana Sosa · 362 455-1020 | <u>Ver ficha</u> }
+    { Heladera HX-20: no enfría la parte de abajo }
+    { Estado actual: <b>Pendiente de contacto</b> }
+    ==
+    { <b>Resultado del llamado *</b> }
+    { (X) Se solucionó: finalizar }
+    { ( ) No se solucionó: enviar a servicio técnico }
+    { Comentario * | "Regulación del termostato" }
+    { [Guardar] | [Cancelar] }
+  } | {+
+    { <b>Servicio técnico</b> | . | Reclamo 1834 }
+    ==
+    { Ana Sosa · Sarmiento 123, Resistencia }
+    { Estado actual: <b>En taller</b> }
+    ==
+    { <b>Resultado de la revisión *</b> }
+    { ( ) Reparado: finalizar }
+    { (X) Falta un repuesto: queda en espera }
+    { ( ) Cambiar por uno nuevo y finalizar }
+    { Repuesto * | ^Compresor HX^ }
+    { [Guardar] | [Cancelar] }
+  } | {+
+    { <b>Clientes para visitar</b> | . | 3 visitas }
+    ==
+    { Localidad | ^Todas^ | Orden | ^Más antiguo^ }
+    {#
+      Reclamo | Cliente | Domicilio | Días | .
+      1790 | Ruiz, Omar | Mitre 40, Fontana | 6 | <u>Ver</u>
+      1811 | Paz, Rita | Salta 9, Resistencia | 4 | <u>Ver</u>
+      1834 | Sosa, Ana | Sarmiento 123, Resistencia | 1 | <u>Ver</u>
+    }
+  }
+}
+@endsalt

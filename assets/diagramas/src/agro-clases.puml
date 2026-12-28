@@ -1,0 +1,67 @@
+@startuml
+!include _estilo.iuml
+class UIContratarTraslado {
+  + create()
+  + pedirCriterios(LD)
+  + mostrarCamiones(LC)
+  + mostrarResumen(resumen)
+  + mostrarConfirmacion(t)
+}
+class CTRLContratarTraslado {
+  + create()
+  + ingresarCriterios(cant, des, fecha)
+  + elegirCamion(cam)
+  + confirmar()
+}
+class AgropecuarioMas {
+  - url: string
+  + getEmpresasFaena()
+  + getCamionesDisponibles(cant, prov, fecha)
+  + agregarTraslado(ori, des, cam, cant, fecha)
+}
+class Empresa {
+  - cuit: string
+  - razonSocial: string
+  - email: string
+  - tipo: string
+  + getProvincia()
+}
+class EmpresaTransporte {
+  - habilitacion: string
+  + getCamionesDisponibles(cant, prov, fecha)
+}
+class Camion {
+  - patente: string
+  - esDoble: boolean
+  - capacidad: int
+  - conductor: string
+  + puedeLlevar(cant, prov)
+  + estaLibre(fecha)
+  + add(t)
+}
+class Provincia {
+  - nombre: string
+}
+class Traslado {
+  - numero: int
+  - fechaHoraCarga: Date
+  - cantidadAnimales: int
+  - estado: string
+  + create(ori, des, cam, cant, fecha)
+}
+class PasarelaCorreo {
+  + enviar(email, t)
+}
+UIContratarTraslado "1" - "1" CTRLContratarTraslado
+CTRLContratarTraslado "1" -> "1" AgropecuarioMas
+CTRLContratarTraslado "1" --> "1" PasarelaCorreo : avisa
+AgropecuarioMas "1" *--> "*" Empresa : registra
+AgropecuarioMas "1" *--> "*" Traslado : gestiona
+Empresa <|-- EmpresaTransporte
+EmpresaTransporte "1" *--> "1..*" Camion : tiene
+Camion "*" --> "1..*" Provincia : llega a
+Empresa "*" --> "1" Provincia : está en
+Traslado "*" --> "1" Empresa : origen
+Traslado "*" --> "1" Empresa : destino
+Camion "1" <--> "*" Traslado : usa
+@enduml

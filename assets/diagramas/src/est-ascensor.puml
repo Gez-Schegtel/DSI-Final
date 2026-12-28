@@ -1,0 +1,13 @@
+@startuml
+!include _estilo.iuml
+skinparam roundCorner 22
+hide empty description
+state "Detenido" as D
+state "Subiendo" as S : alcanzar piso(p) [p ≠ destino] / pisoActual = p
+state "Bajando" as B : alcanzar piso(p) [p ≠ destino] / pisoActual = p
+[*] --> D
+D --> S : solicitar(p) [p > pisoActual] /\ndestino = p
+D --> B : solicitar(p) [p < pisoActual] /\ndestino = p
+S --> D : alcanzar piso(p)\n[p = destino] /\npisoActual = p, abrir puerta
+B --> D : alcanzar piso(p)\n[p = destino] /\npisoActual = p, abrir puerta
+@enduml

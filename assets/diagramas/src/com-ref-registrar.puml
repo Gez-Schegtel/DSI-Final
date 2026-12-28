@@ -1,0 +1,23 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+participant ":CTRLSolicitarCompra" as C
+participant ":SecretariaCyT" as S
+participant "sol: Solicitud" as SO
+participant "it: ItemSolicitud" as I
+participant "LIt(*): ItemSolicitud" as LIT
+participant "LS(*): Solicitud" as LS
+C -> S ++ : agregarSolicitud(g, p, a, LI)
+create SO
+S --> SO : create(g, p, a)
+loop por cada i en LI
+  S -> SO ++ : agregarItem(i.art, i.d, i.LPS)
+  create I
+  SO --> I : create(i.art, i.d, i.LPS)
+  SO -> LIT : add(it)
+  deactivate SO
+end
+S -> LS : add(sol)
+return sol
+@enduml

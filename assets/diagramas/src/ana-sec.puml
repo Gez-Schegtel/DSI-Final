@@ -1,0 +1,48 @@
+@startuml
+!include _estilo.iuml
+' Vuelto a dibujar de las diapositivas «Realización de CU» (cátedra, 2026).
+skinparam sequenceMessageAlign center
+hide footbox
+actor "Personal" as A
+participant ":UIAgregarAnalisis" as UI
+participant ":CTRLAgregarAnalisis" as C
+participant ":CliLab" as S
+participant "LTP(p):\nPaciente" as P
+participant "LTM(m):\nMedico" as M
+participant "LTTA(ta):\nTipo_analisis" as T
+participant "a: Analisis" as N
+participant "LTA(*):\nAnalisis" as L
+create C
+A --> C : create()
+activate C
+create UI
+C --> UI : create()
+activate UI
+C -> UI : mostrarOpciones(opciones)
+UI -> A : opciones
+A --> UI : eligeAgregarAnalisis
+UI -> C : nuevoAnalisis()
+C -> UI : solicitarDNI()
+UI -> A : pedirDNI
+A --> UI : DNI
+UI -> C : BuscarPaciente(DNI)
+ref over C, S, P : buscarPaciente
+C -> UI : solicitarMatricula()
+UI -> A : pedirMatricula
+A --> UI : matricula
+UI -> C : BuscarMedico(matricula)
+ref over C, S, P, M : buscarMedico
+S -> C : mostrarTipoAnalisis(LTTA)
+C -> UI : ElegirTipoAnalisis()
+UI -> A : pedirTipoAnalisis
+A --> UI : tA
+UI --> C : tA
+C -> S ++ : AgregarAnalisis(p, m, tA)
+create N
+S --> N : create()
+S -> N : setFechaSolicitud(fecha)
+S -> N : setPaciente(p)
+S -> N : setMedico(m)
+S -> L : add(a)
+deactivate S
+@enduml

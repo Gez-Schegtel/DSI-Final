@@ -1,0 +1,40 @@
+@startsalt
+skinparam defaultFontName "Liberation Sans"
+skinparam defaultFontSize 14
+{
+  {+
+    { <b>MÚSCULO</b> | . | <u>Mi progreso</u> | <u>Ana</u> }
+    ==
+    { Buscar | "yoga            " | Nivel | ^Todos^ }
+    {^"Yoga en casa"
+      { Flexibilidad · Principiante · 10 días }
+      { [Ver serie] }
+    }
+    {^"Yoga fuerte"
+      { Fuerza · Avanzado · 20 días }
+      { [Ver serie] }
+    }
+  } | {+
+    { <b>MÚSCULO</b> | . | <u>Mi progreso</u> | <u>Ana</u> }
+    ==
+    { <u>Series</u> / <b>Yoga en casa</b> }
+    { Flexibilidad · Principiante · 10 días · 10 rutinas }
+    { Con Marta Ruiz. Necesitás una colchoneta. }
+    {#
+      Día | Rutina | Duración
+      1 | Respirar y estirar | 12 min
+      2 | Saludo al sol | 15 min
+    }
+    { [Volver a las series] | [Unirse a esta serie] }
+  } | {+
+    { <b>MÚSCULO</b> | . | <u>Mi progreso</u> | <u>Ana</u> }
+    ==
+    { <b>Ya estás en Yoga en casa</b> }
+    { Día 1: Respirar y estirar }
+    {+
+      {  ▶  Video de la rutina, 12 min  }
+    }
+    { [Marcar como finalizada] | [Dejar la serie] }
+  }
+}
+@endsalt

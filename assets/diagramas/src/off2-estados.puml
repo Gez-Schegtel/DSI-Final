@@ -1,0 +1,17 @@
+@startuml
+!include _estilo.iuml
+skinparam roundCorner 22
+hide empty description
+state "Abierto" as A : inscribir equipo
+state "Cerrado" as C : cargar partido
+state "En desarrollo" as D : registrar resultado
+state "Finalizado" as F
+state "Cancelado" as X
+[*] --> A : cargar torneo
+A --> C : when(fecha límite)\n[equipos suficientes]
+A --> X : when(fecha límite)\n[equipos insuficientes] /\ninformar a los responsables
+C --> D : when(fecha de inicio)
+D --> F : registrar resultado\n[era el último partido]
+F --> [*]
+X --> [*]
+@enduml

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="271" viewBox="-24.8 -16.0 449.6 270.6" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Modelo de prototipos: ciclo de comunicación, plan rápido, diseño rápido, construcción del prototipo, y entrega y retroalimentación</title><rect x="-24.8" y="-16.0" width="449.6" height="270.6" fill="#ffffff"/><rect x="133.0" y="-2.0" width="134.0" height="40.0" rx="4" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="200.0" y="23.0" font-size="13" text-anchor="middle" fill="#1f2933">Comunicación</text>
+<rect x="276.8" y="75.4" width="134.0" height="40.0" rx="4" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="343.8" y="100.4" font-size="13" text-anchor="middle" fill="#1f2933">Plan rápido</text>
+<rect x="221.9" y="200.6" width="134.0" height="40.0" rx="4" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="288.9" y="225.6" font-size="13" text-anchor="middle" fill="#1f2933">Diseño rápido</text>
+<rect x="44.1" y="200.6" width="134.0" height="40.0" rx="4" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="111.1" y="217.6" font-size="13" text-anchor="middle" fill="#1f2933">Construcción</text>
+<text x="111.1" y="233.6" font-size="13" text-anchor="middle" fill="#1f2933">del prototipo</text>
+<rect x="-10.8" y="75.4" width="134.0" height="40.0" rx="4" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="56.2" y="92.4" font-size="13" text-anchor="middle" fill="#1f2933">Entrega y</text>
+<text x="56.2" y="108.4" font-size="13" text-anchor="middle" fill="#1f2933">retroalimentación</text>
+<path d="M267.0 18.0 L343.8 18.0 L343.8 64.4" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="343.8,75.4 349.3,63.4 338.3,63.4" fill="#1f2933"/>
+<path d="M333.8 115.4 L304.8 190.3" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="300.9,200.6 310.3,191.4 300.1,187.4" fill="#1f2933"/>
+<path d="M221.9 220.6 L189.1 220.6" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="178.1,220.6 190.1,226.1 190.1,215.1" fill="#1f2933"/>
+<path d="M99.1 200.6 L70.2 125.7" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="66.2,115.4 65.4,128.6 75.7,124.6" fill="#1f2933"/>
+<path d="M56.2 75.4 L56.2 18.0 L122.0 18.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="133.0,18.0 121.0,12.5 121.0,23.5" fill="#1f2933"/>
+<text x="200.0" y="135.0" font-size="12" text-anchor="middle" fill="#52606d" font-style="italic">se repite hasta entender</text>
+<text x="200.0" y="151.0" font-size="12" text-anchor="middle" fill="#52606d" font-style="italic">los requisitos</text></svg>

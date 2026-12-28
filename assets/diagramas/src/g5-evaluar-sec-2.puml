@@ -1,0 +1,46 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+actor "Director de área" as A
+participant ":UIEvaluarEmpleado" as UI
+participant ":CTRLEvaluarEmpleado" as C
+participant "ev: Evaluacion" as E
+participant "er: Evaluacion\nRealizada" as ER
+participant "n: Nota" as N
+participant "LN(*): Nota" as LN
+participant ":Empresa" as S
+participant "LER(*): Evaluacion\nRealizada" as L
+participant "e: Empleado" as EM
+activate UI
+activate C
+C -> E ++ : getItems()
+return LI
+create ER
+C --> ER : create(ev, e, d)
+C -> UI : mostrarItems(LI)
+UI --> A : ítems a evaluar
+loop por cada ítem i de LI
+  A --> UI : valor de 0 a 3
+  UI --> C : i, valor
+  C -> ER ++ : agregarNota(i, valor)
+  create N
+  ER --> N : create(i, valor)
+  ER -> LN : add(n)
+  return
+end
+A --> UI : publica
+UI --> C : publicar
+C -> ER ++ : estaCompleta()
+return ok
+C -> S ++ : agregarEvaluacionRealizada(er)
+S -> ER : publicar()
+S -> L : add(er)
+S -> EM : agregarEvaluacion(er)
+return
+C -> UI : mostrarConfirmacion()
+UI --> A : evaluación publicada
+C -> UI : destroy()
+destroy UI
+destroy C
+@enduml

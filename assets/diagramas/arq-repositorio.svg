@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="528" height="283" viewBox="-14.0 -14.0 528.0 283.0" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Repositorio: un entorno de desarrollo cuyas herramientas comparten datos a través de un repositorio central, sin hablarse entre sí</title><rect x="-14.0" y="-14.0" width="528.0" height="283.0" fill="#ffffff"/><path d="M175.0 108 v50 a75.0 8 0 0 0 150 0 v-50" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/><ellipse cx="250" cy="108" rx="75.0" ry="8" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="250.0" y="143.0" font-size="12" text-anchor="middle" fill="#1f2933">Repositorio</text>
+<rect x="0.0" y="0.0" width="130.0" height="40.0" rx="4" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="65.0" y="24.7" font-size="13" text-anchor="middle" fill="#1f2933">Editor de UML</text>
+<path d="M65.0 40.0 L198.0 104.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M190.7 93.8 L198.0 104.0 L185.5 104.6" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M72.3 50.2 L65.0 40.0 L77.5 39.4" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="175.0" y="0.0" width="150.0" height="40.0" rx="4" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="250.0" y="24.7" font-size="13" text-anchor="middle" fill="#1f2933">Editor de código</text>
+<path d="M250.0 40.0 L250.0 100.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M256.0 89.0 L250.0 100.0 L244.0 89.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M244.0 51.0 L250.0 40.0 L256.0 51.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="370.0" y="0.0" width="130.0" height="40.0" rx="4" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="435.0" y="24.7" font-size="13" text-anchor="middle" fill="#1f2933">Generador</text>
+<path d="M435.0 40.0 L302.0 104.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M314.5 104.6 L302.0 104.0 L309.3 93.8" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M422.5 39.4 L435.0 40.0 L427.7 50.2" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="0.0" y="215.0" width="130.0" height="40.0" rx="4" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="65.0" y="239.7" font-size="13" text-anchor="middle" fill="#1f2933">Analizador</text>
+<path d="M65.0 215.0 L198.0 162.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M185.6 160.5 L198.0 162.0 L190.0 171.6" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M77.4 216.5 L65.0 215.0 L73.0 205.4" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="185.0" y="215.0" width="130.0" height="40.0" rx="4" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="250.0" y="239.7" font-size="13" text-anchor="middle" fill="#1f2933">Traductor</text>
+<path d="M250.0 215.0 L250.0 166.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M244.0 177.0 L250.0 166.0 L256.0 177.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M256.0 204.0 L250.0 215.0 L244.0 204.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="370.0" y="215.0" width="130.0" height="40.0" rx="4" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="435.0" y="239.7" font-size="13" text-anchor="middle" fill="#1f2933">Informes</text>
+<path d="M435.0 215.0 L302.0 162.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M310.0 171.6 L302.0 162.0 L314.4 160.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M427.0 205.4 L435.0 215.0 L422.6 216.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/></svg>

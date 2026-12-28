@@ -1,0 +1,81 @@
+@startuml
+!include _estilo.iuml
+class Educar {
+  + agregarInstitucion(i: Institucion): void
+  + agregarEstudiante(e: Estudiante): void
+  + inscribir(e: Estudiante, c: Curso): Inscripcion
+}
+class Institucion {
+  - nombre: string
+  + agregarCurso(c: Curso): void
+}
+class Curso {
+  - nombre: string
+  - descripcion: string
+  - duracionHoras: int
+  + agregarModulo(m: Modulo): void
+  + getInscriptos(): List<Estudiante>
+}
+abstract class Usuario {
+  - dni: int
+  - nombre: string
+  - apellido: string
+  - email: string
+}
+class Docente {
+  - especialidad: string
+}
+class Estudiante {
+  - fechaRegistro: Date
+  + getCursos(): List<Curso>
+}
+class Inscripcion {
+  - fecha: Date
+  - estado: EstadoInscripcion
+  + finalizar(): void
+  + abandonar(): void
+}
+enum EstadoInscripcion {
+  ACTIVO
+  FINALIZADO
+  ABANDONADO
+}
+class Modulo {
+  - numero: int
+  - titulo: string
+}
+class Leccion {
+  - numero: int
+  - titulo: string
+}
+abstract class Material {
+  - titulo: string
+  + {abstract} abrir(): void
+}
+class Video {
+  - duracion: int
+}
+class Documento {
+  - paginas: int
+}
+class Enlace {
+  - url: string
+}
+Educar "1   " *--> "*" Institucion
+Educar "1   " *--> "*" Usuario
+Institucion "1   " *--> "*" Curso : ofrece
+Usuario <|-- Docente
+Usuario <|-- Estudiante
+Curso "*" --> "1" Docente : a cargo de
+Estudiante "1" <--> "*" Inscripcion
+Curso "1" <--> "*" Inscripcion
+Inscripcion .right.> EstadoInscripcion
+Curso "1   " *--> "1..*" Modulo
+Modulo "1" *-right-> "1..*" Leccion : <color:white>..............</color>
+Leccion "1" *-right-> "*" Material : incluye
+Material <|-- Video
+Material <|-- Documento
+Material <|-- Enlace
+Material -[hidden]right- Docente
+Docente -[hidden]right- Inscripcion
+@enduml

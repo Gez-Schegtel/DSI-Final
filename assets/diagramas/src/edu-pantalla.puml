@@ -1,0 +1,24 @@
+@startsalt
+skinparam defaultFontName "Liberation Sans"
+skinparam defaultFontSize 14
+{+
+  { New Education | . | . | <u>Mis cursos</u> | <u>Salir</u> }
+  ==
+  { <b>Nuevo paisaje de aprendizaje</b> }
+  { Curso: | ^Historia 2.º A^ | Nombre: | "Revolución de Mayo  " }
+  { Paso 2 de 3: elegí una celda y cargá la actividad }
+  {#
+    . | Recordar | Comprender | Aplicar | Analizar | Evaluar | Crear
+    Lingüística | [ 1 ] | [ + ] | [ + ] | [ + ] | [ + ] | [ + ]
+    Lógico-matemática | [ + ] | [ 1 ] | [ + ] | [ + ] | [ + ] | [ + ]
+    Musical | [ + ] | [ + ] | [ + ] | [ + ] | [ + ] | <b>[ + ]</b>
+    … | . | . | . | . | . | .
+  }
+  {^"Musical × Crear"
+    Descripción * | "Componer una payada sobre el cabildo abierto        "
+    Tipo * | { (X) Obligatoria | () Repaso | () Opcional }
+    . | { [Cancelar] | [Agregar actividad] }
+  }
+  { [Volver] | [Ver resumen (2 actividades)] }
+}
+@endsalt

@@ -1,0 +1,90 @@
+# Controla el contenido, arma el sitio y los PDF, y los pone en GitHub Pages.
+# Corre con cada cambio en la rama principal. En un pull request hace todo menos subirlo.
+#
+# Hace falta una sola vez, en el repositorio: Settings → Pages → Source → GitHub Actions.
+name: Sitio
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sitio-${{ github.ref }}
+
+jobs:
+  armar:
+    name: Controlar y armar
+    runs-on: ubuntu-26.04
+    timeout-minutes: 45
+    permissions:
+      contents: read
+      pages: read
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Instalar pandoc
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends pandoc python3-yaml python3-bs4
+
+      - name: Controlar enlaces, preguntas, exámenes y diagramas
+        run: python3 tools/construir.py --control
+
+      - name: Recuperar los PDF que no cambiaron
+        uses: actions/cache@v6
+        with:
+          path: build/pdf
+          key: pdf-${{ hashFiles('content/**', 'oral/**', 'preguntas/**', 'assets/**', 'site/examenes.yaml', 'toolchain/bin/md2pdf', 'toolchain/pandoc/**', 'tools/pdf.py') }}
+          restore-keys: pdf-
+
+      - name: Armar los PDF que cambiaron
+        id: pdf
+        continue-on-error: true # si uno falla, el sitio sale igual, sin ese enlace
+        run: |
+          if [ "$(python3 tools/pdf.py --pendientes)" = 0 ]; then
+            echo "Ninguno cambió."
+            exit 0
+          fi
+          sudo apt-get install -y --no-install-recommends \
+            texlive-luatex texlive-latex-recommended texlive-latex-extra texlive-lang-spanish texlive-fonts-recommended lmodern \
+            librsvg2-bin poppler-utils fonts-liberation fonts-dejavu-core fonts-dejavu-mono fonts-noto-color-emoji
+          python3 tools/pdf.py repaso || true # el primero arma el índice de tipografías, que usan los demás
+          python3 tools/pdf.py
+
+      - name: Avisar si faltó algún PDF
+        if: steps.pdf.outcome == 'failure'
+        run: echo "::warning::Algún PDF no se pudo armar. El detalle está en el paso «Armar los PDF que cambiaron»."
+
+      - name: Averiguar la dirección del sitio
+        id: pages
+        continue-on-error: true
+        uses: actions/configure-pages@v6
+
+      - name: Armar el sitio
+        env:
+          SITIO_URL: ${{ steps.pages.outputs.base_url || format('https://{0}.github.io/{1}', github.repository_owner, github.event.repository.name) }}
+        run: python3 tools/construir.py
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: build
+
+  subir:
+    name: Subir a GitHub Pages
+    if: github.event_name != 'pull_request'
+    needs: armar
+    runs-on: ubuntu-26.04
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.subir.outputs.page_url }}
+    steps:
+      - id: subir
+        uses: actions/deploy-pages@v5

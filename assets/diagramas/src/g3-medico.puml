@@ -1,0 +1,27 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+actor "Recepcionista" as A
+participant ":UIBuscarMedico" as UI
+participant ":CTRLBuscarMedico" as C
+participant ":CliLab" as S
+participant "LTM(*): Medico" as L
+create C
+A --> C : create()
+activate C
+create UI
+C --> UI : create()
+activate UI
+A -> UI : matricula
+UI --> C : matricula
+C -> S ++ : buscarMedico(matricula)
+S -> L ++ : get(matricula)
+return m
+return m
+C -> UI : mostrarMedico(m)
+UI --> A : datos del médico
+C -> UI : destroy()
+destroy UI
+destroy C
+@enduml

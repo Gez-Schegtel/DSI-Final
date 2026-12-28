@@ -1,0 +1,85 @@
+@startuml
+!include _estilo.iuml
+class UIConfeccionar {
+  + mostrarItems(l: List<Item>): List<Item>
+  + mostrarEvaluacion(e: Evaluacion): bool
+  + mostrarConfirmacion(): void
+}
+class CTRLConfeccionar
+class UIEvaluarEmpleado {
+  + mostrarEmpleados(l: List<Empleado>): Empleado
+  + mostrarItems(l: List<Item>): List<int>
+  + mostrarConfirmacion(): void
+}
+class CTRLEvaluarEmpleado
+class CTRLSesion {
+  + getDirector(): Empleado
+}
+class Empresa {
+  + getUltimaEvaluacion(): Evaluacion
+  + publicarEvaluacion(e: Evaluacion): void
+  + agregarEvaluacionRealizada(er: EvaluacionRealizada): void
+  + getEmpleados(): List<Empleado>
+}
+class PasarelaCorreo {
+  + notificar(e: Empleado, ev: Evaluacion): void
+}
+class Evaluacion {
+  - semestre: int
+  - año: int
+  - publicada: bool
+  + create(semestre: int, año: int, l: List<Item>)
+  + getItems(): List<Item>
+  + agregarItem(i: Item): void
+  + publicar(): void
+}
+class Item {
+  - nombre: string
+  - descripcion: string
+  + create(nombre: string, desc: string)
+}
+class EvaluacionRealizada {
+  - fecha: DateTime
+  - estado: string
+  - observacionEmpleado: string
+  - comentarioGerente: string
+  + create(ev: Evaluacion, e: Empleado, evaluador: Empleado)
+  + agregarNota(i: Item, valor: int): void
+  + estaCompleta(): bool
+  + publicar(): void
+}
+class Nota {
+  - valor: int
+  + create(i: Item, valor: int)
+}
+class Empleado {
+  - legajo: int
+  - nombre: string
+  - correo: string
+  + fueEvaluado(e: Evaluacion): bool
+  + agregarEvaluacion(er: EvaluacionRealizada): void
+  + getAreaQueDirige(): Area
+}
+class Area {
+  - nombre: string
+  + getPendientes(e: Evaluacion): List<Empleado>
+}
+UIConfeccionar "1" <-right-> "1" CTRLConfeccionar
+UIEvaluarEmpleado "1" <-left-> "1" CTRLEvaluarEmpleado
+CTRLConfeccionar "1" --> "1" Empresa
+CTRLConfeccionar "1" --> "1" PasarelaCorreo
+CTRLEvaluarEmpleado "1" --> "1" Empresa
+CTRLEvaluarEmpleado "1" --> "1" CTRLSesion
+Empresa "1   " *--> "*" Evaluacion
+Empresa "1   " *--> "*" EvaluacionRealizada
+Empresa "1   " *--> "*" Area
+Empresa "1   " *--> "*" Empleado : emplea
+Evaluacion "*" --> "1..*" Item : incluye
+EvaluacionRealizada "*" -left-> "1" Evaluacion : responde a
+EvaluacionRealizada "1   " *--> "1..*" Nota
+Nota "*" -left-> "1" Item : de
+EvaluacionRealizada "*" <--> "1" Empleado : evaluado
+EvaluacionRealizada "*" --> "1" Empleado : evaluador
+Area "1" --> "*" Empleado : trabaja en
+Area "0..1" <--> "1" Empleado : dirige
+@enduml

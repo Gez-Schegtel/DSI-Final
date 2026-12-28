@@ -1,0 +1,23 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+participant ":CTRLProgramarPago" as C
+participant "emp: Empresa" as E
+participant "LTF(i): Factura" as F
+participant "LPR(*): Proveedor" as L
+C -> E ++ : getProveedoresConDeuda()
+create L
+E --> L : create()
+loop por cada factura i
+  E -> F ++ : estaPendiente()
+  return b
+  opt b = verdadero
+    E -> F ++ : getProveedor()
+    return prov
+    E -> L : add(prov)
+    note right: si todavía no está
+  end
+end
+return LPR
+@enduml

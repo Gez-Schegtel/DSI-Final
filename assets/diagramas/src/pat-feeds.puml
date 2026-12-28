@@ -1,0 +1,34 @@
+@startuml
+!include _estilo.iuml
+class Portal <<Cliente>> {
+  + actualizar(): void
+}
+abstract class Origen <<Creador>> {
+  - url: string
+  + obtenerNoticias(): List<Noticia>
+  # {abstract} crearLector(): Lector
+}
+class OrigenXML <<Creador concreto>> {
+  # crearLector(): Lector
+}
+class OrigenJSON <<Creador concreto>> {
+  # crearLector(): Lector
+}
+interface Lector <<Producto>> {
+  + leer(contenido: string): List<Noticia>
+}
+class LectorXML <<Producto concreto>> {
+  + leer(contenido: string): List<Noticia>
+}
+class LectorJSON <<Producto concreto>> {
+  + leer(contenido: string): List<Noticia>
+}
+Portal "1" -right-> "*" Origen : - orígenes
+Origen .right.> Lector : <<use>>
+Lector <|.. LectorXML
+Lector <|.. LectorJSON
+Origen <|-- OrigenXML
+Origen <|-- OrigenJSON
+OrigenXML ..> LectorXML : <<create>>
+OrigenJSON ..> LectorJSON : <<create>>
+@enduml

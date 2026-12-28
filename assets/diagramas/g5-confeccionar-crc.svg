@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="588" height="507" viewBox="-14.0 -14.0 588.0 507.0" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Confeccionar evaluación semestral: tarjetas CRC de Evaluacion, Item y Empresa</title><rect x="-14.0" y="-14.0" width="588.0" height="507.0" fill="#ffffff"/><rect x="0.0" y="0.0" width="560.0" height="165.0" rx="5" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="0.0" y="0.0" width="560.0" height="55.0" rx="5" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="12.0" y="23.0" font-size="15" text-anchor="start" fill="#1f2933" font-weight="bold">Evaluacion</text>
+<text x="12.0" y="41.0" font-size="12" text-anchor="start" fill="#1f2933">Propósito: reunir los ítems con que se mide a todo el personal en un semestre.</text>
+<path d="M0.0 55.0 L560.0 55.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="73.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Responsabilidades</text>
+<text x="402.0" y="73.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Colaboraciones</text>
+<path d="M0.0 81.0 L560.0 81.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M390.0 55.0 L390.0 165.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="99.0" font-size="13" text-anchor="start" fill="#1f2933">Conocer su semestre, su año y si está publicada</text>
+<text x="402.0" y="99.0" font-size="13" text-anchor="start" fill="#1f2933">—</text>
+<path d="M0.0 107.0 L560.0 107.0" fill="none" stroke="#c9d2da" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="125.0" font-size="13" text-anchor="start" fill="#1f2933">Conocer sus ítems y agregar uno</text>
+<text x="402.0" y="125.0" font-size="13" text-anchor="start" fill="#1f2933">Item</text>
+<path d="M0.0 133.0 L560.0 133.0" fill="none" stroke="#c9d2da" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="151.0" font-size="13" text-anchor="start" fill="#1f2933">Quedar publicada: desde ahí no cambia</text>
+<text x="402.0" y="151.0" font-size="13" text-anchor="start" fill="#1f2933">—</text>
+<rect x="0.0" y="183.0" width="560.0" height="113.0" rx="5" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="0.0" y="183.0" width="560.0" height="55.0" rx="5" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="12.0" y="206.0" font-size="15" text-anchor="start" fill="#1f2933" font-weight="bold">Item</text>
+<text x="12.0" y="224.0" font-size="12" text-anchor="start" fill="#1f2933">Propósito: describir algo que se evalúa, para poder repetirlo en otro semestre.</text>
+<path d="M0.0 238.0 L560.0 238.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="256.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Responsabilidades</text>
+<text x="402.0" y="256.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Colaboraciones</text>
+<path d="M0.0 264.0 L560.0 264.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M390.0 238.0 L390.0 296.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="282.0" font-size="13" text-anchor="start" fill="#1f2933">Conocer su nombre y su descripción</text>
+<text x="402.0" y="282.0" font-size="13" text-anchor="start" fill="#1f2933">—</text>
+<rect x="0.0" y="314.0" width="560.0" height="165.0" rx="5" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="0.0" y="314.0" width="560.0" height="55.0" rx="5" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="12.0" y="337.0" font-size="15" text-anchor="start" fill="#1f2933" font-weight="bold">Empresa</text>
+<text x="12.0" y="355.0" font-size="12" text-anchor="start" fill="#1f2933">Propósito: administrar las evaluaciones de todos los semestres.</text>
+<path d="M0.0 369.0 L560.0 369.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="387.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Responsabilidades</text>
+<text x="402.0" y="387.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Colaboraciones</text>
+<path d="M0.0 395.0 L560.0 395.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M390.0 369.0 L390.0 479.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="413.0" font-size="13" text-anchor="start" fill="#1f2933">Conocer la última evaluación</text>
+<text x="402.0" y="413.0" font-size="13" text-anchor="start" fill="#1f2933">Evaluacion</text>
+<path d="M0.0 421.0 L560.0 421.0" fill="none" stroke="#c9d2da" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="439.0" font-size="13" text-anchor="start" fill="#1f2933">Publicar una evaluación y guardarla</text>
+<text x="402.0" y="439.0" font-size="13" text-anchor="start" fill="#1f2933">Evaluacion</text>
+<path d="M0.0 447.0 L560.0 447.0" fill="none" stroke="#c9d2da" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="465.0" font-size="13" text-anchor="start" fill="#1f2933">Conocer a todo el personal, para avisarle</text>
+<text x="402.0" y="465.0" font-size="13" text-anchor="start" fill="#1f2933">Empleado</text></svg>

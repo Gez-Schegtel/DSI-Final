@@ -1,0 +1,41 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+actor "Tutor" as A
+participant ":UIRegistrarJugadora" as UI
+participant ":CTRLRegistrarJugadora" as C
+participant ":LDS" as S
+participant "LP(*): Persona" as LP
+participant ":CTRLSesion" as CS
+create C
+A --> C : create()
+activate C
+create UI
+C --> UI : create()
+C -> S ++ : getCategorias()
+return LC
+C -> UI ++ : pedirDatos(LC)
+UI -> A : categorías y formulario
+A --> UI : datos y categoría
+UI -> C : ingresarDatos(datos, cat)
+deactivate UI
+C -> S ++ : existeJugadora(dni)
+S -> LP ++ : get(dni)
+return nada
+return falso
+C -> UI ++ : mostrarResumen(datos, cat)
+UI -> A : resumen
+A --> UI : confirma
+UI -> C : confirmar()
+deactivate UI
+C -> CS ++ : getUsuario()
+return tutor
+ref over C, LP : Registrar jugadora\n(devuelve j)
+C -> UI ++ : mostrarConfirmacion(j)
+UI -> A : jugadora registrada
+deactivate UI
+C -> UI : destroy()
+destroy UI
+destroy C
+@enduml

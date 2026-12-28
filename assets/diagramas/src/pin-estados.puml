@@ -1,0 +1,21 @@
+@startuml
+!include _estilo.iuml
+skinparam roundCorner 22
+hide empty description
+left to right direction
+state "Pendiente" as P
+state "Aprobado" as A
+state "Incompleto" as I
+state "En preparación" as E
+state "Entregado" as F
+state "Cancelado" as X
+[*] --> P : confirmar
+P --> A : aprobar\n[hay stock de todo]
+P --> I : aprobar\n[falta algún ítem] /\ninformar al referente
+I --> X : rechazar
+I --> E : atender
+A --> E : atender
+E --> F : registrar entrega
+F --> [*]
+X --> [*]
+@enduml

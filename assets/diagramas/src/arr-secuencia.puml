@@ -1,0 +1,34 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+participant ":ElArriero" as S
+participant "LG(i): Grupo" as G
+participant "LA(j): Audicion" as A
+participant "LCA(k): Calificacion" as C
+participant "LB(*): Grupo" as LB
+[-> S ++ : generarListadoAContratar(mes)
+create LB
+S --> LB : create()
+loop por cada grupo i
+  S -> G ++ : getPromedio(mes)
+  loop por cada audición j
+    G -> A ++ : esDelMes(mes)
+    return es
+    opt es = verdadero
+      G -> A ++ : getPuntajePromedio()
+      loop por cada calificación k
+        A -> C ++ : getPuntaje()
+        return pu
+      end
+      return pa
+    end
+  end
+  return prom
+  opt prom ≥ 8
+    S -> LB : add(g)
+  end
+end
+[<-- S : LB
+deactivate S
+@enduml

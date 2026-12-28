@@ -1,0 +1,28 @@
+@startuml
+!include _estilo.iuml
+abstract class Shape {
+  origin: Point
+  move(offset: Point)
+  {abstract} resize(ratio: Real)
+  {abstract} display()
+}
+class Rectangle {
+  width: Distance
+  height: Distance
+  resize(ratio: Real)
+  display()
+}
+class Circle {
+  radius: Distance
+  resize(ratio: Real)
+  display()
+}
+class Polygon {
+  vertexOffset: List of Point
+  resize(ratio: Real)
+  display()
+}
+Shape <|-- Rectangle
+Shape <|-- Circle
+Shape <|-- Polygon
+@enduml

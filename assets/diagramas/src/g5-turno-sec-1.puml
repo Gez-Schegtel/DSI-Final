@@ -1,0 +1,48 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+actor "Cliente" as A
+participant ":UISacarTurno" as UI
+participant ":CTRLSacarTurno" as C
+participant ":PasarelaRNA" as PR
+participant "au: Automovil" as AU
+participant ":ServicioTecnico" as S
+participant "LTT(i): Taller" as L
+participant "LTC(*): Taller" as R
+create C
+A --> C : create()
+activate C
+create UI
+C --> UI : create()
+activate UI
+C -> UI : pedirPatente()
+UI --> A : pide la patente
+A --> UI : patente
+UI --> C : patente
+C -> PR ++ : buscarAutomovil(patente)
+create AU
+PR --> AU : create(datos del registro)
+return au
+C -> S ++ : esDeLaMarca(au)
+return ok
+C -> UI : mostrarAutomovil(au)
+UI --> A : automóvil y propietario
+A --> UI : confirma los datos\ny la localidad
+UI --> C : loc
+C -> S ++ : buscarTalleres(loc)
+create R
+S --> R : create()
+loop por cada taller i de LTT
+  S -> L ++ : getLocalidad()
+  return l
+  opt l == loc
+    S -> R : add(i)
+  end
+end
+return LTC
+C -> UI : mostrarTalleres(LTC)
+UI --> A : talleres autorizados
+A --> UI : elige un taller
+UI --> C : t
+@enduml

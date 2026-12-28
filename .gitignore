@@ -1,0 +1,19 @@
+# Lo que se genera. En GitHub lo arma Actions
+build/
+*.pdf
+!material/**/*.pdf
+*.log
+*.aux
+*.toc
+*.out
+
+# Python, editores y sistema
+__pycache__/
+*.pyc
+.obsidian/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Se baja aparte y solo hace falta para volver a dibujar
+tools/plantuml.jar

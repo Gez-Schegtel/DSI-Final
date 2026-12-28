@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="533" height="268" viewBox="-14.0 -11.5 532.5 268.4" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Warnier-Orr de los votos por escultor</title><rect x="-14.0" y="-11.5" width="532.5" height="268.4" fill="#ffffff"/><text x="0.0" y="119.3" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Votos por</text>
+<text x="0.0" y="134.3" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">escultor</text>
+<path d="M75.104375 3 H70.104375 V242.7 H75.104375 M70.104375 122.85 H64.104375" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="81.1" y="28.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cabecera</text>
+<text x="81.1" y="43.0" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M155.13625000000002 3 H150.13625000000002 V60 H155.13625000000002 M150.13625000000002 31.5 H144.13625000000002" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="161.1" y="14.5" font-size="12" text-anchor="start" fill="#1f2933">Fecha desde (1 vez)</text>
+<text x="161.1" y="35.5" font-size="12" text-anchor="start" fill="#1f2933">Fecha hasta (1 vez)</text>
+<text x="161.1" y="56.5" font-size="12" text-anchor="start" fill="#1f2933">Fecha de emisión (1 vez)</text>
+<text x="81.1" y="133.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cuerpo</text>
+<text x="81.1" y="148.0" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M143.10250000000002 66 H138.10250000000002 V207 H143.10250000000002 M138.10250000000002 136.5 H132.10250000000002" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="149.1" y="133.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Página</text>
+<text x="149.1" y="148.0" font-size="12" text-anchor="start" fill="#1f2933">(n veces)</text>
+<path d="M218.44687500000003 66 H213.44687500000003 V207 H218.44687500000003 M213.44687500000003 136.5 H207.44687500000003" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="224.4" y="80.5" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cabecera</text>
+<text x="224.4" y="95.5" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M298.47875000000005 66 H293.47875000000005 V102 H298.47875000000005 M293.47875000000005 84.0 H287.47875000000005" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="304.5" y="77.5" font-size="12" text-anchor="start" fill="#1f2933">Nro. de página (1 vez)</text>
+<text x="304.5" y="98.5" font-size="12" text-anchor="start" fill="#1f2933">Total de páginas (1 vez)</text>
+<text x="224.4" y="154.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cuerpo</text>
+<text x="224.4" y="169.0" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M286.44500000000005 108 H281.44500000000005 V207 H286.44500000000005 M281.44500000000005 157.5 H275.44500000000005" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="292.4" y="154.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Escultor</text>
+<text x="292.4" y="169.0" font-size="12" text-anchor="start" fill="#1f2933">(e veces)</text>
+<path d="M361.78937500000006 108 H356.78937500000006 V207 H361.78937500000006 M356.78937500000006 157.5 H350.78937500000006" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="367.8" y="119.5" font-size="12" text-anchor="start" fill="#1f2933">Puesto (1 vez)</text>
+<text x="367.8" y="140.5" font-size="12" text-anchor="start" fill="#1f2933">Apellido y nombre (1 vez)</text>
+<text x="367.8" y="161.5" font-size="12" text-anchor="start" fill="#1f2933">País (1 vez)</text>
+<text x="367.8" y="182.5" font-size="12" text-anchor="start" fill="#1f2933">Obra (1 vez)</text>
+<text x="367.8" y="203.5" font-size="12" text-anchor="start" fill="#1f2933">Cantidad de votos (1 vez)</text>
+<text x="81.1" y="224.3" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Pie</text>
+<text x="81.1" y="239.3" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M137.775625 213 H132.775625 V242.7 H137.775625 M132.775625 227.85 H126.77562499999999" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="143.8" y="224.5" font-size="12" text-anchor="start" fill="#1f2933">Total de votos (1 vez)</text></svg>

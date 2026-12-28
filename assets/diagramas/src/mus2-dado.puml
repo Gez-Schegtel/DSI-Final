@@ -1,0 +1,60 @@
+@startuml
+!include _estilo.iuml
+class Musculo {
+  + Direccion
+  + sitioWeb
+  + RegistrarCliente()
+  + ContratarSuscripcion()
+}
+class Administrador {
+  + ApeNom
+  + usuario
+  + contraseña
+}
+class Instructor {
+  + ApeNom
+  + usuario
+  + contraseña
+}
+class Cliente {
+  + numCliente: integer
+  + ApeNombre
+  + FechaNac: date
+  + usuario
+  + contraseña
+  + Telefono: integer
+  + AddCliente()
+}
+class SuscripcionCliente {
+  + fechaInicio: Date
+  + estado: TipoEstado
+  + formaPago: string
+  + idCliente: string
+  + idSuscripcion: string
+  + Addsuscripcion()
+}
+class Suscripción {
+  + tipoSuscripcion
+  + precio: float
+  + descripcion
+}
+class FormasDePago {
+  + descripFPago
+  + recargo: integer
+}
+class TipoEstado {
+  + numEstado: integer
+  + descripcion
+}
+class CtrlRegistrar
+class UIRegitrar
+Musculo -- Administrador
+Musculo -- Instructor
+Musculo -- Cliente
+Cliente -- SuscripcionCliente
+SuscripcionCliente - Suscripción
+SuscripcionCliente -- FormasDePago
+SuscripcionCliente -- TipoEstado
+CtrlRegistrar -> UIRegitrar
+CtrlRegistrar -[hidden]- Administrador
+@enduml

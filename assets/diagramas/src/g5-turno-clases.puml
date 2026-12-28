@@ -1,0 +1,75 @@
+@startuml
+!include _estilo.iuml
+class UISacarTurno {
+  + pedirPatente(): string
+  + mostrarAutomovil(a: Automovil): Localidad
+  + mostrarTalleres(l: List<Taller>): Taller
+  + mostrarTareas(l: List<Tarea>): List<Tarea>
+  + mostrarOferta(p: Money, f: DateTime): bool
+  + mostrarComprobante(t: Turno): void
+}
+class CTRLSacarTurno
+class ServicioTecnico {
+  - marca: string
+  + esDeLaMarca(a: Automovil): bool
+  + buscarTalleres(l: Localidad): List<Taller>
+  + getTareas(): List<Tarea>
+  + agregarTurno(t: Turno): void
+}
+class PasarelaRNA {
+  + buscarAutomovil(patente: string): Automovil
+}
+class PasarelaTaller {
+  + consultarTurno(t: Taller, horas: decimal): DateTime
+  + confirmarTurno(t: Taller, tu: Turno): void
+}
+class Automovil {
+  - patente: string
+  - marca: string
+  - modelo: string
+  - propietario: string
+  + create(datos: RegistroRNA)
+}
+class Taller {
+  - nombre: string
+  - direccion: string
+  - urlServicio: string
+  + getLocalidad(): Localidad
+}
+class Localidad {
+  - nombre: string
+  - provincia: string
+}
+class Turno {
+  - numero: int
+  - fechaHora: DateTime
+  + create(a: Automovil, t: Taller, l: List<Tarea>)
+  + getHoras(): decimal
+  + getPresupuesto(): Money
+  + setFechaHora(f: DateTime): void
+}
+class Tarea {
+  - descripcion: string
+  - horasHombre: decimal
+  - valorHora: Money
+  + getHoras(): decimal
+  + getCosto(): Money
+}
+class Repuesto {
+  - descripcion: string
+  - precio: Money
+}
+UISacarTurno "1" <-right-> "1" CTRLSacarTurno
+CTRLSacarTurno "1" -right-> "1" ServicioTecnico
+CTRLSacarTurno "1" --> "1" PasarelaRNA
+CTRLSacarTurno "1" --> "1" PasarelaTaller
+ServicioTecnico "1   " *--> "*" Turno
+ServicioTecnico "1   " *--> "*" Taller
+ServicioTecnico "1   " *--> "*" Tarea
+PasarelaRNA ..> Automovil : <<create>>
+Turno "*" --> "1" Automovil : para
+Turno "*" --> "1" Taller : en
+Turno "*" --> "1..*" Tarea : incluye
+Taller "*" --> "1" Localidad
+Tarea "*" --> "*" Repuesto : usa
+@enduml

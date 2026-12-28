@@ -1,0 +1,62 @@
+@startuml
+!include _estilo.iuml
+class CliLab {
+  - nombre: string
+  + agregarPaciente(p: Paciente): void
+  + agregarMedico(m: Medico): void
+  + getTiposAnalisis(): List<TipoAnalisis>
+  + registrarAnalisis(p: Paciente, m: Medico, t: TipoAnalisis, diag: string, fReal: Date, fEnt: Date): Analisis
+  + buscarMedico(matricula: int): Medico
+  + buscarPacientes(apellido: string): List<Paciente>
+}
+abstract class Persona {
+  - nombre: string
+  - apellido: string
+  + getApellido(): string
+}
+class Paciente {
+  - dni: int
+  + getDni(): int
+}
+class Medico {
+  - matricula: int
+  + getMatricula(): int
+}
+class Especialidad {
+  - nombre: string
+}
+class Analisis {
+  - fechaRealizacion: Date
+  - fechaEntrega: Date
+  - diagnosticoPresuntivo: string
+  + estaEntregado(): bool
+}
+class TipoAnalisis {
+  - nombre: string
+  - descripcion: string
+}
+class Direccion {
+  - calle: string
+  - numero: int
+  - barrio: string
+}
+class Localidad {
+  - nombre: string
+}
+class Provincia {
+  - nombre: string
+}
+CliLab "1   " *--> "*" Analisis
+CliLab "1   " *-right-> "*" TipoAnalisis
+CliLab "1   " *--> "*" Paciente
+CliLab "1   " *--> "*" Medico
+Paciente "1" <-- "*" Analisis : se realiza
+Medico "1" <-- "*" Analisis : solicita
+Analisis "*" --> "1" TipoAnalisis : es de
+Persona <|-- Paciente
+Persona <|-- Medico
+Medico "*" --> "1..*" Especialidad : tiene
+Paciente "*" --> "1" Direccion : vive en
+Direccion "*" -right-> "1" Localidad
+Localidad "*" -right-> "1" Provincia
+@enduml

@@ -1,0 +1,20 @@
+@startuml
+!include _estilo.iuml
+|Arquitecto|
+start
+:**Diseño de la arquitectura**
+nodos, subsistemas, interfaces,
+clases importantes, mecanismos;
+|Ingeniero de casos de uso|
+:**Diseñar un caso de uso**
+clases que participan
+y secuencia;
+|Ingeniero de componentes|
+:**Diseñar una clase**
+operaciones, atributos,
+relaciones, estados;
+:**Diseñar un subsistema**
+dependencias, interfaces
+y contenido;
+stop
+@enduml

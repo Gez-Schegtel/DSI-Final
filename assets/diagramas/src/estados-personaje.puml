@@ -1,0 +1,17 @@
+@startuml
+!include _estilo.iuml
+skinparam roundCorner 22
+hide empty description
+left to right direction
+state "Moviéndose" as M
+state "Detenido" as D
+state "Atacando" as A
+[*] --> D : comenzar
+D --> M : mover()
+M --> D : detener()
+D --> A : atacar()
+A --> D : detener()
+M --> M : mover()
+A --> A : atacar()
+D --> [*] : terminar
+@enduml

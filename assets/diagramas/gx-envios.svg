@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="688" height="472" viewBox="-14.0 -14.0 688.0 472.0" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Layout del control de envíos: corte de control por localidad, con las direcciones ordenadas, total por localidad y total general</title><rect x="-14.0" y="-14.0" width="688.0" height="472.0" fill="#ffffff"/><rect x="0" y="0" width="660" height="444" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="16.0" y="14.0" width="150.0" height="30.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="91.0" y="33.0" font-size="11" text-anchor="middle" fill="#1f2933">Logo de la empresa</text>
+<text x="518.0" y="28.0" font-size="11" text-anchor="start" fill="#1f2933">Página</text>
+<path d="M558 21 V30 H588 V21" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="594.0" y="28.0" font-size="11" text-anchor="start" fill="#1f2933">de</text>
+<path d="M612 21 V30 H642 V21" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="518.0" y="50.0" font-size="11" text-anchor="start" fill="#1f2933">Emitido el</text>
+<path d="M576 43 V52 H642 V43" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="215.9" y="80.0" font-size="13" text-anchor="start" fill="#1f2933" font-weight="bold">Control de cartas a clientes morosos</text>
+<path d="M12.0 96.0 L648.0 96.0" fill="none" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+<text x="16.0" y="118.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Localidad:</text>
+<path d="M80 111 V120 H280 V111" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="300.0" y="118.0" font-size="12" text-anchor="start" fill="#1f2933">Código postal:</text>
+<path d="M384 111 V120 H454 V111" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="250.0" y="140.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Dirección</text>
+<text x="505.0" y="140.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Cartas</text>
+<path d="M60 155 V164 H440 V155" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M460 155 V164 H550 V155" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="250.0" y="184.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="505.0" y="184.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<path d="M60 199 V208 H440 V199" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M460 199 V208 H550 V199" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="450.0" y="228.0" font-size="12" text-anchor="end" fill="#1f2933">Total de la localidad</text>
+<path d="M460 221 V230 H550 V221" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M12.0 250.0 L648.0 250.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<text x="16.0" y="272.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Localidad:</text>
+<path d="M80 265 V274 H280 V265" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="300.0" y="272.0" font-size="12" text-anchor="start" fill="#1f2933">Código postal:</text>
+<path d="M384 265 V274 H454 V265" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="250.0" y="294.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Dirección</text>
+<text x="505.0" y="294.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Cartas</text>
+<path d="M60 309 V318 H440 V309" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M460 309 V318 H550 V309" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="250.0" y="338.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="505.0" y="338.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<path d="M60 353 V362 H440 V353" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M460 353 V362 H550 V353" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="450.0" y="382.0" font-size="12" text-anchor="end" fill="#1f2933">Total de la localidad</text>
+<path d="M460 375 V384 H550 V375" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M12.0 404.0 L648.0 404.0" fill="none" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+<text x="450.0" y="426.0" font-size="12" text-anchor="end" fill="#1f2933" font-weight="bold">Total general</text>
+<path d="M460 419 V428 H550 V419" fill="none" stroke="#1f2933" stroke-width="1.2"/></svg>

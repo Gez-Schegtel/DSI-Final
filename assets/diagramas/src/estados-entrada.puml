@@ -1,0 +1,19 @@
+@startuml
+!include _estilo.iuml
+skinparam roundCorner 22
+hide empty description
+left to right direction
+state "Disponible" as D
+state "Bloqueada" as B
+state "Vendida" as V
+state "Asignada a abonado" as A
+[*] --> D
+D --> A : asignar(abonado)
+D --> B : seleccionar()
+B --> D : liberar()
+B --> D : after (10 min)
+B --> V : pagar(monto) [monto = precio]\n/ emitirComprobante
+A --> D : cambiar()
+V --> [*] : usar()
+A --> [*] : usar()
+@enduml

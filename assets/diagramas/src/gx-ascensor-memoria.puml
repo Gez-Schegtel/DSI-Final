@@ -1,0 +1,21 @@
+@startuml
+!include _estilo.iuml
+skinparam roundCorner 22
+hide empty description
+state "Detenido" as D
+state "Subiendo" as S : solicitar(p) [hay lugar] / agregar(p)\nalcanzar piso(p) [p no está pedido] / piso = p
+state "Bajando" as B : solicitar(p) [hay lugar] / agregar(p)\nalcanzar piso(p) [p no está pedido] / piso = p
+state cs <<choice>>
+state cb <<choice>>
+[*] --> D
+D --> S : solicitar(p) [p > piso] /\nagregar(p)
+D --> B : solicitar(p) [p < piso] /\nagregar(p)
+S --> cs : alcanzar piso(p) [p está pedido] /\nquitar(p), abrir y cerrar puerta
+cs --> S : [piden más arriba]
+cs --> B : [solo piden abajo]
+cs --> D : [no queda ninguno]
+B --> cb : alcanzar piso(p) [p está pedido] /\nquitar(p), abrir y cerrar puerta
+cb --> B : [piden más abajo]
+cb --> S : [solo piden arriba]
+cb --> D : [no queda ninguno]
+@enduml

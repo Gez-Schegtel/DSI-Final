@@ -1,0 +1,23 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+participant ":FeedTheWorld" as S
+participant "LN(i): Negocio" as N
+participant "r: Rubro" as R
+participant "LR(*): Negocio" as LR
+[-> S ++ : ObtenerComerciosPorRubro(rubro)
+create LR
+S --> LR : create()
+loop por cada negocio i
+  S -> N ++ : getRubro()
+  return r
+  S -> R ++ : getNombre()
+  return n
+  opt n = rubro
+    S -> LR : add(neg)
+  end
+end
+[<-- S : LR
+deactivate S
+@enduml

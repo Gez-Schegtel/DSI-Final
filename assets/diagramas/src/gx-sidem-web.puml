@@ -1,0 +1,39 @@
+@startsalt
+skinparam defaultFontName "Liberation Sans"
+skinparam defaultFontSize 14
+{
+  {+
+    { <b>SIDEM, punto de venta</b> | . | Kiosco El Sol | . | <u>Salir</u> }
+    ==
+    { Patente * | "AB 123 CD        " | [ Buscar ] }
+    ==
+    { <b>AB 123 CD</b> | . | Saldo: <b>$ 1.200</b> | . | Sin estacionamiento en curso }
+    {
+      {^"Cargar saldo"
+        Importe * | "$ 2.000      "
+        . | [ Cobrar y cargar $ 2.000 ]
+      } | {^"Estacionar"
+        N° de box * | "1042      " | San Martín 350
+        . | [ Comenzar ] | .
+      }
+    }
+  } | {+
+    { <b>SIDEM, punto de venta</b> | . | Kiosco El Sol | . | <u>Salir</u> }
+    ==
+    { Patente * | "AB 123 CD        " | [ Buscar ] }
+    ==
+    { <b>AB 123 CD</b> | . | Saldo: <b>$ 3.200</b> }
+    {
+      {^"En curso: box 1042, San Martín 350"
+        Desde las 9:10 (1 h 5 min)
+        Se le descuentan $ 650
+        [ Finalizar estacionamiento ]
+      } | {^"Último movimiento"
+        Carga de $ 2.000, 9:08
+        Comprobante 0012-004531
+        [ Imprimir ]
+      }
+    }
+  }
+}
+@endsalt

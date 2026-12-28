@@ -1,0 +1,29 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+actor "Usuario" as A
+participant ":UIInvitarAmigos" as UI
+participant "LA(a): Amigo" as LA
+participant "p: FotoProxy" as P
+participant "r: FotoReal" as R
+A -> UI ++ : abrir lista de amigos
+loop por cada amigo a que se ve en pantalla
+  UI -> LA ++ : getNombre()
+  return nombre
+  UI -> LA ++ : getFoto()
+  return p
+  UI -> P ++ : dibujar()
+  opt real == null
+    create R
+    P --> R : create(url)
+    R -> R ++ : descargar(url)
+    return
+  end
+  P -> R ++ : dibujar()
+  return
+  return
+end
+UI --> A : amigos con su foto
+deactivate UI
+@enduml

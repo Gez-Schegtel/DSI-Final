@@ -1,0 +1,42 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+actor "Empresa\nagropecuaria" as A
+participant ":UIContratarTraslado" as UI
+participant ":CTRLContratarTraslado" as C
+participant ":AgropecuarioMas" as S
+participant ":PasarelaCorreo" as M
+create C
+A --> C : create()
+activate C
+create UI
+C --> UI : create()
+C -> S ++ : getEmpresasFaena()
+return LD
+C -> UI ++ : pedirCriterios(LD)
+UI -> A : formulario
+A --> UI : cantidad, destino, día y hora
+UI -> C : ingresarCriterios(cant, des, fecha)
+deactivate UI
+ref over C, S : Buscar camiones disponibles\n(devuelve LC)
+C -> UI ++ : mostrarCamiones(LC)
+UI -> A : empresa, patente, tipo y capacidad
+A --> UI : camión elegido
+UI -> C : elegirCamion(cam)
+deactivate UI
+C -> UI ++ : mostrarResumen(resumen)
+UI -> A : resumen del traslado
+A --> UI : confirma
+UI -> C : confirmar()
+deactivate UI
+ref over C, S : Registrar traslado\n(devuelve t)
+C -> M ++ : enviar(des.email, t)
+return verdadero
+C -> UI ++ : mostrarConfirmacion(t)
+UI -> A : número de traslado
+deactivate UI
+C -> UI : destroy()
+destroy UI
+destroy C
+@enduml

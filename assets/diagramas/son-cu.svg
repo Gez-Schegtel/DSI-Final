@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="626" height="472" viewBox="-167.6 -14.0 625.9 472.0" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Sonrisa Feliz: diagrama de casos de uso</title><rect x="-167.6" y="-14.0" width="625.9" height="472.0" fill="#ffffff"/><rect x="0.0" y="0.0" width="290.0" height="444.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="145.0" y="20.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Sonrisa Feliz</text>
+<path d="M-102.0 125.0 L28.9 54.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M-102.0 125.0 L28.9 104.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M-102.0 125.0 L28.9 154.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M-102.0 125.0 L28.9 204.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<g fill="none" stroke="#1f2933" stroke-width="1.6"><circle cx="-120" cy="107.0" r="8" fill="#ffffff"/><path d="M-120 115.0 V139.0 M-134 123.0 H-106 M-120 139.0 L-132 157.0 M-120 139.0 L-108 157.0"/></g>
+<text x="-120.0" y="174.0" font-size="13" text-anchor="middle" fill="#1f2933">Secretaria</text>
+<path d="M-102.0 290.0 L28.9 254.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M-102.0 290.0 L28.9 304.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<g fill="none" stroke="#1f2933" stroke-width="1.6"><circle cx="-120" cy="272.0" r="8" fill="#ffffff"/><path d="M-120 280.0 V304.0 M-134 288.0 H-106 M-120 304.0 L-132 322.0 M-120 304.0 L-108 322.0"/></g>
+<text x="-120.0" y="339.0" font-size="13" text-anchor="middle" fill="#1f2933">Odontólogo</text>
+<path d="M392.0 150.0 L261.1 154.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<g fill="none" stroke="#1f2933" stroke-width="1.6"><circle cx="410" cy="132" r="8" fill="#ffffff"/><path d="M410 140 V164 M396 148 H424 M410 164 L398 182 M410 164 L422 182"/></g>
+<text x="410.0" y="199.0" font-size="13" text-anchor="middle" fill="#1f2933">Obra social</text>
+<path d="M392.0 370.0 L261.1 354.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M392.0 370.0 L261.1 404.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<g fill="none" stroke="#1f2933" stroke-width="1.6"><circle cx="410" cy="352.0" r="8" fill="#ffffff"/><path d="M410 360.0 V384.0 M396 368.0 H424 M410 384.0 L398 402.0 M410 384.0 L422 402.0"/></g>
+<text x="410.0" y="419.0" font-size="13" text-anchor="middle" fill="#1f2933">Director</text>
+<text x="410.0" y="434.0" font-size="13" text-anchor="middle" fill="#1f2933">de la clínica</text>
+<ellipse cx="145.0" cy="54" rx="116.1" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="145.0" y="58.5" font-size="13" text-anchor="middle" fill="#1f2933">Registrar turno</text>
+<ellipse cx="145.0" cy="104" rx="116.1" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="145.0" y="108.5" font-size="13" text-anchor="middle" fill="#1f2933">Completar datos del paciente</text>
+<ellipse cx="145.0" cy="154" rx="116.1" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="145.0" y="158.5" font-size="13" text-anchor="middle" fill="#1f2933">Autorizar consulta</text>
+<ellipse cx="145.0" cy="204" rx="116.1" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="145.0" y="208.5" font-size="13" text-anchor="middle" fill="#1f2933">Generar informe de trabajos</text>
+<ellipse cx="145.0" cy="254" rx="116.1" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="145.0" y="258.5" font-size="13" text-anchor="middle" fill="#1f2933">Agregar odontograma inicial</text>
+<ellipse cx="145.0" cy="304" rx="116.1" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="145.0" y="308.5" font-size="13" text-anchor="middle" fill="#1f2933">Actualizar odontograma</text>
+<ellipse cx="145.0" cy="354" rx="116.1" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="145.0" y="358.5" font-size="13" text-anchor="middle" fill="#1f2933">Consultar pacientes nuevos</text>
+<ellipse cx="145.0" cy="404" rx="116.1" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="145.0" y="408.5" font-size="13" text-anchor="middle" fill="#1f2933">Consultar montos por odontólogo</text></svg>

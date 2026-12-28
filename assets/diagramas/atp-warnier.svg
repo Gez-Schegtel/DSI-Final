@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="666" height="359" viewBox="-14.0 -11.5 666.1 358.6" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Warnier del informe semanal</title><rect x="-14.0" y="-11.5" width="666.1" height="358.6" fill="#ffffff"/><text x="0.0" y="164.5" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Casos</text>
+<text x="0.0" y="179.5" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">analizados</text>
+<path d="M81.34812500000001 3 H76.34812500000001 V333 H81.34812500000001 M76.34812500000001 168.0 H70.34812500000001" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="87.3" y="28.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cabecera</text>
+<text x="87.3" y="43.0" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M161.38 3 H156.38 V60 H161.38 M156.38 31.5 H150.38" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="167.4" y="14.5" font-size="12" text-anchor="start" fill="#1f2933">Semana desde (1 vez)</text>
+<text x="167.4" y="35.5" font-size="12" text-anchor="start" fill="#1f2933">Semana hasta (1 vez)</text>
+<text x="167.4" y="56.5" font-size="12" text-anchor="start" fill="#1f2933">Fecha de emisión (1 vez)</text>
+<text x="87.3" y="175.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cuerpo</text>
+<text x="87.3" y="190.0" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M149.34625 66 H144.34625 V291 H149.34625 M144.34625 178.5 H138.34625" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="155.3" y="175.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Página</text>
+<text x="155.3" y="190.0" font-size="12" text-anchor="start" fill="#1f2933">(n veces)</text>
+<path d="M224.690625 66 H219.690625 V291 H224.690625 M219.690625 178.5 H213.690625" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="230.7" y="80.5" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cabecera</text>
+<text x="230.7" y="95.5" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M304.7225 66 H299.7225 V102 H304.7225 M299.7225 84.0 H293.7225" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="310.7" y="77.5" font-size="12" text-anchor="start" fill="#1f2933">N.º de página (1 vez)</text>
+<text x="310.7" y="98.5" font-size="12" text-anchor="start" fill="#1f2933">Total de páginas (1 vez)</text>
+<text x="230.7" y="196.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cuerpo</text>
+<text x="230.7" y="211.0" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M292.68875 108 H287.68875 V291 H292.68875 M287.68875 199.5 H281.68875" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="298.7" y="196.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Agente</text>
+<text x="298.7" y="211.0" font-size="12" text-anchor="start" fill="#1f2933">(m veces)</text>
+<path d="M371.35562500000003 108 H366.35562500000003 V291 H371.35562500000003 M366.35562500000003 199.5 H360.35562500000003" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="377.4" y="122.5" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cabecera</text>
+<text x="377.4" y="137.5" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M451.38750000000005 108 H446.38750000000005 V144 H451.38750000000005 M446.38750000000005 126.0 H440.38750000000005" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="457.4" y="119.5" font-size="12" text-anchor="start" fill="#1f2933">Nombre (1 vez)</text>
+<text x="457.4" y="140.5" font-size="12" text-anchor="start" fill="#1f2933">Legajo (1 vez)</text>
+<text x="377.4" y="196.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cuerpo</text>
+<text x="377.4" y="211.0" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M439.35375000000005 150 H434.35375000000005 V249 H439.35375000000005 M434.35375000000005 199.5 H428.35375000000005" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="445.4" y="196.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Caso</text>
+<text x="445.4" y="211.0" font-size="12" text-anchor="start" fill="#1f2933">(k veces)</text>
+<path d="M514.0250000000001 150 H509.02500000000003 V249 H514.0250000000001 M509.02500000000003 199.5 H503.02500000000003" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="520.0" y="161.5" font-size="12" text-anchor="start" fill="#1f2933">CUIT (1 vez)</text>
+<text x="520.0" y="182.5" font-size="12" text-anchor="start" fill="#1f2933">Razón social (1 vez)</text>
+<text x="520.0" y="203.5" font-size="12" text-anchor="start" fill="#1f2933">Período desde (1 vez)</text>
+<text x="520.0" y="224.5" font-size="12" text-anchor="start" fill="#1f2933">Período hasta (1 vez)</text>
+<text x="520.0" y="245.5" font-size="12" text-anchor="start" fill="#1f2933">Interés fiscal (1 vez)</text>
+<text x="377.4" y="269.5" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Pie</text>
+<text x="377.4" y="284.5" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M434.026875 255 H429.026875 V291 H434.026875 M429.026875 273.0 H423.026875" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="440.0" y="266.5" font-size="12" text-anchor="start" fill="#1f2933">Casos del agente (1 vez)</text>
+<text x="440.0" y="287.5" font-size="12" text-anchor="start" fill="#1f2933">Con interés fiscal (1 vez)</text>
+<text x="87.3" y="311.5" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Pie</text>
+<text x="87.3" y="326.5" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M144.01937500000003 297 H139.01937500000003 V333 H144.01937500000003 M139.01937500000003 315.0 H133.01937500000003" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="150.0" y="308.5" font-size="12" text-anchor="start" fill="#1f2933">Total de casos (1 vez)</text>
+<text x="150.0" y="329.5" font-size="12" text-anchor="start" fill="#1f2933">Total con interés fiscal (1 vez)</text></svg>

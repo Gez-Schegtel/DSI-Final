@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="736" height="146" viewBox="-14.0 2.0 736.0 146.0" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Escenario concreto de seguridad: un empleado descontento, en forma remota, intenta modificar la tabla de sueldos durante la operación normal; el sistema mantiene un registro de auditoría y los datos se restauran en un día</title><rect x="-14.0" y="2.0" width="736.0" height="146.0" fill="#ffffff"/><rect x="0.0" y="40.0" width="128.0" height="84.0" rx="6" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="256.0" y="16.0" width="196.0" height="118.0" rx="6" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="580.0" y="40.0" width="128.0" height="84.0" rx="6" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="64.0" y="64.0" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Fuente</text>
+<text x="64.0" y="82.0" font-size="12" text-anchor="middle" fill="#1f2933">Empleado descon-</text>
+<text x="64.0" y="97.0" font-size="12" text-anchor="middle" fill="#1f2933">tento, a distancia</text>
+<text x="354.0" y="37.0" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Artefacto</text>
+<text x="354.0" y="55.0" font-size="12" text-anchor="middle" fill="#1f2933">Tabla de sueldos</text>
+<path d="M270.0 68.0 L438.0 68.0" fill="none" stroke="#9aa5b1" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="354.0" y="90.0" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Entorno</text>
+<text x="354.0" y="108.0" font-size="12" text-anchor="middle" fill="#1f2933">Operación normal</text>
+<text x="644.0" y="64.0" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Medida</text>
+<text x="644.0" y="82.0" font-size="12" text-anchor="middle" fill="#1f2933">Datos correctos</text>
+<text x="644.0" y="97.0" font-size="12" text-anchor="middle" fill="#1f2933">en menos de un día</text>
+<path d="M128.0 82.0 L245.0 75.6" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="256.0,75.0 243.7,70.2 244.3,81.1" fill="#1f2933"/>
+<path d="M452.0 75.0 L569.0 81.4" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="580.0,82.0 568.3,75.9 567.7,86.8" fill="#1f2933"/>
+<text x="192.0" y="46.0" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Estímulo</text>
+<text x="192.0" y="100.0" font-size="12" text-anchor="middle" fill="#1f2933">Intenta modificar</text>
+<text x="192.0" y="115.0" font-size="12" text-anchor="middle" fill="#1f2933">los datos</text>
+<text x="516.0" y="46.0" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Respuesta</text>
+<text x="516.0" y="100.0" font-size="12" text-anchor="middle" fill="#1f2933">Detecta y deja</text>
+<text x="516.0" y="115.0" font-size="12" text-anchor="middle" fill="#1f2933">registro</text></svg>

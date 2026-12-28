@@ -1,0 +1,89 @@
+@startuml
+!include _estilo.iuml
+skinparam nodesep 62
+skinparam ranksep 62
+class OpticaSun {
+  - nombre: string
+  + registrarCliente(datos): Cliente
+  + buscarAnteojos(filtro: Filtro): List<Anteojo>
+  + registrarPedido(c: Cliente, d: Direccion, p: Pago): Pedido
+  + masVendidos(desde: Date, hasta: Date): List<Anteojo>
+}
+class Cliente {
+  - nombre: string
+  - apellido: string
+  - email: string
+  - telefono: string
+  - contrasenia: string
+}
+class Direccion {
+  - calle: string
+  - numero: int
+  - localidad: string
+}
+class Carrito {
+  + agregar(a: Anteojo, cant: int): void
+  + quitar(a: Anteojo): void
+  + getTotal(): double
+}
+class ItemCarrito {
+  - cantidad: int
+  + getSubtotal(): double
+}
+class Anteojo {
+  - modelo: string
+  - marca: string
+  - tipoLente: string
+  - precio: double
+  - stock: int
+  - imagenes: List<Imagen>
+  + hayStock(cant: int): boolean
+  + getPrecioVigente(): double
+}
+class Promocion {
+  - porcentaje: double
+  - desde: Date
+  - hasta: Date
+  + estaVigente(f: Date): boolean
+}
+class Pedido {
+  - numero: int
+  - fecha: Date
+  - estado: string
+  + getTotal(): double
+}
+class LineaPedido {
+  - cantidad: int
+  - precioUnitario: double
+}
+abstract class Pago {
+  # fecha: Date
+  # importe: double
+  + {abstract} autorizar(): boolean
+}
+class Tarjeta
+class Transferencia
+class Billetera
+class Devolucion {
+  - fecha: Date
+  - motivo: string
+  - estado: string
+}
+OpticaSun "1   " *-- "*" Cliente
+OpticaSun "1   " *-- "*" Pedido
+OpticaSun "1   " *-- "*" Anteojo
+Cliente "1   " *-- "1..*" Direccion
+Cliente "1   " *-- "1" Carrito
+Carrito "1   " *-- "*" ItemCarrito
+ItemCarrito "*" --> "1" Anteojo
+Pedido "*" --> "1" Cliente
+Pedido "*" --> "1" Direccion : se envía a
+Pedido "1   " *-- "1..*" LineaPedido
+Pedido "1   " *-- "1" Pago
+Pedido "1   " *-- "*" Devolucion
+LineaPedido "*" --> "1" Anteojo
+Promocion "*" -- "*" Anteojo : rebaja
+Pago <|-- Tarjeta
+Pago <|-- Transferencia
+Pago <|-- Billetera
+@enduml

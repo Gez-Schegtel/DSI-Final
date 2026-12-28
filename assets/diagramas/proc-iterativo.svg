@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="652" height="222" viewBox="-14.0 -14.0 652.0 221.6" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Modelo iterativo e incremental: varias iteraciones, cada una con análisis, diseño, código y prueba, que van sumando y mejorando el sistema</title><rect x="-14.0" y="-14.0" width="652.0" height="221.6" fill="#ffffff"/><text x="0.0" y="22.0" font-size="13" text-anchor="start" fill="#1f2933" font-weight="bold">Iteración 1</text>
+<rect x="86.0" y="0.0" width="68.0" height="34.0" rx="4" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="120.0" y="22.0" font-size="13" text-anchor="middle" fill="#1f2933">Análisis</text>
+<rect x="168.0" y="0.0" width="68.0" height="34.0" rx="4" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="202.0" y="22.0" font-size="13" text-anchor="middle" fill="#1f2933">Diseño</text>
+<path d="M154.0 17.0 L157.0 17.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="168.0,17.0 156.0,11.5 156.0,22.5" fill="#1f2933"/>
+<rect x="250.0" y="0.0" width="68.0" height="34.0" rx="4" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="284.0" y="22.0" font-size="13" text-anchor="middle" fill="#1f2933">Código</text>
+<path d="M236.0 17.0 L239.0 17.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="250.0,17.0 238.0,11.5 238.0,22.5" fill="#1f2933"/>
+<rect x="332.0" y="0.0" width="68.0" height="34.0" rx="4" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="366.0" y="22.0" font-size="13" text-anchor="middle" fill="#1f2933">Prueba</text>
+<path d="M318.0 17.0 L321.0 17.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="332.0,17.0 320.0,11.5 320.0,22.5" fill="#1f2933"/>
+<path d="M400.0 17.0 L419.0 17.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="430.0,17.0 418.0,11.5 418.0,22.5" fill="#1f2933"/>
+<rect x="434.0" y="5.0" width="22.0" height="24.0" rx="0" fill="#e8edf2" stroke="#1f2933" stroke-width="1.6"/>
+<text x="60.0" y="84.0" font-size="13" text-anchor="start" fill="#1f2933" font-weight="bold">Iteración 2</text>
+<rect x="146.0" y="62.0" width="68.0" height="34.0" rx="4" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="180.0" y="84.0" font-size="13" text-anchor="middle" fill="#1f2933">Análisis</text>
+<rect x="228.0" y="62.0" width="68.0" height="34.0" rx="4" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="262.0" y="84.0" font-size="13" text-anchor="middle" fill="#1f2933">Diseño</text>
+<path d="M214.0 79.0 L217.0 79.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="228.0,79.0 216.0,73.5 216.0,84.5" fill="#1f2933"/>
+<rect x="310.0" y="62.0" width="68.0" height="34.0" rx="4" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="344.0" y="84.0" font-size="13" text-anchor="middle" fill="#1f2933">Código</text>
+<path d="M296.0 79.0 L299.0 79.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="310.0,79.0 298.0,73.5 298.0,84.5" fill="#1f2933"/>
+<rect x="392.0" y="62.0" width="68.0" height="34.0" rx="4" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="426.0" y="84.0" font-size="13" text-anchor="middle" fill="#1f2933">Prueba</text>
+<path d="M378.0 79.0 L381.0 79.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="392.0,79.0 380.0,73.5 380.0,84.5" fill="#1f2933"/>
+<path d="M460.0 79.0 L479.0 79.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="490.0,79.0 478.0,73.5 478.0,84.5" fill="#1f2933"/>
+<rect x="494.0" y="67.0" width="22.0" height="24.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<rect x="518.0" y="67.0" width="22.0" height="24.0" rx="0" fill="#e8edf2" stroke="#1f2933" stroke-width="1.6"/>
+<text x="120.0" y="146.0" font-size="13" text-anchor="start" fill="#1f2933" font-weight="bold">Iteración 3</text>
+<rect x="206.0" y="124.0" width="68.0" height="34.0" rx="4" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="240.0" y="146.0" font-size="13" text-anchor="middle" fill="#1f2933">Análisis</text>
+<rect x="288.0" y="124.0" width="68.0" height="34.0" rx="4" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="322.0" y="146.0" font-size="13" text-anchor="middle" fill="#1f2933">Diseño</text>
+<path d="M274.0 141.0 L277.0 141.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="288.0,141.0 276.0,135.5 276.0,146.5" fill="#1f2933"/>
+<rect x="370.0" y="124.0" width="68.0" height="34.0" rx="4" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="404.0" y="146.0" font-size="13" text-anchor="middle" fill="#1f2933">Código</text>
+<path d="M356.0 141.0 L359.0 141.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="370.0,141.0 358.0,135.5 358.0,146.5" fill="#1f2933"/>
+<rect x="452.0" y="124.0" width="68.0" height="34.0" rx="4" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="486.0" y="146.0" font-size="13" text-anchor="middle" fill="#1f2933">Prueba</text>
+<path d="M438.0 141.0 L441.0 141.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="452.0,141.0 440.0,135.5 440.0,146.5" fill="#1f2933"/>
+<path d="M520.0 141.0 L539.0 141.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="550.0,141.0 538.0,135.5 538.0,146.5" fill="#1f2933"/>
+<rect x="554.0" y="129.0" width="22.0" height="24.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<rect x="578.0" y="129.0" width="22.0" height="24.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<rect x="602.0" y="129.0" width="22.0" height="24.0" rx="0" fill="#e8edf2" stroke="#1f2933" stroke-width="1.6"/>
+<text x="86.0" y="190.0" font-size="12" text-anchor="start" fill="#52606d" font-style="italic">cada entrega agrega una parte y mejora las anteriores</text></svg>

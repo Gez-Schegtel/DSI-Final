@@ -1,0 +1,74 @@
+@startuml
+!include _estilo.iuml
+class Libreria {
+  - nombre: string
+  + agregarCliente(c: Cliente): void
+  + agregarLibro(l: Libro): void
+  + buscarCliente(dni: int): Cliente
+  + buscarLibro(isbn: string): Libro
+  + registrarVenta(c: Cliente, l: Libro): Venta
+  + calcularPuntos(monto: Money): int
+}
+class Cliente {
+  - dni: int
+  - nombre: string
+  - apellido: string
+  - direccion: string
+  - telefono: string
+  - correo: string
+  - fechaNacimiento: Date
+  + getEdad(): int
+}
+class ClientePremium {
+  + getTarjeta(): Tarjeta
+}
+class Tarjeta {
+  - numero: int
+  - fechaAlta: Date
+  + getSaldo(): int
+  + acumular(puntos: int, v: Venta): void
+  + canjear(puntos: int, v: Venta): void
+}
+abstract class Movimiento {
+  - fecha: DateTime
+  - puntos: int
+  + {abstract} getPuntos(): int
+}
+class Acumulacion {
+  + getPuntos(): int
+}
+class Canje {
+  + getPuntos(): int
+}
+class Venta {
+  - numero: int
+  - fecha: DateTime
+  + agregarLinea(l: Libro, cantidad: int): void
+  + getTotal(): Money
+}
+class LineaVenta {
+  - cantidad: int
+  - precioUnitario: Money
+  + getSubtotal(): Money
+}
+class Libro {
+  - isbn: string
+  - titulo: string
+  - autor: string
+  - precio: Money
+  - stock: int
+  + getPrecio(): Money
+}
+Libreria "1   " *-right-> "*" Venta
+Libreria "1   " *--> "*" Cliente
+Libreria "1   " *--> "*" Libro
+Venta "*" --> "1" Cliente : compra
+Venta "1" *-right-> "1..*" LineaVenta : <color:white>..............</color>
+LineaVenta "*" --> "1" Libro
+Cliente <|-- ClientePremium
+ClientePremium "1" *-right-> "1" Tarjeta
+Tarjeta "1" *-right-> "*" Movimiento : registra
+Movimiento <|-- Acumulacion
+Movimiento <|-- Canje
+Movimiento "0..2" ---> "1" Venta : se origina en
+@enduml

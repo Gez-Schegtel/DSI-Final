@@ -1,0 +1,29 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+actor "Docente" as A
+participant ":UIConsultar\nResultados" as UI
+participant ":CTRLConsultar\nResultados" as C
+participant "cu: Cursada" as CU
+participant "r: Resultado" as R
+participant "LER(e):\nEvaluacionRealizada" as ER
+activate UI
+activate C
+C -> CU ++ : getResultados()
+create R
+CU --> R : create()
+loop por cada evaluación realizada e de LER
+  CU -> ER ++ : getRespuestas()
+  return LR
+  loop por cada respuesta x de LR
+    CU -> R : contar(x)
+  end
+end
+return r
+C -> UI : mostrarResultados(r)
+UI --> A : cantidad por respuesta
+C -> UI : destroy()
+destroy UI
+destroy C
+@enduml

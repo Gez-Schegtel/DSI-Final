@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="628" height="448" viewBox="-169.4 -14.0 627.7 448.0" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Biblioteca: diagrama de casos de uso</title><rect x="-169.4" y="-14.0" width="627.7" height="448.0" fill="#ffffff"/><rect x="0.0" y="0.0" width="290.0" height="420.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="145.0" y="20.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Biblioteca</text>
+<path d="M-102.0 50.0 L36.1 54.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<g fill="none" stroke="#1f2933" stroke-width="1.6"><circle cx="-120" cy="32" r="8" fill="#ffffff"/><path d="M-120 40 V64 M-134 48 H-106 M-120 64 L-132 82 M-120 64 L-108 82"/></g>
+<text x="-120.0" y="99.0" font-size="13" text-anchor="middle" fill="#1f2933">Socio</text>
+<path d="M-102.0 180.0 L36.1 54.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M-102.0 180.0 L36.1 104.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M-102.0 180.0 L36.1 154.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M-102.0 180.0 L36.1 280.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<g fill="none" stroke="#1f2933" stroke-width="1.6"><circle cx="-120" cy="162.0" r="8" fill="#ffffff"/><path d="M-120 170.0 V194.0 M-134 178.0 H-106 M-120 194.0 L-132 212.0 M-120 194.0 L-108 212.0"/></g>
+<text x="-120.0" y="229.0" font-size="13" text-anchor="middle" fill="#1f2933">Bibliotecario</text>
+<path d="M392.0 345.0 L253.9 330.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M392.0 345.0 L253.9 380.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<g fill="none" stroke="#1f2933" stroke-width="1.6"><circle cx="410" cy="327.0" r="8" fill="#ffffff"/><path d="M410 335.0 V359.0 M396 343.0 H424 M410 359.0 L398 377.0 M410 359.0 L422 377.0"/></g>
+<text x="410.0" y="394.0" font-size="13" text-anchor="middle" fill="#1f2933">Director de</text>
+<text x="410.0" y="409.0" font-size="13" text-anchor="middle" fill="#1f2933">la biblioteca</text>
+<ellipse cx="145.0" cy="54" rx="108.9" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="145.0" y="58.5" font-size="13" text-anchor="middle" fill="#1f2933">Consultar libro</text>
+<ellipse cx="145.0" cy="104" rx="108.9" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="145.0" y="108.5" font-size="13" text-anchor="middle" fill="#1f2933">Registrar préstamo</text>
+<ellipse cx="145.0" cy="154" rx="108.9" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="145.0" y="158.5" font-size="13" text-anchor="middle" fill="#1f2933">Registrar devolución</text>
+<ellipse cx="145.0" cy="230" rx="108.9" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="145.0" y="234.5" font-size="13" text-anchor="middle" fill="#1f2933">Aplicar penalización</text>
+<ellipse cx="145.0" cy="280" rx="108.9" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="145.0" y="284.5" font-size="13" text-anchor="middle" fill="#1f2933">Administrar socios</text>
+<ellipse cx="145.0" cy="330" rx="108.9" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="145.0" y="334.5" font-size="13" text-anchor="middle" fill="#1f2933">Administrar libros y ejemplares</text>
+<ellipse cx="145.0" cy="380" rx="108.9" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="145.0" y="384.5" font-size="13" text-anchor="middle" fill="#1f2933">Generar informe de libros</text>
+<path d="M145.0 211.0 L145.0 173.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<path d="M139.0 184.0 L145.0 173.0 L151.0 184.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="155.0" y="189.0" font-size="12" text-anchor="start" fill="#1f2933">«extend»</text>
+<text x="155.0" y="204.0" font-size="12" text-anchor="start" fill="#1f2933">[vencido o dañado]</text></svg>

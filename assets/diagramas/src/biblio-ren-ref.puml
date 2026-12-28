@@ -1,0 +1,28 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+participant ":CTRLRenovarPrestamo" as C
+participant ":BiblioUTN" as S
+participant "p: Prestamo" as P
+participant "tp: TipoPrestamo" as TP
+participant "r: Renovacion" as R
+participant "LSel(l): LineaPrestamo" as L
+participant "LR(*): Renovacion" as LR
+C -> S ++ : renovar(p, LSel, b)
+loop por cada línea l en LSel
+  S -> P ++ : renovarLinea(l, b)
+  P -> L ++ : getFechaLimite()
+  return anterior
+  P -> TP ++ : calcularFechaLimite(anterior)
+  return nueva
+  P -> L ++ : renovar(nueva, b)
+  create R
+  L --> R : create(anterior, nueva, b)
+  L -> LR : add(r)
+  deactivate L
+  deactivate P
+end
+S --> C
+deactivate S
+@enduml

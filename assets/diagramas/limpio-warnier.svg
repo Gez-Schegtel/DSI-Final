@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="341" height="205" viewBox="-14.0 -11.5 340.7 205.4" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Warnier del remito</title><rect x="-14.0" y="-11.5" width="340.7" height="205.4" fill="#ffffff"/><text x="0.0" y="95.3" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Remito</text>
+<path d="M60.66875 3 H55.66875 V179.7 H60.66875 M55.66875 91.35 H49.66875" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="66.7" y="49.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cabecera</text>
+<text x="66.7" y="64.0" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M140.700625 3 H135.700625 V102 H140.700625 M135.700625 52.5 H129.700625" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="146.7" y="14.5" font-size="12" text-anchor="start" fill="#1f2933">Número (1 vez)</text>
+<text x="146.7" y="35.5" font-size="12" text-anchor="start" fill="#1f2933">Fecha (1 vez)</text>
+<text x="146.7" y="56.5" font-size="12" text-anchor="start" fill="#1f2933">Apellido y nombre (1 vez)</text>
+<text x="146.7" y="77.5" font-size="12" text-anchor="start" fill="#1f2933">Dirección (1 vez)</text>
+<text x="146.7" y="98.5" font-size="12" text-anchor="start" fill="#1f2933">N.º de pedido (1 vez)</text>
+<text x="66.7" y="122.5" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cuerpo</text>
+<text x="66.7" y="137.5" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M128.666875 108 H123.666875 V144 H128.666875 M123.666875 126.0 H117.666875" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="134.7" y="122.5" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Línea</text>
+<text x="134.7" y="137.5" font-size="12" text-anchor="start" fill="#1f2933">(n veces)</text>
+<path d="M204.01125000000002 108 H199.01125000000002 V144 H204.01125000000002 M199.01125000000002 126.0 H193.01125000000002" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="210.0" y="119.5" font-size="12" text-anchor="start" fill="#1f2933">Cantidad (1 vez)</text>
+<text x="210.0" y="140.5" font-size="12" text-anchor="start" fill="#1f2933">Descripción (1 vez)</text>
+<text x="66.7" y="161.3" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Pie</text>
+<text x="66.7" y="176.3" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M123.34 150 H118.34 V179.7 H123.34 M118.34 164.85 H112.34" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="129.3" y="161.5" font-size="12" text-anchor="start" fill="#1f2933">Firma y aclaración (1 vez)</text></svg>

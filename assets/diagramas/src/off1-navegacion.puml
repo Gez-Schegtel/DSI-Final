@@ -1,0 +1,18 @@
+@startuml
+!include _estilo.iuml
+skinparam roundCorner 22
+hide empty description
+left to right direction
+state "Ingreso" as I
+state "Mis partidos" as M
+state "Detalle del partido" as D
+state "Tabla de posiciones" as T
+[*] --> I
+I --> I : [datos incorrectos]\n/ informar error
+I --> M : [datos correctos]\n/ mostrar partidos
+M --> D : elegir partido
+D --> M : volver
+M --> T : ver tabla
+T --> M : volver
+M --> [*] : salir
+@enduml

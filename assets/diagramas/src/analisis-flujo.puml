@@ -1,0 +1,20 @@
+@startuml
+!include _estilo.iuml
+|Arquitecto|
+start
+:**Análisis de la arquitectura**
+paquetes, entidades obvias,
+requisitos especiales comunes;
+|Ingeniero de casos de uso|
+:**Analizar un caso de uso**
+clases que participan
+y colaboración;
+|Ingeniero de componentes|
+:**Analizar una clase**
+responsabilidades, atributos,
+relaciones;
+:**Analizar un paquete**
+dependencias
+y contenido;
+stop
+@enduml

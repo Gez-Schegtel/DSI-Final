@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="688" height="472" viewBox="-14.0 -14.0 688.0 472.0" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Layout de los asociados incorporados por mes en un período: corte de control por mes</title><rect x="-14.0" y="-14.0" width="688.0" height="472.0" fill="#ffffff"/><rect x="0" y="0" width="660" height="444" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="16.0" y="14.0" width="150.0" height="30.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="91.0" y="33.0" font-size="11" text-anchor="middle" fill="#1f2933">Logo del Consejo</text>
+<text x="518.0" y="28.0" font-size="11" text-anchor="start" fill="#1f2933">Página</text>
+<path d="M558 21 V30 H588 V21" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="594.0" y="28.0" font-size="11" text-anchor="start" fill="#1f2933">de</text>
+<path d="M612 21 V30 H642 V21" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="518.0" y="50.0" font-size="11" text-anchor="start" fill="#1f2933">Emitido el</text>
+<path d="M576 43 V52 H642 V43" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="155.2" y="80.0" font-size="13" text-anchor="start" fill="#1f2933" font-weight="bold">Asociados incorporados del</text>
+<path d="M337.980234375 73 V82 H407.980234375 V73" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="373.0" y="79.0" font-size="11" text-anchor="middle" fill="#1f2933">desde</text>
+<text x="416.0" y="80.0" font-size="13" text-anchor="start" fill="#1f2933" font-weight="bold">al</text>
+<path d="M434.82101562500003 73 V82 H504.82101562500003 V73" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="469.8" y="79.0" font-size="11" text-anchor="middle" fill="#1f2933">hasta</text>
+<path d="M12.0 96.0 L648.0 96.0" fill="none" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+<text x="16.0" y="118.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Mes:</text>
+<path d="M50 111 V120 H120 V111" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="126.0" y="118.0" font-size="12" text-anchor="start" fill="#1f2933">de</text>
+<path d="M146 111 V120 H196 V111" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="61.0" y="140.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Fecha de alta</text>
+<text x="156.0" y="140.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Matrícula</text>
+<text x="316.0" y="140.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Apellido y nombre</text>
+<text x="540.0" y="140.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Lugar de trabajo</text>
+<path d="M16 155 V164 H106 V155" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M116 155 V164 H196 V155" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M206 155 V164 H426 V155" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M436 155 V164 H644 V155" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="61.0" y="184.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="156.0" y="184.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="316.0" y="184.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="540.0" y="184.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<path d="M16 199 V208 H106 V199" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M116 199 V208 H196 V199" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M206 199 V208 H426 V199" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M436 199 V208 H644 V199" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="426.0" y="228.0" font-size="12" text-anchor="end" fill="#1f2933">Incorporados en el mes</text>
+<path d="M436 221 V230 H496 V221" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M12.0 250.0 L648.0 250.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<text x="16.0" y="272.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Mes:</text>
+<path d="M50 265 V274 H120 V265" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="126.0" y="272.0" font-size="12" text-anchor="start" fill="#1f2933">de</text>
+<path d="M146 265 V274 H196 V265" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="61.0" y="294.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Fecha de alta</text>
+<text x="156.0" y="294.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Matrícula</text>
+<text x="316.0" y="294.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Apellido y nombre</text>
+<text x="540.0" y="294.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Lugar de trabajo</text>
+<path d="M16 309 V318 H106 V309" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M116 309 V318 H196 V309" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M206 309 V318 H426 V309" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M436 309 V318 H644 V309" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="61.0" y="338.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="156.0" y="338.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="316.0" y="338.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="540.0" y="338.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<path d="M16 353 V362 H106 V353" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M116 353 V362 H196 V353" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M206 353 V362 H426 V353" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M436 353 V362 H644 V353" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="426.0" y="382.0" font-size="12" text-anchor="end" fill="#1f2933">Incorporados en el mes</text>
+<path d="M436 375 V384 H496 V375" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M12.0 404.0 L648.0 404.0" fill="none" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+<text x="426.0" y="426.0" font-size="12" text-anchor="end" fill="#1f2933" font-weight="bold">Total del período</text>
+<path d="M436 419 V428 H496 V419" fill="none" stroke="#1f2933" stroke-width="1.2"/></svg>

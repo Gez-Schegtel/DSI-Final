@@ -1,0 +1,161 @@
+# La lista única de exámenes. Con esto se arma la pestaña «Exámenes».
+#
+#   finales, parciales y otros: cada uno es una página de content/.
+#   teoricos: juntan las preguntas de preguntas/*.md que tienen «examen: <id>#<número>».
+#
+#     clave:    oficial, estudiantes o propia (de dónde sale la respuesta correcta)
+#     minutos:  los que daba el examen; si no se sabe, el sitio cuenta dos por pregunta
+#     faltan:   true si no se conservaron todas las preguntas
+#     reloj:    false si eran cuestionarios sueltos y no un examen para rendir de corrido
+#
+# tools/construir.py controla que no sobre ni falte ninguno, de los dos lados.
+
+finales:
+  - {pagina: practico-new-education, nombre: "New Education", cuando: Diciembre de 2022, pide: "Realizar «Agregar un nuevo paisaje de aprendizaje» y diseñar las pantallas"}
+  - {pagina: practico-agropecuario, nombre: "Agropecuario+", cuando: Agosto de 2022, pide: "Realizar «Contratar empresa de traslado» y diseñar las pantallas"}
+  - {pagina: practico-glam-eventos, nombre: "Glam Eventos", cuando: Noviembre de 2021, pide: "Realizar «Solicitar cita» y diseñar la página de seguimiento. Con correcciones reales"}
+  - {pagina: practico-beautiful, nombre: "Beautiful", cuando: "2021, probable", pide: "Realizar «Reservar servicio» y diseñar un informe impreso"}
+  - {pagina: practico-sonrisa-feliz, nombre: "Sonrisa Feliz", cuando: "2015", pide: "Realizar «Agregar odontograma inicial» y un informe con diagrama de Warnier"}
+  - {pagina: practico-parques-nacionales, nombre: "Parques Nacionales", cuando: "2014", pide: "Realizar «Registrar especie bajo amenaza» y escribir un Singleton"}
+  - {pagina: practico-clivixa, nombre: "CLIVIXA", cuando: "2014", pide: "Realizar «Programar pago a proveedor» y analizar la complejidad de una interfaz"}
+  - {pagina: practico-growstronger, nombre: "GrowStronger", cuando: Sin fecha, pide: "Realizar «Contratar servicio» y diseñar la página para contratar"}
+  - {pagina: practico-meteoritos, nombre: "Meteoritos", cuando: Sin fecha, pide: "Realizar «Reportar meteorito» y modelar su ciclo de vida"}
+
+parciales:
+  - {pagina: practico-compras-2p, nombre: "Solicitudes de compra", cuando: Segundo parcial 2023, pide: "La estructura del final sin las pantallas, más el ciclo de vida de una solicitud"}
+  - {pagina: practico-atp, nombre: "ATP, Inteligencia Fiscal", cuando: Primer parcial 2023, pide: "Clases, interacción, informe con Warnier y pantallas"}
+  - {pagina: practico-feedtheworld, nombre: "FeedTheWorld", cuando: Primer parcial 2022, pide: "Clases, interacción, casos de uso y pantallas para el celular"}
+  - {pagina: practico-musculo-2p, nombre: "Músculo, contratar suscripción", cuando: Segundo parcial 2021, pide: "Trece puntos en Moodle, con la clave oficial y comentarios de la cátedra"}
+  - {pagina: practico-musculo-1p, nombre: "Músculo", cuando: Primer parcial 2021, pide: "Clases, interacción, casos de uso y pantallas. Con correcciones reales"}
+  - {pagina: practico-club-ecuestre, nombre: "Club ecuestre", cuando: Recuperatorio del primer parcial 2021, pide: "Clases, interacción, casos de uso e informe con Warnier"}
+  - {pagina: practico-off-side-2p, nombre: "Off-Side", cuando: Segundo parcial 2020, pide: "Dos temas con la estructura del final, más una máquina de estados. Con correcciones reales"}
+  - {pagina: practico-off-side-1p, nombre: "Off-Side", cuando: Primer parcial 2020, pide: "Dos temas: clases, interacción y fixture o pantallas. Con correcciones reales"}
+  - {pagina: practico-cielo, nombre: "Aerolínea Cielo", cuando: Recuperatorio del primer parcial 2020, pide: "Clases, interacción, tarjeta de embarque con Warnier y pantallas"}
+  - {pagina: practico-pinturas, nombre: "Distribuidora de pinturas", cuando: Segundo parcial 2015, pide: "La estructura del final, más una máquina de estados"}
+  - {pagina: practico-el-arriero, nombre: "El Arriero", cuando: Segundo parcial 2014, pide: "Tarjetas CRC, clases y una secuencia con promedio"}
+
+otros:
+  - {pagina: practico-leonas-del-sur, nombre: "Las Leonas del Sur", cuando: Escenario de todo 2026, pide: "El caso integrador de la cátedra: historial, estados, pantallas y listados"}
+  - {pagina: practico-biblioutn, nombre: "BiblioUTN", cuando: Ejercicio extra 2026, pide: "Préstamos de una biblioteca, con pseudocódigo, un patrón para justificar y una máquina de estados"}
+  - {pagina: practico-registrar-ticket, nombre: "DevTrack", cuando: Ejercicio extra 2026, pide: "Registrar y reasignar tickets: usuario autenticado, sistema externo e historial"}
+  - {pagina: practico-squatgym, nombre: "SquatGym", cuando: Trabajo integrador 2026, pide: "La lista de casos de uso de la cátedra, arquitectura y un patrón justificado"}
+  - {pagina: practico-arquitectura-restaurante, nombre: "Arquitectura de un restaurante", cuando: Trabajo integrador 2026, pide: "Elegir una arquitectura y mostrar sus vistas"}
+  - {pagina: examenes-otros-enunciados, nombre: "Otros enunciados", cuando: Sin fecha, pide: "Cupones, automotores, hoja de ruta, expensas y otros que circulan"}
+  - {pagina: examenes-viejos, nombre: "Exámenes de 2002 a 2017", cuando: De 2002 a 2017, pide: "Finales y parciales de programas anteriores, con teoría y práctica"}
+
+teoricos:
+  - id: s5-2026
+    titulo: Simulación 5, de 2026
+    corto: simulación 5 (2026)
+    cuando: "2026"
+    minutos: 35
+    clave: oficial
+    nota: La hizo la cátedra con temas del segundo cuatrimestre. Es lo más parecido a lo que toman hoy.
+  - id: s1-2026
+    titulo: Simulación 1, de 2026
+    corto: simulación 1 (2026)
+    cuando: "2026"
+    clave: oficial
+    nota: La hizo la cátedra con temas del primer cuatrimestre.
+  - id: c-2026
+    titulo: Cuestionarios de clase 2026
+    corto: cuestionario de clase (2026)
+    cuando: "2026"
+    clave: oficial
+    reloj: false
+    nota: Los que se hacían después de cada clase, en el orden de la cursada. Son del tipo de los parciales.
+  - id: t1-2024
+    titulo: Primer parcial 2024
+    corto: primer parcial 2024
+    cuando: 19 de junio de 2024
+    minutos: 35
+    clave: oficial
+    nota: De dos preguntas no se conservó la figura o el código completo. Están reconstruidos y lo dicen.
+  - id: c-2024
+    titulo: Cuestionarios de clase 2024
+    corto: cuestionario de clase (2024)
+    cuando: "2024"
+    clave: oficial
+    reloj: false
+    nota: Muchas preguntas se repitieron en 2026. Las tres últimas son de diseño estructurado.
+  - id: r1-2023
+    titulo: Recuperatorio del primer parcial 2023
+    corto: recuperatorio 2023
+    cuando: "2023"
+    clave: oficial
+    nota: Las capturas de las preguntas 1 y 3 no muestran la clave. Esas dos respuestas son propias.
+  - id: rr-2023
+    titulo: Repaso para el recuperatorio 2023
+    corto: repaso del recuperatorio 2023
+    cuando: "2023"
+    clave: estudiantes
+    nota: Lo que se repasó antes del recuperatorio. Una pregunta salió igual y otras seis, muy parecidas.
+  - id: t1-2023
+    titulo: Primer parcial 2023
+    corto: primer parcial 2023
+    cuando: 14 de junio de 2023
+    clave: propia
+    nota: Lo reconstruyeron de memoria quienes lo rindieron. Recordaban el tema de cada pregunta, no siempre las opciones.
+  - id: t2-2021
+    titulo: Segundo parcial 2021
+    corto: segundo parcial 2021
+    cuando: 1 de diciembre de 2021
+    minutos: 50
+    clave: oficial
+    nota: Patrones, frameworks, SOLID y GRASP, con algunas de diseño estructurado.
+  - id: t2-2020
+    titulo: Segundo parcial 2020
+    corto: segundo parcial 2020
+    cuando: Noviembre de 2020
+    clave: propia
+    faltan: true
+    nota: Valían 5 puntos cada una, así que eran veinte. Se conservan estas diez.
+  - id: t2-2015
+    titulo: Segundo parcial 2015, la parte teórica
+    corto: segundo parcial 2015
+    cuando: "2015"
+    clave: oficial
+    nota: Valía 20 puntos. La parte práctica es la distribuidora de pinturas.
+  - id: t-suelto
+    titulo: Preguntas sueltas de un parcial en Moodle
+    corto: parcial en Moodle sin fecha
+    cuando: Sin fecha
+    clave: propia
+    faltan: true
+    nota: Son la 3, la 6, la 7 y la 18 de un parcial de dieciocho. Las demás no se conservan.
+  - id: t2-sf
+    titulo: Segundo parcial sin fecha
+    corto: segundo parcial sin fecha
+    cuando: Sin fecha
+    clave: estudiantes
+    nota: «Se aprueba con 60 puntos como mínimo. Cada respuesta vale 5 puntos.» La primera pregunta eran diez afirmaciones.
+  - id: 2parcial
+    titulo: Otro modelo de segundo parcial
+    corto: modelo de segundo parcial
+    cuando: Sin fecha
+    clave: propia
+    nota: Casi todo se repite en los otros modelos sin fecha.
+  - id: mc-2p
+    titulo: Modelo de segundo parcial, con bases de datos
+    corto: modelo con bases de datos
+    cuando: Sin fecha
+    clave: estudiantes
+    nota: La mitad de las preguntas es de bases de datos, que hoy es otra materia.
+  - id: mc-3p
+    titulo: Modelo de tercer parcial
+    corto: modelo de tercer parcial
+    cuando: Sin fecha
+    clave: estudiantes
+    nota: De cuando la materia tenía tres parciales. Las cuatro primeras también salieron en un final de 2009.
+  - id: modelos-viejos
+    titulo: Recopilación de modelos viejos
+    corto: recopilación de modelos viejos
+    cuando: Sin fecha
+    clave: estudiantes
+    nota: Junta preguntas de varias hojas. Más de la mitad es de diseño estructurado.
+  - id: examen-diseno
+    titulo: Una hoja de verdadero o falso
+    corto: hoja de verdadero o falso
+    cuando: Sin fecha
+    clave: estudiantes
+    nota: Diecinueve afirmaciones de diseño orientado a objetos, diseño estructurado y bases de datos.

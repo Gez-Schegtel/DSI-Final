@@ -1,0 +1,29 @@
+@startsalt
+skinparam defaultFontName "Liberation Sans"
+skinparam defaultFontSize 14
+{+
+  { Sonrisa Feliz | . | . | Dra. Ibarra | <u>Salir</u> }
+  ==
+  { <b>Odontograma inicial</b> | . | Paciente: <b>Ana Sosa</b> · DNI 30.111.222 · Obra social: INSSSEP }
+  {
+    {^"1. Elegí el diente y la cara"
+      { [18] | [17] | <b>[16]</b> | [15] | [14] | [13] | [12] | [11] | [21] | [22] | … }
+      { [48] | [47] | [46] | [45] | [44] | [43] | [42] | [41] | [31] | [32] | … }
+      { Cara del 16: | () Vestibular | () Palatina | (X) Oclusal | () Mesial | () Distal }
+    } |
+    {^"2. Elegí el trabajo"
+      ^Amalgama^
+      Monto: <b>$ 18.000</b>
+      [Agregar al odontograma]
+    }
+  }
+  {#
+    Diente | Cara | Trabajo | Monto | .
+    16 | Oclusal | Amalgama | $ 18.000 | <u>Quitar</u>
+    21 | . | Corona adaptada | $ 95.000 | <u>Quitar</u>
+    General | . | Flúor, dos veces | $ 12.000 | <u>Quitar</u>
+    . | . | <b>Total</b> | <b>$ 125.000</b> | .
+  }
+  { [Cancelar] | [Guardar e imprimir] }
+}
+@endsalt

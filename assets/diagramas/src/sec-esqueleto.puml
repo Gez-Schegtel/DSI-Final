@@ -1,0 +1,36 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+actor "Actor" as A
+participant ":UINombreCU" as UI
+participant ":CTRLNombreCU" as C
+participant ":Sistema" as S
+participant "o: Clase" as O
+participant "LO(*): Clase" as LO
+create C
+A --> C : create()
+activate C
+create UI
+C --> UI : create()
+loop por cada par «el sistema pide – el actor responde»
+  C -> S ++ : getLoQueHayQueMostrar()
+  return lista
+  C -> UI ++ : mostrar(lista)
+  UI -> A : lista
+  A --> UI : lo que elige o escribe
+  UI -> C : elegir(dato)
+  deactivate UI
+end
+C -> S ++ : agregar(datos)
+create O
+S --> O : create(datos)
+S -> LO : add(o)
+return o
+C -> UI ++ : mostrarConfirmacion(o)
+UI -> A : confirmación
+deactivate UI
+C -> UI : destroy()
+destroy UI
+destroy C
+@enduml

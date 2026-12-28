@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="619" height="275" viewBox="-14.0 -11.5 619.4 274.6" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Warnier-Orr del listado de beneficios: páginas, personas y, adentro de cada persona, sus patentes</title><rect x="-14.0" y="-11.5" width="619.4" height="274.6" fill="#ffffff"/><text x="0.0" y="122.5" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Beneficios</text>
+<text x="0.0" y="137.5" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">del período</text>
+<path d="M84.665 3 H79.665 V249 H84.665 M79.665 126.0 H73.665" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="90.7" y="28.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cabecera</text>
+<text x="90.7" y="43.0" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M164.696875 3 H159.696875 V60 H164.696875 M159.696875 31.5 H153.696875" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="170.7" y="14.5" font-size="12" text-anchor="start" fill="#1f2933">Desde (1 vez)</text>
+<text x="170.7" y="35.5" font-size="12" text-anchor="start" fill="#1f2933">Hasta (1 vez)</text>
+<text x="170.7" y="56.5" font-size="12" text-anchor="start" fill="#1f2933">Fecha de emisión (1 vez)</text>
+<text x="90.7" y="133.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cuerpo</text>
+<text x="90.7" y="148.0" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M152.663125 66 H147.663125 V207 H152.663125 M147.663125 136.5 H141.663125" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="158.7" y="133.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Página</text>
+<text x="158.7" y="148.0" font-size="12" text-anchor="start" fill="#1f2933">(n veces)</text>
+<path d="M228.0075 66 H223.0075 V207 H228.0075 M223.0075 136.5 H217.0075" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="234.0" y="80.5" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cabecera</text>
+<text x="234.0" y="95.5" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M308.039375 66 H303.039375 V102 H308.039375 M303.039375 84.0 H297.039375" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="314.0" y="77.5" font-size="12" text-anchor="start" fill="#1f2933">Nro. de página (1 vez)</text>
+<text x="314.0" y="98.5" font-size="12" text-anchor="start" fill="#1f2933">Total de páginas (1 vez)</text>
+<text x="234.0" y="154.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cuerpo</text>
+<text x="234.0" y="169.0" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M296.005625 108 H291.005625 V207 H296.005625 M291.005625 157.5 H285.005625" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="302.0" y="154.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Persona</text>
+<text x="302.0" y="169.0" font-size="12" text-anchor="start" fill="#1f2933">(p veces)</text>
+<path d="M371.35 108 H366.35 V207 H371.35 M366.35 157.5 H360.35" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="377.4" y="119.5" font-size="12" text-anchor="start" fill="#1f2933">Apellido y nombre (1 vez)</text>
+<text x="377.4" y="140.5" font-size="12" text-anchor="start" fill="#1f2933">DNI (1 vez)</text>
+<text x="377.4" y="175.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Vehículo</text>
+<text x="377.4" y="190.0" font-size="12" text-anchor="start" fill="#1f2933">(v veces)</text>
+<path d="M446.69437500000004 150 H441.69437500000004 V207 H446.69437500000004 M441.69437500000004 178.5 H435.69437500000004" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="452.7" y="161.5" font-size="12" text-anchor="start" fill="#1f2933">Patente (1 vez)</text>
+<text x="452.7" y="182.5" font-size="12" text-anchor="start" fill="#1f2933">Estacionamientos (1 vez)</text>
+<text x="452.7" y="203.5" font-size="12" text-anchor="start" fill="#1f2933">Importe bonificado (1 vez)</text>
+<text x="90.7" y="227.5" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Pie</text>
+<text x="90.7" y="242.5" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M147.33625 213 H142.33625 V249 H147.33625 M142.33625 231.0 H136.33625" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="153.3" y="224.5" font-size="12" text-anchor="start" fill="#1f2933">Cantidad de personas (1 vez)</text>
+<text x="153.3" y="245.5" font-size="12" text-anchor="start" fill="#1f2933">Total bonificado (1 vez)</text></svg>

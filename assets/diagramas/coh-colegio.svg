@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1027" height="753" viewBox="-54.0 -68.0 1027.0 753.0" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>DFD del informe de promedios: Ingresar, Buscar y Validar Curso, con Mostrar Error si no existe; Busleer Alumno y Buscar Alumno; Busleer Calificaciones, Calcular Promedio Materia, Acumular Promedios, Acumular Cantidad Materias y Calcular Promedio Final; Armar Informe e Imprimir Informe</title><rect x="-54.0" y="-68.0" width="1027.0" height="753.0" fill="#ffffff"/><rect x="-40.0" y="115.0" width="92.0" height="50.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="6.0" y="144.0" font-size="13" text-anchor="middle" fill="#1f2933">Director</text>
+<path d="M40.0 115.0 L121.6 84.4" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M109.2 82.6 L121.6 84.4 L113.4 93.9" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="76.7" y="95.2" font-size="11.5" text-anchor="middle" fill="#1f2933" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">curso</text>
+<path d="M121.8 195.2 L44.0 165.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M52.1 174.6 L44.0 165.0 L56.4 163.4" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="79.0" y="194.6" font-size="11.5" text-anchor="middle" fill="#1f2933" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">error</text>
+<path d="M201.0 70.0 L269.0 70.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M258.0 64.0 L269.0 70.0 L258.0 76.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="235.0" y="64.0" font-size="11.5" text-anchor="middle" fill="#1f2933" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">código</text>
+<path d="M275.3 -54.0 L344.7 -54.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M275.3 -26.0 L344.7 -26.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="310.0" y="-36.0" font-size="12" text-anchor="middle" fill="#1f2933">CURSOS</text>
+<path d="M310.0 -26.0 L310.0 29.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M316.0 18.0 L310.0 29.0 L304.0 18.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="316.0" y="5.5" font-size="11.5" text-anchor="start" fill="#1f2933" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">curso</text>
+<path d="M310.0 111.0 L310.0 169.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M316.0 158.0 L310.0 169.0 L304.0 158.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="316.0" y="144.0" font-size="11.5" text-anchor="start" fill="#1f2933" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">curso</text>
+<path d="M269.0 210.0 L201.0 210.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M212.0 216.0 L201.0 210.0 L212.0 204.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="235.0" y="204.0" font-size="11.5" text-anchor="middle" fill="#1f2933" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">no existe</text>
+<path d="M345.8 190.0 L524.2 90.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M511.7 90.2 L524.2 90.0 L517.6 100.6" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="435.0" y="132.0" font-size="11.5" text-anchor="middle" fill="#1f2933" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">código de curso</text>
+<path d="M491.7 -54.0 L628.3 -54.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M491.7 -26.0 L628.3 -26.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="560.0" y="-36.0" font-size="12" text-anchor="middle" fill="#1f2933">ALUMNOSXCURSOS</text>
+<path d="M560.0 -26.0 L560.0 29.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M566.0 18.0 L560.0 29.0 L554.0 18.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="566.0" y="5.5" font-size="11.5" text-anchor="start" fill="#1f2933" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">legajo</text>
+<path d="M560.0 111.0 L560.0 169.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M566.0 158.0 L560.0 169.0 L554.0 158.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="566.0" y="144.0" font-size="11.5" text-anchor="start" fill="#1f2933" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">legajo</text>
+<path d="M401.3 196.0 L478.7 196.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M401.3 224.0 L478.7 224.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="440.0" y="214.0" font-size="12" text-anchor="middle" fill="#1f2933">ALUMNOS</text>
+<path d="M478.7 210.0 L519.0 210.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M508.0 204.0 L519.0 210.0 L508.0 216.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="488.0" y="236.0" font-size="11.5" text-anchor="middle" fill="#1f2933">alumno</text>
+<path d="M583.8 103.4 L736.2 316.6" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M734.7 304.2 L736.2 316.6 L724.9 311.2" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="670.0" y="210.0" font-size="11.5" text-anchor="start" fill="#1f2933" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">curso + legajo</text>
+<path d="M841.0 336.0 L959.0 336.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M841.0 364.0 L959.0 364.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="900.0" y="354.0" font-size="12" text-anchor="middle" fill="#1f2933">CALIFICACIONES</text>
+<path d="M841.0 350.0 L801.0 350.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M812.0 356.0 L801.0 350.0 L812.0 344.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="828.0" y="372.0" font-size="11.5" text-anchor="middle" fill="#1f2933">notas</text>
+<path d="M719.0 350.0 L641.0 350.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M652.0 356.0 L641.0 350.0 L652.0 344.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="680.0" y="344.0" font-size="11.5" text-anchor="middle" fill="#1f2933" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">3 notas</text>
+<path d="M760.0 391.0 L760.0 449.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M766.0 438.0 L760.0 449.0 L754.0 438.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="766.0" y="424.0" font-size="11.5" text-anchor="start" fill="#1f2933" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">materia</text>
+<path d="M600.0 391.0 L600.0 449.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M606.0 438.0 L600.0 449.0 L594.0 438.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="606.0" y="420.0" font-size="11.5" text-anchor="start" fill="#1f2933" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">promedio de</text>
+<text x="606.0" y="433.0" font-size="11.5" text-anchor="start" fill="#1f2933" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">la materia</text>
+<path d="M600.0 531.0 L600.0 589.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M606.0 578.0 L600.0 589.0 L594.0 578.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="606.0" y="564.0" font-size="11.5" text-anchor="start" fill="#1f2933" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">total</text>
+<path d="M729.1 517.0 L630.9 603.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M643.1 600.3 L630.9 603.0 L635.2 591.2" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="690.0" y="568.0" font-size="11.5" text-anchor="start" fill="#1f2933" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">cantidad</text>
+<path d="M559.0 630.0 L371.0 630.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M382.0 636.0 L371.0 630.0 L382.0 624.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="465.0" y="624.0" font-size="11.5" text-anchor="middle" fill="#1f2933" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">promedio final</text>
+<path d="M540.3 246.0 L349.7 594.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M360.2 587.3 L349.7 594.0 L349.7 581.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="452.2" y="388.2" font-size="11.5" text-anchor="end" fill="#1f2933" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">legajo + nombre</text>
+<path d="M312.0 251.0 L328.0 589.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M333.5 577.8 L328.0 589.0 L321.5 578.3" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="314.0" y="420.0" font-size="11.5" text-anchor="end" fill="#1f2933" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">curso</text>
+<path d="M289.0 630.0 L211.0 630.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M222.0 636.0 L211.0 630.0 L222.0 624.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="250.0" y="624.0" font-size="11.5" text-anchor="middle" fill="#1f2933" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">informe</text>
+<path d="M-40 608 H50 V652 C28 640 -14 668 -40 654 Z" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="5.0" y="626.0" font-size="11.5" text-anchor="middle" fill="#1f2933">Promedio por</text>
+<text x="5.0" y="640.0" font-size="11.5" text-anchor="middle" fill="#1f2933">alumno</text>
+<path d="M129.0 630.0 L52.0 630.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M63.0 636.0 L52.0 630.0 L63.0 624.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<circle cx="160" cy="70" r="41" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="160.0" y="67.0" font-size="12" text-anchor="middle" fill="#1f2933">Ingresar</text>
+<text x="160.0" y="81.0" font-size="12" text-anchor="middle" fill="#1f2933">Curso</text>
+<circle cx="310" cy="70" r="41" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="310.0" y="67.0" font-size="12" text-anchor="middle" fill="#1f2933">Buscar</text>
+<text x="310.0" y="81.0" font-size="12" text-anchor="middle" fill="#1f2933">Curso</text>
+<circle cx="310" cy="210" r="41" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="310.0" y="207.0" font-size="12" text-anchor="middle" fill="#1f2933">Validar</text>
+<text x="310.0" y="221.0" font-size="12" text-anchor="middle" fill="#1f2933">Curso</text>
+<circle cx="160" cy="210" r="41" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="160.0" y="207.0" font-size="12" text-anchor="middle" fill="#1f2933">Mostrar</text>
+<text x="160.0" y="221.0" font-size="12" text-anchor="middle" fill="#1f2933">Error</text>
+<circle cx="560" cy="70" r="41" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="560.0" y="67.0" font-size="12" text-anchor="middle" fill="#1f2933">Busleer</text>
+<text x="560.0" y="81.0" font-size="12" text-anchor="middle" fill="#1f2933">Alumno</text>
+<circle cx="560" cy="210" r="41" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="560.0" y="207.0" font-size="12" text-anchor="middle" fill="#1f2933">Buscar</text>
+<text x="560.0" y="221.0" font-size="12" text-anchor="middle" fill="#1f2933">Alumno</text>
+<circle cx="760" cy="350" r="41" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="760.0" y="347.0" font-size="12" text-anchor="middle" fill="#1f2933">Busleer</text>
+<text x="760.0" y="361.0" font-size="12" text-anchor="middle" fill="#1f2933">Calificac.</text>
+<circle cx="600" cy="350" r="41" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="600.0" y="340.0" font-size="12" text-anchor="middle" fill="#1f2933">Calcular</text>
+<text x="600.0" y="354.0" font-size="12" text-anchor="middle" fill="#1f2933">Promedio</text>
+<text x="600.0" y="368.0" font-size="12" text-anchor="middle" fill="#1f2933">Materia</text>
+<circle cx="600" cy="490" r="41" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="600.0" y="487.0" font-size="12" text-anchor="middle" fill="#1f2933">Acumular</text>
+<text x="600.0" y="501.0" font-size="12" text-anchor="middle" fill="#1f2933">Promedios</text>
+<circle cx="760" cy="490" r="41" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="760.0" y="480.0" font-size="12" text-anchor="middle" fill="#1f2933">Acumular</text>
+<text x="760.0" y="494.0" font-size="12" text-anchor="middle" fill="#1f2933">Cantidad</text>
+<text x="760.0" y="508.0" font-size="12" text-anchor="middle" fill="#1f2933">Materias</text>
+<circle cx="600" cy="630" r="41" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="600.0" y="620.0" font-size="12" text-anchor="middle" fill="#1f2933">Calcular</text>
+<text x="600.0" y="634.0" font-size="12" text-anchor="middle" fill="#1f2933">Promedio</text>
+<text x="600.0" y="648.0" font-size="12" text-anchor="middle" fill="#1f2933">Final</text>
+<circle cx="330" cy="630" r="41" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="330.0" y="627.0" font-size="12" text-anchor="middle" fill="#1f2933">Armar</text>
+<text x="330.0" y="641.0" font-size="12" text-anchor="middle" fill="#1f2933">Informe</text>
+<circle cx="170" cy="630" r="41" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="170.0" y="627.0" font-size="12" text-anchor="middle" fill="#1f2933">Imprimir</text>
+<text x="170.0" y="641.0" font-size="12" text-anchor="middle" fill="#1f2933">Informe</text></svg>

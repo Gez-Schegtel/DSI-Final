@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="402" viewBox="-14.0 -14.0 920.0 402.0" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>BiblioUTN: aviso de ejemplar disponible resuelto con el patrón Observer</title><rect x="-14.0" y="-14.0" width="920.0" height="402.0" fill="#ffffff"/><rect x="0.0" y="0.0" width="250.0" height="146.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="125.0" y="18.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Libro</text>
+<path d="M0.0 26.0 L250.0 26.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="9.0" y="42.0" font-size="13" text-anchor="start" fill="#1f2933">- titulo: string</text>
+<path d="M0.0 52.0 L250.0 52.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="9.0" y="68.0" font-size="13" text-anchor="start" fill="#1f2933">+ suscribir(o: Observador)</text>
+<text x="9.0" y="85.0" font-size="13" text-anchor="start" fill="#1f2933">+ desuscribir(o: Observador)</text>
+<text x="9.0" y="102.0" font-size="13" text-anchor="start" fill="#1f2933">+ ejemplarDisponible()</text>
+<text x="9.0" y="119.0" font-size="13" text-anchor="start" fill="#1f2933">+ cantidadDisponibles()</text>
+<text x="9.0" y="136.0" font-size="13" text-anchor="start" fill="#1f2933">- notificar()</text>
+<rect x="440.0" y="18.0" width="200.0" height="79.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="540.0" y="34.0" font-size="12" text-anchor="middle" fill="#1f2933">«interface»</text>
+<text x="540.0" y="51.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Observador</text>
+<path d="M440.0 59.0 L640.0 59.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M440.0 71.0 L640.0 71.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="449.0" y="87.0" font-size="13" text-anchor="start" fill="#1f2933">+ actualizar(l: Libro)</text>
+<rect x="0.0" y="236.0" width="170.0" height="69.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="85.0" y="254.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Estudiante</text>
+<path d="M0.0 262.0 L170.0 262.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="9.0" y="278.0" font-size="13" text-anchor="start" fill="#1f2933">- nombre: string</text>
+<text x="9.0" y="295.0" font-size="13" text-anchor="start" fill="#1f2933">- email: string</text>
+<path d="M250.0 58.0 L440.0 58.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M429.0 52.0 L440.0 58.0 L429.0 64.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="256.0" y="52.0" font-size="13" text-anchor="start" fill="#1f2933">1</text>
+<text x="416.0" y="52.0" font-size="13" text-anchor="start" fill="#1f2933">*</text>
+<text x="321.0" y="52.0" font-size="12" text-anchor="middle" fill="#1f2933" font-style="italic">notifica a</text>
+<text x="426.0" y="76.0" font-size="13" text-anchor="end" fill="#1f2933">- observadores</text>
+<path d="M85.0 146.0 L85.0 236.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M91.0 225.0 L85.0 236.0 L79.0 225.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="94.0" y="162.0" font-size="13" text-anchor="start" fill="#1f2933">*</text>
+<text x="94.0" y="225.0" font-size="13" text-anchor="start" fill="#1f2933">*</text>
+<text x="99.0" y="195.0" font-size="12" text-anchor="start" fill="#1f2933" font-style="italic">en espera</text>
+<rect x="230.0" y="236.0" width="150.0" height="64.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="305.0" y="254.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">AvisoCorreo</text>
+<path d="M230.0 262.0 L380.0 262.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M230.0 274.0 L380.0 274.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="239.0" y="290.0" font-size="13" text-anchor="start" fill="#1f2933">+ actualizar(l: Libro)</text>
+<rect x="396.0" y="236.0" width="150.0" height="64.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="471.0" y="254.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">AvisoApp</text>
+<path d="M396.0 262.0 L546.0 262.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M396.0 274.0 L546.0 274.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="405.0" y="290.0" font-size="13" text-anchor="start" fill="#1f2933">+ actualizar(l: Libro)</text>
+<rect x="560.0" y="236.0" width="164.0" height="64.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="642.0" y="254.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">PanelEstadisticas</text>
+<path d="M560.0 262.0 L724.0 262.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M560.0 274.0 L724.0 274.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="569.0" y="290.0" font-size="13" text-anchor="start" fill="#1f2933">+ actualizar(l: Libro)</text>
+<rect x="742.0" y="236.0" width="150.0" height="64.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="817.0" y="254.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">AvisoWhatsApp</text>
+<path d="M742.0 262.0 L892.0 262.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M742.0 274.0 L892.0 274.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="751.0" y="290.0" font-size="13" text-anchor="start" fill="#1f2933">+ actualizar(l: Libro)</text>
+<path d="M305.0 236.0 L305.0 180.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<path d="M471.0 236.0 L471.0 180.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<path d="M642.0 236.0 L642.0 180.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<path d="M817.0 236.0 L817.0 180.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<path d="M305.0 180.0 L817.0 180.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<path d="M540.0 180.0 L540.0 112.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<polygon points="540.0,97.0 531.5,112.0 548.5,112.0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M699.4 330.0 L817.0 300.0" fill="none" stroke="#8a7a3a" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<path d="M566 330 H689.4 L699.4 340 V374 H566 Z M689.4 330 V340 H699.4" fill="#fff7d6" stroke="#8a7a3a" stroke-width="1"/>
+<text x="575.0" y="348.0" font-size="12" text-anchor="start" fill="#1f2933">Se agrega después,</text>
+<text x="575.0" y="364.0" font-size="12" text-anchor="start" fill="#1f2933">sin tocar Libro</text>
+<path d="M0 330 H202.7 L212.7 340 V374 H0 Z M202.7 330 V340 H212.7" fill="#fff7d6" stroke="#8a7a3a" stroke-width="1"/>
+<text x="9.0" y="348.0" font-size="12" text-anchor="start" fill="#1f2933">for (Observador o in observadores)</text>
+<text x="9.0" y="364.0" font-size="12" text-anchor="start" fill="#1f2933">    o.actualizar(this);</text></svg>

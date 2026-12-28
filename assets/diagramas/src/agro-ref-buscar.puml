@@ -1,0 +1,28 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+participant ":CTRLContratarTraslado" as C
+participant ":AgropecuarioMas" as S
+participant "des: Empresa" as D
+participant "LE(i): EmpresaTransporte" as E
+participant "LK(k): Camion" as K
+participant "LC(*): Camion" as LC
+C -> D ++ : getProvincia()
+return prov
+C -> S ++ : getCamionesDisponibles(cant, prov, fecha)
+create LC
+S --> LC : create()
+loop por cada empresa de transporte i
+  S -> E ++ : getCamionesDisponibles(cant, prov, fecha)
+  loop por cada camión k
+    E -> K ++ : puedeLlevar(cant, prov)
+    return p
+    E -> K ++ : estaLibre(fecha)
+    return l
+  end
+  return los que cumplen p y l
+  S -> LC : add(cam)
+end
+return LC
+@enduml

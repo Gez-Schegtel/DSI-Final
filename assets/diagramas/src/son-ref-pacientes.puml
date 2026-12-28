@@ -1,0 +1,30 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+participant ":CTRLAgregarOdontograma" as C
+participant ":SonrisaFeliz" as S
+participant "od: Odontologo" as O
+participant "LTU(i): Turno" as T
+participant "p: Paciente" as P
+participant "LP(*): Paciente" as LP
+C -> S ++ : getPacientesDelDia(od)
+create LP
+S --> LP : create()
+S -> O ++ : getTurnos()
+return LTU
+loop por cada turno i
+  S -> T ++ : esDe(hoy)
+  return es
+  opt es = verdadero
+    S -> T ++ : getPaciente()
+    return p
+    S -> P ++ : tieneOdontograma()
+    return tiene
+    opt tiene = falso
+      S -> LP : add(p)
+    end
+  end
+end
+return LP
+@enduml

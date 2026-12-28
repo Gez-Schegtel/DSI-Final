@@ -1,0 +1,44 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+participant ":OffSide" as S
+participant "LE(*): Equipo" as LE
+participant "LJ(*): Jugador" as LJ
+participant "eq: Equipo" as E
+participant "j: Jugador" as J
+participant "co: Comprobante" as K
+[-> S ++ : agregarJugadorAEquipo(\ndni, nombreEquipo, esTitular)
+S -> LE ++ : get(nombreEquipo)
+return eq
+alt eq ≠ nada
+  S -> LJ ++ : get(dni)
+  return j
+  alt j ≠ nada
+    S -> J ++ : getEquipo()
+    return otro
+    alt otro = nada
+      S -> E ++ : estaCompleto()
+      return completo
+      alt completo = falso
+        S -> E ++ : agregarJugador(j, esTitular)
+        E -> J : setEquipo(eq, esTitular)
+        E -> E : add(j)
+        deactivate E
+        create K
+        S --> K : create(datos)
+        [<-- S : co
+      else
+        [<-- S : "El equipo está completo"
+      end
+    else
+      [<-- S : "Ya juega en otro equipo"
+    end
+  else
+    [<-- S : "El jugador no existe"
+  end
+else
+  [<-- S : "El equipo no existe"
+end
+deactivate S
+@enduml

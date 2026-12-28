@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="688" height="694" viewBox="-14.0 -14.0 688.0 694.0" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Solicitud de suministro de la facultad: número, nota al Decanato, tabla de artículos con tres proveedores cada uno, justificación, fecha, dos firmas y número de página</title><rect x="-14.0" y="-14.0" width="688.0" height="694.0" fill="#ffffff"/><rect x="0" y="0" width="660" height="666" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+
+<rect x="98.0" y="16.0" width="48.0" height="34.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="122.0" y="37.0" font-size="11" text-anchor="middle" fill="#1f2933" font-weight="bold">Escudo</text>
+<text x="122.0" y="68.0" font-size="12" text-anchor="middle" fill="#1f2933">República Argentina</text>
+<text x="122.0" y="84.0" font-size="11" text-anchor="middle" fill="#1f2933">Ministerio de Educación</text>
+<rect x="514.0" y="16.0" width="48.0" height="34.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="538.0" y="37.0" font-size="11" text-anchor="middle" fill="#1f2933" font-weight="bold">UTN</text>
+<text x="538.0" y="68.0" font-size="12" text-anchor="middle" fill="#1f2933">Universidad Tecnológica Nacional</text>
+<text x="538.0" y="84.0" font-size="11" text-anchor="middle" fill="#1f2933">Facultad Regional Resistencia</text>
+<text x="504.9" y="116.0" font-size="12" text-anchor="start" fill="#1f2933">Solicitud Nº </text>
+<text x="570.0" y="116.0" font-size="12" text-anchor="start" fill="#1f2933">398</text>
+<text x="64.0" y="146.0" font-size="12" text-anchor="start" fill="#1f2933">Decanato:</text>
+<text x="128.0" y="166.0" font-size="12" text-anchor="start" fill="#1f2933">Tengo el agrado de dirigirme a Ud. solicitándole, quiera disponer se suministre</text>
+<text x="64.0" y="184.0" font-size="12" text-anchor="start" fill="#1f2933">al Área a mi cargo, lo siguiente:</text>
+<rect x="20.0" y="204.0" width="40.0" height="24.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="40.0" y="220.0" font-size="11" text-anchor="middle" fill="#1f2933">ÍTEM</text>
+<rect x="60.0" y="204.0" width="46.0" height="24.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="83.0" y="220.0" font-size="11" text-anchor="middle" fill="#1f2933">Cant.</text>
+<rect x="106.0" y="204.0" width="92.0" height="24.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="152.0" y="220.0" font-size="11" text-anchor="middle" fill="#1f2933">Articulo</text>
+<rect x="198.0" y="204.0" width="168.0" height="24.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="282.0" y="220.0" font-size="11" text-anchor="middle" fill="#1f2933">Descripción</text>
+<rect x="366.0" y="204.0" width="150.0" height="24.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="441.0" y="220.0" font-size="11" text-anchor="middle" fill="#1f2933">Proveedores</text>
+<rect x="516.0" y="204.0" width="66.0" height="24.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="549.0" y="220.0" font-size="11" text-anchor="middle" fill="#1f2933">Unitario</text>
+<rect x="582.0" y="204.0" width="58.0" height="24.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="611.0" y="220.0" font-size="11" text-anchor="middle" fill="#1f2933">Total</text>
+<rect x="20.0" y="228.0" width="40.0" height="100.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="36.9" y="246.0" font-size="11" text-anchor="start" fill="#1f2933">1</text>
+<rect x="60.0" y="228.0" width="46.0" height="100.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="72.3" y="246.0" font-size="11" text-anchor="start" fill="#1f2933">1,00</text>
+<rect x="106.0" y="228.0" width="92.0" height="100.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="120.8" y="246.0" font-size="11" text-anchor="start" fill="#1f2933">Disco Rígido</text>
+<text x="134.9" y="264.0" font-size="11" text-anchor="start" fill="#1f2933">Interno</text>
+<rect x="198.0" y="228.0" width="168.0" height="100.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="251.1" y="246.0" font-size="11" text-anchor="start" fill="#1f2933">4.3.6-10.186</text>
+<text x="230.7" y="264.0" font-size="11" text-anchor="start" fill="#1f2933">Disco rígido WD 2TB</text>
+<text x="229.9" y="282.0" font-size="11" text-anchor="start" fill="#1f2933">64MB SATA 6.0 GB/s</text>
+<rect x="366.0" y="228.0" width="150.0" height="100.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="386.9" y="246.0" font-size="11" text-anchor="start" fill="#1f2933">ARWAN Computación</text>
+<text x="379.7" y="264.0" font-size="11" text-anchor="start" fill="#1f2933">(Av San Martin 83_Rcia)</text>
+<text x="499.3" y="264.0" font-size="11" text-anchor="start" fill="#1f2933">;</text>
+<text x="396.7" y="282.0" font-size="11" text-anchor="start" fill="#1f2933">COMPRAGAMER</text>
+<text x="390.3" y="300.0" font-size="11" text-anchor="start" fill="#1f2933">(compragamer.com)</text>
+<text x="488.7" y="300.0" font-size="11" text-anchor="start" fill="#1f2933">;</text>
+<text x="409.5" y="318.0" font-size="11" text-anchor="start" fill="#1f2933">CUADRADO</text>
+<rect x="516.0" y="228.0" width="66.0" height="100.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="524.5" y="246.0" font-size="11" text-anchor="start" fill="#1f2933">21.100,00</text>
+<rect x="582.0" y="228.0" width="58.0" height="100.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="594.2" y="246.0" font-size="11" text-anchor="start" fill="#1f2933">21.100</text>
+<rect x="20.0" y="328.0" width="40.0" height="100.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="36.9" y="346.0" font-size="11" text-anchor="start" fill="#1f2933">2</text>
+<rect x="60.0" y="328.0" width="46.0" height="100.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="72.3" y="346.0" font-size="11" text-anchor="start" fill="#1f2933">1,00</text>
+<rect x="106.0" y="328.0" width="92.0" height="100.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="120.8" y="346.0" font-size="11" text-anchor="start" fill="#1f2933">Disco Rígido</text>
+<text x="133.0" y="364.0" font-size="11" text-anchor="start" fill="#1f2933">Externo</text>
+<rect x="198.0" y="328.0" width="168.0" height="100.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="251.1" y="346.0" font-size="11" text-anchor="start" fill="#1f2933">4.3.6-10.204</text>
+<text x="233.1" y="364.0" font-size="11" text-anchor="start" fill="#1f2933">Disco rígido externo</text>
+<text x="234.3" y="382.0" font-size="11" text-anchor="start" fill="#1f2933">Seagate Expansion</text>
+<text x="248.5" y="400.0" font-size="11" text-anchor="start" fill="#1f2933">2 TB USB 3.0</text>
+<rect x="366.0" y="328.0" width="150.0" height="100.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="386.9" y="346.0" font-size="11" text-anchor="start" fill="#1f2933">ARWAN Computación</text>
+<text x="379.7" y="364.0" font-size="11" text-anchor="start" fill="#1f2933">(Av San Martin 83_Rcia)</text>
+<text x="499.3" y="364.0" font-size="11" text-anchor="start" fill="#1f2933">;</text>
+<text x="396.7" y="382.0" font-size="11" text-anchor="start" fill="#1f2933">COMPRAGAMER</text>
+<text x="390.3" y="400.0" font-size="11" text-anchor="start" fill="#1f2933">(compragamer.com)</text>
+<text x="488.7" y="400.0" font-size="11" text-anchor="start" fill="#1f2933">;</text>
+<text x="409.5" y="418.0" font-size="11" text-anchor="start" fill="#1f2933">CUADRADO</text>
+<rect x="516.0" y="328.0" width="66.0" height="100.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="524.5" y="346.0" font-size="11" text-anchor="start" fill="#1f2933">12.000,00</text>
+<rect x="582.0" y="328.0" width="58.0" height="100.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="594.2" y="346.0" font-size="11" text-anchor="start" fill="#1f2933">12.000</text>
+<text x="64.0" y="462.0" font-size="12" text-anchor="start" fill="#1f2933">JUSTIFICACION : </text>
+<text x="164.7" y="462.0" font-size="12" text-anchor="start" fill="#1f2933">Material necesario para el normal desempeño de las tareas del área.</text>
+<text x="70.0" y="538.0" font-size="12" text-anchor="start" fill="#1f2933">09/11/2022</text>
+<path d="M300.0 524.0 L530.0 524.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="415.0" y="539.0" font-size="11" text-anchor="middle" fill="#1f2933">Firma y Sello</text>
+<path d="M300.0 586.0 L530.0 586.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="415.0" y="601.0" font-size="11" text-anchor="middle" fill="#1f2933">Firma y Sello Decano</text>
+<text x="296.1" y="646.0" font-size="11" text-anchor="start" fill="#1f2933">Página </text>
+<text x="333.4" y="646.0" font-size="11" text-anchor="start" fill="#1f2933">1</text>
+<text x="339.5" y="646.0" font-size="11" text-anchor="start" fill="#1f2933"> de </text>
+<text x="357.8" y="646.0" font-size="11" text-anchor="start" fill="#1f2933">1</text></svg>

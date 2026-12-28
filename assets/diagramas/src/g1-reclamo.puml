@@ -1,0 +1,35 @@
+@startsalt
+skinparam defaultFontName "Liberation Sans"
+skinparam defaultFontSize 14
+{
+  {+
+    { <b>ElectroShop</b> | . | Hola, Ana  <u>Salir</u> }
+    ==
+    { <b>Mis compras</b> }
+    {#
+      Artefacto | Compra | Garantía | .
+      Heladera HX-20 | 10/03/2026 | Hasta 10/03/2027 | [Reclamar]
+      Licuadora L5 | 02/02/2024 | Vencida | <color:#777777>Sin garantía
+    }
+    { <u>¿No está en la lista? Cargalo a mano</u> }
+  } | {+
+    { <b>ElectroShop</b> | . | Hola, Ana  <u>Salir</u> }
+    ==
+    { <b>Nuevo reclamo</b> · Heladera HX-20 }
+    { Tipo: Refrigeración · Serie: 88-1204 }
+    { Desde cuándo falla * | "20/11/2026" }
+    { ¿Qué le pasa? * }
+    { "No enfría la parte de abajo    " }
+    { Teléfono de contacto * | "362 455-1020" }
+    { [Enviar reclamo] | [Cancelar] }
+  } | {+
+    { <b>ElectroShop</b> | . | Hola, Ana  <u>Salir</u> }
+    ==
+    { <b>Reclamo 1834 registrado</b> }
+    { Te llamamos al 362 455-1020 }
+    { en un plazo de 48 horas hábiles. }
+    { Estado: <b>Pendiente de contacto</b> }
+    { [Ver mis reclamos] }
+  }
+}
+@endsalt

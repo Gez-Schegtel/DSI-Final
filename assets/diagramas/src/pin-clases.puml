@@ -1,0 +1,78 @@
+@startuml
+!include _estilo.iuml
+class UIRealizarPedido {
+  + create()
+  + mostrarPinturas(LPI, LPR)
+  + mostrarSubtotal(subtotal, total)
+  + mostrarResumen(LD, total, LF)
+  + mostrarConfirmacion(ped)
+}
+class CTRLRealizarPedido {
+  + create()
+  + agregarItem(pi, pr, latas)
+  + terminar()
+  + confirmar(fp)
+}
+class Distribuidora {
+  - razonSocial: string
+  - direccion: string
+  + getPinturas()
+  + getPrioridades()
+  + getFormasPago(pint)
+  + agregarPedido(pint, LD, fp)
+}
+class Pintureria {
+  - nombre: string
+  - direccion: string
+  - referente: string
+  + tieneCuentaCorriente()
+  + add(ped)
+}
+class CuentaCorriente {
+  - saldo: decimal
+  - limite: decimal
+}
+class Pedido {
+  - numero: int
+  - fecha: Date
+  - estado: string
+  + create(pint, fp)
+  + add(it)
+  + getTotal()
+}
+class ItemPedido {
+  - latas: int
+  - aprobado: boolean
+  + create(pi, pr, latas)
+  + getSubtotal()
+}
+class Prioridad {
+  - nombre: string
+  - dias: int
+}
+class Pintura {
+  - marca: string
+  - color: string
+  - calidad: string
+  - precio: decimal
+  - stock: int
+  + getPrecio()
+  + alcanza(latas)
+}
+class FormaPago {
+  - nombre: string
+}
+UIRealizarPedido "1" - "1" CTRLRealizarPedido
+CTRLRealizarPedido "1" -> "1" Distribuidora
+Distribuidora "1" *--> "*" Pintureria : vende a
+Distribuidora "1" *--> "*" Pedido : recibe
+Distribuidora "1" *--> "*" Pintura : comercializa
+Distribuidora "1" *--> "2" FormaPago : acepta
+Distribuidora "1" *--> "3" Prioridad : define
+Pintureria "1" *--> "0..1" CuentaCorriente : tiene
+Pintureria "1" <--> "*" Pedido : hace
+Pedido "1" *--> "1..*" ItemPedido : contiene
+Pedido "*" --> "1" FormaPago : se paga con
+ItemPedido "*" --> "1" Pintura : pide
+ItemPedido "*" --> "1" Prioridad : con
+@enduml

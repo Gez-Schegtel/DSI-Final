@@ -1,0 +1,90 @@
+@startuml
+!include _estilo.iuml
+class UIReservarServicio {
+  + create()
+  + mostrarServicios(LS)
+  + pedirDetalle(LCA)
+  + mostrarTurnos(LT)
+  + mostrarResumen(resumen, LF)
+  + mostrarConfirmacion(r)
+}
+class CTRLReservarServicio {
+  + create()
+  + elegirServicio(s)
+  + ingresarDetalle(obs, LD)
+  + elegirTurno(t)
+  + pagar(fp, monto, dp)
+}
+class Beautiful {
+  - direccion: string
+  + getServicios()
+  + getTurnosLibres(s)
+  + getFormasPago()
+  + agregarReserva(cli, s, t, obs, LD, fp, monto, nroTr)
+}
+class Cliente {
+  - dni: int
+  - nombreApellido: string
+  - celular: string
+  - email: string
+  - medioAviso: string
+}
+class Servicio {
+  - nombre: string
+  - precio: decimal
+  - duracion: int
+  + getCaracteristicas()
+  + getTurnos()
+  + getSenia()
+}
+class Caracteristica {
+  - nombre: string
+  - opciones: string
+}
+class Turno {
+  - fechaHora: Date
+  - libre: boolean
+  + estaLibre()
+  + ocupar()
+}
+class Reserva {
+  - numero: int
+  - fecha: Date
+  - observaciones: string
+  + create(cli, s, t, obs)
+  + add(d)
+  + add(pa)
+}
+class DetalleReserva {
+  - valor: string
+  + create(ca, valor)
+}
+class Pago {
+  - fecha: Date
+  - monto: decimal
+  - nroTransaccion: string
+  + create(fp, monto, nroTr)
+}
+class FormaPago {
+  - nombre: string
+}
+class PasarelaPago {
+  + cobrar(dp, monto)
+}
+UIReservarServicio "1" - "1" CTRLReservarServicio
+CTRLReservarServicio "1" -> "1" Beautiful
+CTRLReservarServicio "1" --> "1" PasarelaPago : cobra con
+Beautiful "1" *--> "*" Cliente : registra
+Beautiful "1" *--> "*" Reserva : recibe
+Beautiful "1" *--> "1..*" Servicio : ofrece
+Beautiful "1" *--> "*" FormaPago : acepta
+Servicio "1" *--> "*" Caracteristica : pide
+Servicio "1" --> "*" Turno : se da en
+Reserva "*" --> "1" Cliente : la hace
+Reserva "*" -> "1" Servicio : es de
+Reserva "1" --> "1" Turno : ocupa
+Reserva "1" *--> "*" DetalleReserva : detalla
+Reserva "1" *--> "1..*" Pago : se paga con
+DetalleReserva "*" --> "1" Caracteristica : responde a
+Pago "*" --> "1" FormaPago : con
+@enduml

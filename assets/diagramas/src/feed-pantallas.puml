@@ -1,0 +1,40 @@
+@startsalt
+skinparam defaultFontName "Liberation Sans"
+skinparam defaultFontSize 14
+{
+  {+
+    { <b>FeedTheWorld</b> | . | Resistencia }
+    ==
+    { Rubro | ^Pastelería^ | [Ver mapa] }
+    {^"Panadería Sol, a 300 m"
+      { <b>Pack sorpresa</b> · quedan 2 · hasta 21:00 }
+      { $ 2.500 en vez de $ 6.000 }
+      { [Ver oferta] }
+    }
+    {^"La Tartera, a 900 m"
+      { <b>Tarta de verdura</b> · queda 1 · hasta 22:00 }
+      { $ 3.000 en vez de $ 5.500 }
+      { [Ver oferta] }
+    }
+  } | {+
+    { <u>Volver</u> | . | Panadería Sol }
+    ==
+    { <b>Pack sorpresa</b> }
+    { Facturas y pan del día, 1 kg aprox. }
+    { Retirás hoy de 19:00 a 21:00 }
+    { Sarmiento 123 | <u>Cómo llegar</u> }
+    { Cantidad | ^1^ | Quedan 2 }
+    { <b>Total: $ 2.500</b> }
+    { [Pagar $ 2.500 con Mercado Pago] }
+  } | {+
+    { <b>FeedTheWorld</b> }
+    ==
+    { <b>Compra lista</b> }
+    { Mostrá este código en Panadería Sol: }
+    { <size:26><b>  K7-402  </b> }
+    { Pack sorpresa × 1 · pagado $ 2.500 }
+    { Hoy de 19:00 a 21:00 en Sarmiento 123 }
+    { [Ver mis compras] }
+  }
+}
+@endsalt

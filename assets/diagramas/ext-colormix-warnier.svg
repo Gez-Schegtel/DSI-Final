@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="797" height="411" viewBox="-14.0 -11.5 796.7 411.3" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Warnier-Orr de los productos más vendidos: la localidad agrupa afuera y el tipo de pintura, adentro</title><rect x="-14.0" y="-11.5" width="796.7" height="411.3" fill="#ffffff"/><text x="0.0" y="190.8" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Más</text>
+<text x="0.0" y="205.8" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">vendidos</text>
+<path d="M72.670625 3 H67.670625 V385.5 H72.670625 M67.670625 194.25 H61.670625" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="78.7" y="28.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cabecera</text>
+<text x="78.7" y="43.0" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M152.7025 3 H147.7025 V60 H152.7025 M147.7025 31.5 H141.7025" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="158.7" y="14.5" font-size="12" text-anchor="start" fill="#1f2933">Fecha desde (1 vez)</text>
+<text x="158.7" y="35.5" font-size="12" text-anchor="start" fill="#1f2933">Fecha hasta (1 vez)</text>
+<text x="158.7" y="56.5" font-size="12" text-anchor="start" fill="#1f2933">Fecha de emisión (1 vez)</text>
+<text x="78.7" y="204.4" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cuerpo</text>
+<text x="78.7" y="219.4" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M140.66875 66 H135.66875 V349.8 H140.66875 M135.66875 207.9 H129.66875" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="146.7" y="204.4" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Página</text>
+<text x="146.7" y="219.4" font-size="12" text-anchor="start" fill="#1f2933">(n veces)</text>
+<path d="M216.013125 66 H211.013125 V349.8 H216.013125 M211.013125 207.9 H205.013125" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="222.0" y="80.5" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cabecera</text>
+<text x="222.0" y="95.5" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M296.045 66 H291.045 V102 H296.045 M291.045 84.0 H285.045" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="302.0" y="77.5" font-size="12" text-anchor="start" fill="#1f2933">Nro. de página (1 vez)</text>
+<text x="302.0" y="98.5" font-size="12" text-anchor="start" fill="#1f2933">Total de páginas (1 vez)</text>
+<text x="222.0" y="225.4" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cuerpo</text>
+<text x="222.0" y="240.4" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M284.01125 108 H279.01125 V349.8 H284.01125 M279.01125 228.9 H273.01125" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="290.0" y="225.4" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Localidad</text>
+<text x="290.0" y="240.4" font-size="12" text-anchor="start" fill="#1f2933">(l veces)</text>
+<path d="M366.015625 108 H361.015625 V349.8 H366.015625 M361.015625 228.9 H355.015625" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="372.0" y="119.3" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cabecera</text>
+<text x="372.0" y="134.3" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M446.0475 108 H441.0475 V137.7 H446.0475 M441.0475 122.85 H435.0475" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="452.0" y="119.5" font-size="12" text-anchor="start" fill="#1f2933">Nombre (1 vez)</text>
+<text x="372.0" y="225.4" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cuerpo</text>
+<text x="372.0" y="240.4" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M434.01375 143.7 H429.01375 V314.1 H434.01375 M429.01375 228.89999999999998 H423.01375" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="440.0" y="217.9" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Tipo de</text>
+<text x="440.0" y="232.9" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">pintura</text>
+<text x="440.0" y="247.9" font-size="12" text-anchor="start" fill="#1f2933">(t veces)</text>
+<path d="M506.01875 143.7 H501.01875 V314.1 H506.01875 M501.01875 228.89999999999998 H495.01875" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="512.0" y="155.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cabecera</text>
+<text x="512.0" y="170.0" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M586.050625 143.7 H581.050625 V173.39999999999998 H586.050625 M581.050625 158.54999999999998 H575.050625" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="592.1" y="155.2" font-size="12" text-anchor="start" fill="#1f2933">Nombre (1 vez)</text>
+<text x="512.0" y="225.4" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cuerpo</text>
+<text x="512.0" y="240.4" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M574.0168749999999 179.39999999999998 H569.0168749999999 V278.4 H574.0168749999999 M569.0168749999999 228.89999999999998 H563.0168749999999" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="580.0" y="225.4" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Producto</text>
+<text x="580.0" y="240.4" font-size="12" text-anchor="start" fill="#1f2933">(p veces)</text>
+<path d="M652.6781249999999 179.39999999999998 H647.6781249999999 V278.4 H652.6781249999999 M647.6781249999999 228.89999999999998 H641.6781249999999" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="658.7" y="190.9" font-size="12" text-anchor="start" fill="#1f2933">Puesto (1 vez)</text>
+<text x="658.7" y="211.9" font-size="12" text-anchor="start" fill="#1f2933">Nombre (1 vez)</text>
+<text x="658.7" y="232.9" font-size="12" text-anchor="start" fill="#1f2933">Color (1 vez)</text>
+<text x="658.7" y="253.9" font-size="12" text-anchor="start" fill="#1f2933">Presentación (1 vez)</text>
+<text x="658.7" y="274.9" font-size="12" text-anchor="start" fill="#1f2933">Unidades (1 vez)</text>
+<text x="512.0" y="295.8" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Pie</text>
+<text x="512.0" y="310.8" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M568.6899999999999 284.4 H563.6899999999999 V314.09999999999997 H568.6899999999999 M563.6899999999999 299.25 H557.6899999999999" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="574.7" y="295.9" font-size="12" text-anchor="start" fill="#1f2933">Total del tipo (1 vez)</text>
+<text x="372.0" y="331.5" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Pie</text>
+<text x="372.0" y="346.5" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M428.686875 320.1 H423.686875 V349.8 H428.686875 M423.686875 334.95000000000005 H417.686875" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="434.7" y="331.6" font-size="12" text-anchor="start" fill="#1f2933">Total de la localidad (1 vez)</text>
+<text x="78.7" y="367.2" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Pie</text>
+<text x="78.7" y="382.2" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M135.34187500000002 355.8 H130.34187500000002 V385.5 H135.34187500000002 M130.34187500000002 370.65000000000003 H124.341875" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="141.3" y="367.3" font-size="12" text-anchor="start" fill="#1f2933">Total general (1 vez)</text></svg>

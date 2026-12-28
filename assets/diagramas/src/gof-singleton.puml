@@ -1,0 +1,13 @@
+@startuml
+!include _estilo.iuml
+class Singleton {
+  - {static} instancia: Singleton
+  - Singleton()
+  + {static} getInstancia(): Singleton
+}
+note right of Singleton
+  if (instancia == null)
+     instancia = new Singleton();
+  return instancia;
+end note
+@enduml

@@ -1,0 +1,63 @@
+' Estilo común de los diagramas: blanco y negro, como en un pizarrón o en el examen.
+skinparam defaultFontName "Liberation Sans"
+skinparam defaultFontSize 14
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam roundCorner 0
+skinparam ArrowColor #1f2933
+skinparam ArrowThickness 1.3
+skinparam classAttributeIconSize 0
+skinparam classBorderThickness 1.3
+skinparam stateBorderThickness 1.3
+skinparam usecaseBorderThickness 1.3
+skinparam participantBorderThickness 1.3
+skinparam class {
+  BackgroundColor white
+  BorderColor #1f2933
+  FontStyle bold
+  AttributeFontSize 13
+}
+skinparam note {
+  BackgroundColor #fff7d6
+  BorderColor #8a7a3a
+  FontSize 12
+}
+skinparam package {
+  BackgroundColor white
+  BorderColor #1f2933
+}
+skinparam sequence {
+  LifeLineBorderColor #1f2933
+  LifeLineBackgroundColor #e8edf2
+  ParticipantBackgroundColor white
+  ParticipantBorderColor #1f2933
+  ActorBackgroundColor white
+  ActorBorderColor #1f2933
+  GroupBackgroundColor #e8edf2
+  BoxBackgroundColor white
+}
+skinparam state {
+  BackgroundColor white
+  BorderColor #1f2933
+  StartColor #1f2933
+  EndColor #1f2933
+}
+skinparam activity {
+  BackgroundColor white
+  BorderColor #1f2933
+  DiamondBackgroundColor white
+  DiamondBorderColor #1f2933
+  BarColor #1f2933
+}
+skinparam usecase {
+  BackgroundColor white
+  BorderColor #1f2933
+}
+skinparam actor {
+  BackgroundColor white
+  BorderColor #1f2933
+}
+skinparam nodesep 45
+skinparam ranksep 45
+hide circle
+hide empty members

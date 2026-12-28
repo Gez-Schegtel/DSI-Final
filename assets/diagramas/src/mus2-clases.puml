@@ -1,0 +1,89 @@
+@startuml
+!include _estilo.iuml
+class UIContratarSuscripcion {
+  + create()
+  + mostrarSuscripciones(LS, LF)
+  + pedirDatosPago(monto)
+  + mostrarConfirmacion(sc)
+}
+class CTRLContratarSuscripcion {
+  + create()
+  + elegirSuscripcion(su, fp)
+  + ingresarDatosPago(dp)
+}
+class CTRLSesion {
+  + getUsuario()
+}
+class Musculo {
+  - direccion: string
+  - sitioWeb: string
+  + getSuscripciones()
+  + getFormasPago()
+  + agregarSuscripcion(cli, su, fp, nroTr)
+}
+class Administrador {
+  - apeNom: string
+  - usuario: string
+  - contrasena: string
+}
+class Instructor {
+  - apeNom: string
+  - usuario: string
+  - contrasena: string
+}
+class Cliente {
+  - numCliente: int
+  - apeNombre: string
+  - fechaNac: Date
+  - usuario: string
+  - contrasena: string
+  - telefono: string
+  + add(sc)
+  + tieneSuscripcionActiva()
+}
+class SuscripcionCliente {
+  - fechaInicio: Date
+  + create(fecha, su)
+  + setPago(pa)
+  + setEstado(te)
+  + estaVigente(fecha)
+}
+class Suscripcion {
+  - tipoSuscripcion: string
+  - precio: decimal
+  - descripcion: string
+  + getPrecio()
+}
+class TipoEstado {
+  - numEstado: int
+  - descripcion: string
+}
+class Pago {
+  - fecha: Date
+  - monto: decimal
+  - nroTransaccion: string
+  + create(fecha, monto, nroTr, fp)
+}
+class FormaPago {
+  - descripcion: string
+  - recargo: decimal
+}
+class EntidadFinanciera {
+  + autorizarPago(dp, monto)
+}
+UIContratarSuscripcion "1" - "1" CTRLContratarSuscripcion
+CTRLContratarSuscripcion "1" -> "1" Musculo
+CTRLContratarSuscripcion "1" --> "1" EntidadFinanciera : autoriza con
+CTRLContratarSuscripcion "1" --> "1" CTRLSesion
+Musculo "1" *--> "1..*" Administrador : es administrado por
+Musculo "1" *--> "*" Instructor : contrata
+Musculo "1" *--> "*" Cliente : atiende
+Musculo "1" *--> "1..*" Suscripcion : ofrece
+Musculo "1" *--> "1..*" FormaPago : acepta
+Musculo "1" *--> "*" TipoEstado : define
+Cliente "1" *--> "*" SuscripcionCliente : contrata
+SuscripcionCliente "*" -> "1" Suscripcion : es de
+SuscripcionCliente "*" --> "1" TipoEstado : está
+SuscripcionCliente "1" *--> "1" Pago : se paga con
+Pago "*" --> "1" FormaPago : con
+@enduml

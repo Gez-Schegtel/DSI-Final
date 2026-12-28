@@ -1,0 +1,28 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+mainframe sd processOrder
+participant ":Order" as O
+participant ":TicketDB" as T
+participant ":Account" as A
+create O
+[-> O : create()
+activate O
+O -> T : reserve(date, count)
+activate T
+T -> A : debit(cost)
+activate A
+A -> T : bonus(date, count)
+activate T
+T --> A
+deactivate T
+A --> T
+deactivate A
+T --> O
+deactivate T
+[<-- O
+deactivate O
+O -[hidden]> O
+destroy O
+@enduml

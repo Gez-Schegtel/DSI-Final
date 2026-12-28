@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="477" height="294" viewBox="-14.0 -14.0 476.7 294.0" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Arquitectura en capas: interfaz de usuario, gestión de la interfaz y autenticación, lógica de la aplicación, y soporte con sistema operativo y base de datos; cada capa usa a la de abajo</title><rect x="-14.0" y="-14.0" width="476.7" height="294.0" fill="#ffffff"/><rect x="0.0" y="0.0" width="300.0" height="50.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="150.0" y="30.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Interfaz de usuario</text>
+<rect x="0.0" y="72.0" width="300.0" height="50.0" rx="0" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="150.0" y="94.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Gestión de la interfaz</text>
+<text x="150.0" y="112.0" font-size="12" text-anchor="middle" fill="#52606d">autenticación y autorización</text>
+<path d="M150.0 50.0 L150.0 72.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<path d="M156.0 61.0 L150.0 72.0 L144.0 61.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="0.0" y="144.0" width="300.0" height="50.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="150.0" y="166.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Lógica de la aplicación</text>
+<text x="150.0" y="184.0" font-size="12" text-anchor="middle" fill="#52606d">funciones del negocio</text>
+<path d="M150.0 122.0 L150.0 144.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<path d="M156.0 133.0 L150.0 144.0 L144.0 133.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="0.0" y="216.0" width="300.0" height="50.0" rx="0" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="150.0" y="238.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Soporte del sistema</text>
+<text x="150.0" y="256.0" font-size="12" text-anchor="middle" fill="#52606d">sistema operativo, base de datos</text>
+<path d="M150.0 194.0 L150.0 216.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<path d="M156.0 205.0 L150.0 216.0 L144.0 205.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M330.0 10.0 L330.0 256.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M336.0 245.0 L330.0 256.0 L324.0 245.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="342.0" y="128.0" font-size="12" text-anchor="start" fill="#52606d" font-style="italic">depende de</text>
+<text x="342.0" y="144.0" font-size="12" text-anchor="start" fill="#52606d" font-style="italic">(nunca hacia arriba)</text></svg>

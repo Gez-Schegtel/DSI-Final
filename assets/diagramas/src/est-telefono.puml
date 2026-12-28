@@ -1,0 +1,28 @@
+@startuml
+!include _estilo.iuml
+skinparam roundCorner 22
+hide empty description
+state "Colgado" as C
+state "Descolgado" as D {
+  state "Con tono de marcar" as T
+  state "Marcando" as M
+  state "Tiempo de marcado agotado" as A
+  state "Conectando" as X
+  state "Ocupado" as O
+  state "Llamando" as L
+  state "Hablando" as H
+  [*] --> T
+  T --> M : discar(d) / agregar dígito
+  T --> A : after(15 s)
+  M --> M : discar(d) [incompleto] /\nagregar dígito
+  M --> A : after(15 s)
+  M --> X : discar(d) [número válido] /\nconectar
+  X --> O : línea ocupada /\ndar tono de ocupado
+  X --> L : línea libre /\nhacer sonar
+  L --> H : atienden
+}
+[*] --> C : instalar
+C --> D : descolgar /\ndar tono
+D --> C : colgar /\ncortar
+C --> [*] : desconectar
+@enduml

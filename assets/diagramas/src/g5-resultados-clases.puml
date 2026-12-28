@@ -1,0 +1,55 @@
+@startuml
+!include _estilo.iuml
+class UIConsultarResultados {
+  + mostrarCursadas(l: List<Cursada>): Cursada
+  + mostrarResultados(r: Resultado): void
+}
+class CTRLConsultarResultados
+class CTRLSesion {
+  + getDocenteAutenticado(): Docente
+}
+class Docente {
+  - legajo: int
+  - nombre: string
+  + getCursadasEvaluadas(): List<Cursada>
+}
+class Cursada {
+  - año: int
+  - cuatrimestre: int
+  + tieneEvaluaciones(): bool
+  + getMateria(): Materia
+  + getResultados(): Resultado
+}
+class Materia {
+  - nombre: string
+  + getNombre(): string
+}
+class EvaluacionRealizada {
+  - fechaHora: DateTime
+  + getRespuestas(): List<Respuesta>
+}
+class Respuesta {
+  - texto: string
+}
+class Pregunta {
+  - texto: string
+  - obligatoria: bool
+}
+class Resultado {
+  - cantidadEvaluaciones: int
+  + create()
+  + contar(r: Respuesta): void
+  + getCantidad(r: Respuesta): int
+}
+UIConsultarResultados "1" <-right-> "1" CTRLConsultarResultados
+CTRLConsultarResultados "1" -right-> "1" CTRLSesion
+CTRLConsultarResultados "1" --> "0..1" Resultado
+CTRLSesion "1" --> "1" Docente
+Docente "1..*" --> "*" Cursada : dicta
+Cursada "*" -right-> "1" Materia
+Cursada "1" --> "*" EvaluacionRealizada : recibe
+Cursada .left.> Resultado : <<create>>
+EvaluacionRealizada "*" -right-> "1..*" Respuesta : contiene
+Pregunta "1    " *-left-> "    1..*" Respuesta
+Resultado "*" --> "*" Respuesta : cuenta
+@enduml

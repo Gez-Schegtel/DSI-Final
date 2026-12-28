@@ -1,0 +1,62 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+mainframe sd submit_comments
+participant ":window" as W
+participant "«javascript»\n:Comments" as C
+participant "«ajax»\n:Proxy" as P1
+participant "«servlet»\n:DWRServlet" as S
+participant "«service»\n:DWRService" as V
+participant "«javascript»\n:PluckRequest\nBatch" as B
+participant "«ajax»\n:Proxy" as P2
+participant "«service»\n:PluckService" as K
+[-> W : validate()
+activate W
+W -> C : validate()
+activate C
+create P1
+C --> P1 : «create»
+C ->> P1 : «ajax»
+activate P1
+C --> W
+deactivate C
+[<-- W
+deactivate W
+P1 ->> S : «ajax»
+activate S
+S -> V : validate()
+activate V
+V --> S : errors
+deactivate V
+S --> P1 : errors
+deactivate S
+P1 -> W : «callback»
+deactivate P1
+activate W
+deactivate W
+opt no errors
+  W -> C : post_comments()
+  activate W
+  activate C
+  C -> B : BeginRequest()
+  activate B
+  create P2
+  B --> P2 : «create»
+  B ->> P2 : «ajax»
+  activate P2
+  B --> C
+  deactivate B
+  C --> W
+  deactivate C
+  deactivate W
+  P2 -> K : postComments()
+  activate K
+  K --> P2 : «json»
+  deactivate K
+  P2 -> W : «callback»
+  deactivate P2
+  ref over W, C : Handle errors from Pluck
+  ref over W, K : Request all comments
+end
+@enduml

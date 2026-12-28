@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="588" height="524" viewBox="-14.0 -14.0 588.0 524.0" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>BiblioUTN: tarjetas CRC de Prestamo, LineaPrestamo y Renovacion para renovar un préstamo</title><rect x="-14.0" y="-14.0" width="588.0" height="524.0" fill="#ffffff"/><rect x="0.0" y="0.0" width="560.0" height="139.0" rx="5" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="0.0" y="0.0" width="560.0" height="55.0" rx="5" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="12.0" y="23.0" font-size="15" text-anchor="start" fill="#1f2933" font-weight="bold">Prestamo</text>
+<text x="12.0" y="41.0" font-size="12" text-anchor="start" fill="#1f2933">Propósito: calcular la fecha nueva de cada ejemplar que se renueva.</text>
+<path d="M0.0 55.0 L560.0 55.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="73.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Responsabilidades</text>
+<text x="402.0" y="73.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Colaboraciones</text>
+<path d="M0.0 81.0 L560.0 81.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M390.0 55.0 L390.0 139.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="99.0" font-size="13" text-anchor="start" fill="#1f2933">Conocer su tipo, que dice cuántos días dura</text>
+<text x="402.0" y="99.0" font-size="13" text-anchor="start" fill="#1f2933">TipoPrestamo</text>
+<path d="M0.0 107.0 L560.0 107.0" fill="none" stroke="#c9d2da" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="125.0" font-size="13" text-anchor="start" fill="#1f2933">Renovar una de sus líneas</text>
+<text x="402.0" y="125.0" font-size="13" text-anchor="start" fill="#1f2933">LineaPrestamo</text>
+<rect x="0.0" y="157.0" width="560.0" height="182.0" rx="5" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="0.0" y="157.0" width="560.0" height="55.0" rx="5" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="12.0" y="180.0" font-size="15" text-anchor="start" fill="#1f2933" font-weight="bold">LineaPrestamo</text>
+<text x="12.0" y="198.0" font-size="12" text-anchor="start" fill="#1f2933">Propósito: decidir si su ejemplar se puede renovar y guardar la fecha nueva.</text>
+<path d="M0.0 212.0 L560.0 212.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="230.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Responsabilidades</text>
+<text x="402.0" y="230.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Colaboraciones</text>
+<path d="M0.0 238.0 L560.0 238.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M390.0 212.0 L390.0 339.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="256.0" font-size="13" text-anchor="start" fill="#1f2933">Conocer su fecha límite</text>
+<text x="402.0" y="256.0" font-size="13" text-anchor="start" fill="#1f2933">—</text>
+<path d="M0.0 264.0 L560.0 264.0" fill="none" stroke="#c9d2da" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="282.0" font-size="13" text-anchor="start" fill="#1f2933">Determinar si se puede renovar: no venció y tiene menos de</text>
+<text x="12.0" y="299.0" font-size="13" text-anchor="start" fill="#1f2933">dos renovaciones</text>
+<text x="402.0" y="282.0" font-size="13" text-anchor="start" fill="#1f2933">Renovacion</text>
+<path d="M0.0 307.0 L560.0 307.0" fill="none" stroke="#c9d2da" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="325.0" font-size="13" text-anchor="start" fill="#1f2933">Registrar una renovación y cambiar la fecha límite</text>
+<text x="402.0" y="325.0" font-size="13" text-anchor="start" fill="#1f2933">Renovacion</text>
+<rect x="0.0" y="357.0" width="560.0" height="139.0" rx="5" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="0.0" y="357.0" width="560.0" height="55.0" rx="5" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="12.0" y="380.0" font-size="15" text-anchor="start" fill="#1f2933" font-weight="bold">Renovacion</text>
+<text x="12.0" y="398.0" font-size="12" text-anchor="start" fill="#1f2933">Propósito: dejar constancia de cada extensión.</text>
+<path d="M0.0 412.0 L560.0 412.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="430.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Responsabilidades</text>
+<text x="402.0" y="430.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Colaboraciones</text>
+<path d="M0.0 438.0 L560.0 438.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M390.0 412.0 L390.0 496.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="456.0" font-size="13" text-anchor="start" fill="#1f2933">Conocer la fecha anterior y la nueva</text>
+<text x="402.0" y="456.0" font-size="13" text-anchor="start" fill="#1f2933">—</text>
+<path d="M0.0 464.0 L560.0 464.0" fill="none" stroke="#c9d2da" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="482.0" font-size="13" text-anchor="start" fill="#1f2933">Conocer quién la hizo</text>
+<text x="402.0" y="482.0" font-size="13" text-anchor="start" fill="#1f2933">Bibliotecario</text></svg>

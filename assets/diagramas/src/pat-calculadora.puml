@@ -1,0 +1,16 @@
+@startuml
+!include _estilo.iuml
+class MenuVentas <<Cliente>> {
+  + abrirCalculadora(): void
+}
+class Calculadora <<Singleton>> {
+  - {static} instancia: Calculadora
+  - total: decimal
+  - Calculadora()
+  + {static} getInstancia(): Calculadora
+  + sumar(n: decimal): void
+  + restar(n: decimal): void
+  + mostrar(): void
+}
+MenuVentas .right.> Calculadora : <<use>>
+@enduml

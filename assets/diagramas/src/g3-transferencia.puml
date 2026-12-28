@@ -1,0 +1,43 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+actor "Cliente" as A
+participant ":UITransferir" as UI
+participant ":CTRLTransferir" as C
+participant "c: Cliente" as CL
+participant ":Banco" as B
+participant "o: Cuenta" as O
+participant "d: Cuenta" as D
+participant "t: Transferencia" as T
+participant "LTT(*):\nTransferencia" as L
+create C
+A --> C : create()
+activate C
+ref over C, CL : Obtener el cliente de la sesión y sus cuentas (LC)
+create UI
+C --> UI : create()
+activate UI
+C -> UI : mostrarCuentas(LC)
+UI --> A : cuentas
+A --> UI : origen, destino y monto
+UI --> C : o, d, monto
+C -> B ++ : transferir(o, d, monto)
+B -> O ++ : tieneFondos(monto)
+return ok
+opt ok
+  create T
+  B --> T : create(o, d, monto)
+  B -> T ++ : ejecutar()
+  T -> O : debitar(monto)
+  T -> D : acreditar(monto)
+  return
+  B -> L : add(t)
+end
+return t
+C -> UI : mostrarComprobante(t)
+UI --> A : comprobante
+C -> UI : destroy()
+destroy UI
+destroy C
+@enduml

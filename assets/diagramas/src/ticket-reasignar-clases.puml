@@ -1,0 +1,65 @@
+@startuml
+!include _estilo.iuml
+skinparam nodesep 62
+skinparam ranksep 62
+class UIReasignarTickets {
+  + mostrarIntegrantes(LD)
+  + mostrarTickets(LTC)
+  + mostrarDesarrolladores(LD)
+  + mostrarResumen(LR)
+}
+class CTRLReasignarTickets {
+  + elegirAusente(d)
+  + elegirTicket(t)
+  + elegirDesarrollador(nuevo)
+  + finalizar()
+}
+class CTRLSesion {
+  + getUsuario()
+}
+class PasarelaTrello {
+  - url: string
+  + sigueActiva(enlace)
+}
+class DevTrack {
+  - nombre: string
+  + getTicketsActivos(d)
+  + reasignarTicket(t, nuevo, lider)
+}
+class Ticket {
+  - numero: int
+  - descripcion: string
+  - prioridad: string
+  - estado: string
+  - enlaceTrello: string
+  + estaActivoDe(d)
+  + reasignar(nuevo, lider, fecha)
+}
+class Reasignacion {
+  - fecha: Date
+  + create(anterior, nuevo, lider, fecha)
+}
+class Desarrollador {
+  - nombre: string
+  - email: string
+  + getEquipo()
+}
+class Equipo {
+  - nombre: string
+  + getIntegrantes()
+}
+UIReasignarTickets "1" - "1" CTRLReasignarTickets
+CTRLReasignarTickets "1" -> "1" DevTrack
+CTRLReasignarTickets "1" --> "1" CTRLSesion
+CTRLReasignarTickets "1" --> "1" PasarelaTrello
+DevTrack "1   " *-- "*" Ticket
+DevTrack "1   " *-- "1..*" Equipo
+CTRLSesion "1" --> "1" Desarrollador : autenticó a
+Ticket "*" --> "0..1" Desarrollador : asignado a
+Ticket "1   " *-- "*" Reasignacion
+Reasignacion "*" --> "1" Desarrollador : anterior
+Reasignacion "*" --> "1" Desarrollador : nuevo
+Reasignacion "*" --> "1" Desarrollador : responsable
+Equipo "1" o-- "1..*" Desarrollador : integra
+Equipo "*" --> "1" Desarrollador : lidera
+@enduml

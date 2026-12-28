@@ -1,0 +1,17 @@
+@startuml
+!include _estilo.iuml
+skinparam roundCorner 22
+hide empty description
+left to right direction
+state "Vacía" as V
+state "Con elementos" as C
+state "Llena" as L
+[*] --> V : crear(max)
+V --> V : sacar() / lanzar error
+V --> C : agregar(e)
+C --> C : agregar(e) [cant < max - 1]\nsacar() [cant > 1]
+C --> V : sacar() [cant = 1]
+C --> L : agregar(e) [cant = max - 1]
+L --> C : sacar()
+L --> L : agregar(e) / lanzar error
+@enduml

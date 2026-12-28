@@ -1,0 +1,113 @@
+@startuml
+!include _estilo.iuml
+class UIAgregarJugador {
+  + create()
+  + pedirEmail()
+  + pedirContrasena()
+  + pedirEquipo()
+  + mostrarResumen(p, eq)
+  + mostrarConfirmacion()
+}
+class CTRLAgregarJugador {
+  + create()
+  + ingresarEmail(email)
+  + ingresarContrasena(c)
+  + ingresarEquipo(nombre, clave)
+  + confirmar()
+}
+class UIInscribirEquipo {
+  + create()
+  + mostrarEquipos(LE)
+  + mostrarTorneos(LT)
+  + mostrarResumen(eq, t)
+  + mostrarConfirmacion(i)
+}
+class CTRLInscribirEquipo {
+  + create()
+  + elegirEquipo(eq)
+  + elegirTorneo(t)
+  + confirmar()
+}
+class CTRLSesion {
+  + getUsuario()
+}
+class PasarelaCorreo {
+  + enviar(email, i)
+}
+class OffSide {
+  - direccion: string
+  + getPersona(email)
+  + getEquipo(nombre)
+  + getTorneosAbiertos(hoy)
+  + agregarJugador(p, eq)
+  + agregarInscripcion(eq, t)
+}
+class Persona {
+  - dni: int
+  - nombreApellido: string
+  - email: string
+  - telefono: string
+  - fechaNacimiento: Date
+  - contrasena: string
+  + validarContrasena(c)
+  + getEquiposACargo()
+  + add(eq)
+}
+class Equipo {
+  - nombre: string
+  - clave: string
+  + validarClave(clave)
+  + estaCompleto()
+  + add(p)
+}
+class Torneo {
+  - nombre: string
+  - fechaInicio: Date
+  - fechaFin: Date
+  - modalidad: string
+  - jugadoresPorEquipo: int
+  - fechaLimite: Date
+  - arancel: decimal
+  - estado: string
+  + estaAbierto(hoy)
+  + tieneEquipo(eq)
+  + add(i)
+}
+class Inscripcion {
+  - numero: int
+  - fecha: Date
+  - estado: string
+  + create(eq, fecha)
+}
+class Pago {
+  - fecha: Date
+  - monto: decimal
+  - nroTransaccion: string
+}
+class FormaPago {
+  - nombre: string
+}
+class Partido {
+  - fechaHora: Date
+  - golesLocal: int
+  - golesVisitante: int
+}
+UIAgregarJugador "1" - "1" CTRLAgregarJugador
+UIInscribirEquipo "1" - "1" CTRLInscribirEquipo
+CTRLAgregarJugador "1" --> "1" OffSide
+CTRLInscribirEquipo "1" --> "1" OffSide
+CTRLInscribirEquipo "1" --> "1" CTRLSesion
+CTRLInscribirEquipo "1" --> "1" PasarelaCorreo : avisa por
+OffSide "1" *--> "*" Persona : registra
+OffSide "1" *--> "*" Equipo : conoce
+OffSide "1" *--> "*" Torneo : organiza
+OffSide "1" *--> "2" FormaPago : acepta
+Equipo "*" <--> "1" Persona : responsable
+Equipo "*" <--> "0..7" Persona : jugadores
+Torneo "1" *--> "*" Inscripcion : recibe
+Torneo "1" *--> "*" Partido : programa
+Inscripcion "*" --> "1" Equipo : es de
+Inscripcion "1" *--> "0..1" Pago : se paga con
+Pago "*" --> "1" FormaPago : con
+Partido "*" --> "2" Equipo : enfrenta a
+@enduml

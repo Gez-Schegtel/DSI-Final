@@ -1,0 +1,79 @@
+@startuml
+!include _estilo.iuml
+class ClubEcuestre {
+  - direccion: string
+  - sitioWeb: string
+  + InscribirACursoPorDNI(dni, nombreCurso)
+}
+abstract class Persona {
+  # dni: int
+  # apellidoNombre: string
+  # correo: string
+  # telefono: string
+}
+class Socio {
+  - fechaAlta: Date
+  - formaPagoCuota: string
+  + estaAlDia()
+}
+class Invitado {
+  - formaPago: string
+}
+class Instructor {
+  - matricula: string
+}
+class Cuota {
+  - mes: int
+  - anio: int
+  - importe: decimal
+  - fechaPago: Date
+  + estaPaga()
+}
+abstract class Actividad {
+  # nombre: string
+  # descripcion: string
+  # costo: decimal
+  # cupo: int
+  # finalizada: boolean
+  # observaciones: string
+  + hayCupo()
+  + inscribir(per, fecha)
+  - add(ins)
+}
+class Curso {
+  - duracion: int
+}
+class Paseo {
+  - fecha: Date
+  - fechaLimite: Date
+}
+class Inscripcion {
+  - fecha: Date
+  + create(per, fecha)
+}
+class Establo {
+  - numero: int
+}
+class ReservaEstablo {
+  - desde: Date
+  - hasta: Date
+}
+class Servicio {
+  - nombre: string
+}
+ClubEcuestre "1" *--> "*" Persona : conoce
+ClubEcuestre "1" *--> "*" Actividad : organiza
+ClubEcuestre "1" *--> "*" Establo : tiene
+Persona <|-- Socio
+Persona <|-- Invitado
+Persona <|-- Instructor
+Socio "1" *--> "*" Cuota : debe pagar
+Socio "1" --> "*" ReservaEstablo : hace
+Establo "1" <-- "*" ReservaEstablo : ocupa
+Establo "*" --> "*" Servicio : cuenta con
+Actividad <|-- Curso
+Actividad <|-- Paseo
+Actividad "1" *--> "*" Inscripcion : recibe
+Inscripcion "*" --> "1" Persona : es de
+Actividad "*" --> "0..1" Instructor : está a cargo de
+@enduml

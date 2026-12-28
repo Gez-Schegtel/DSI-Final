@@ -1,0 +1,26 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+participant ":CTRLReservarServicio" as C
+participant ":Beautiful" as S
+participant "r: Reserva" as R
+participant "d: DetalleReserva" as D
+participant "pa: Pago" as P
+participant "t: Turno" as T
+participant "LR(*): Reserva" as LR
+C -> S ++ : agregarReserva(cli, s, t, obs, LD, fp, monto, nroTr)
+create R
+S --> R : create(cli, s, t, obs)
+loop por cada detalle de LD
+  create D
+  S --> D : create(ca, valor)
+  S -> R : add(d)
+end
+create P
+S --> P : create(fp, monto, nroTr)
+S -> R : add(pa)
+S -> T : ocupar()
+S -> LR : add(r)
+return r
+@enduml

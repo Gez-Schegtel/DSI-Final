@@ -1,0 +1,23 @@
+@startuml
+!include _estilo.iuml
+skinparam roundCorner 22
+hide empty description
+left to right direction
+state "Ingresar" as I
+state "Mis entregas" as M
+state "Recorrido en el mapa" as G
+state "Entrega" as E : llamar / abrir el teléfono\ncómo llegar / abrir el GPS
+state "Confirmar entrega" as C
+state "No se pudo entregar" as N
+[*] --> I
+I --> M : ingresar\n[datos válidos]
+M --> G : ver recorrido
+G --> M : volver
+M --> E : ver entrega
+E --> M : volver
+E --> C : confirmar entrega
+E --> N : no se pudo\nentregar
+C --> M : confirmar /\nmarcar entregada
+N --> M : registrar /\nguardar incidencia
+M --> [*] : salir
+@enduml

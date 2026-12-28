@@ -1,0 +1,12 @@
+@startuml
+!include _estilo.iuml
+skinparam roundCorner 22
+hide empty description
+state "Avanzando" as A : do / avanzar pegado a la pared
+state "Rotando" as R : do / girar 90° hacia sentido
+[*] --> A : apoyarse en una pared
+A --> R : detectar pared enfrente /\nsentido = lado libre
+A --> R : detectar vacío /\nsentido = lado de la pared
+R --> A
+A --> [*] : encontrar la salida
+@enduml

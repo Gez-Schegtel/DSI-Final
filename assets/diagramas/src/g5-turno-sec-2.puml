@@ -1,0 +1,51 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+actor "Cliente" as A
+participant ":UISacarTurno" as UI
+participant ":CTRLSacarTurno" as C
+participant ":ServicioTecnico" as S
+participant "tu: Turno" as T
+participant "LTE(k): Tarea" as K
+participant ":PasarelaTaller" as PT
+participant "LTU(*): Turno" as L
+activate C
+activate UI
+C -> S ++ : getTareas()
+return LTA
+C -> UI : mostrarTareas(LTA)
+UI --> A : tareas posibles
+A --> UI : elige las tareas
+UI --> C : LTE
+create T
+C --> T : create(au, t, LTE)
+C -> T ++ : getHoras()
+loop por cada tarea k de LTE
+  T -> K ++ : getHoras()
+  return
+end
+return horas
+C -> T ++ : getPresupuesto()
+loop por cada tarea k de LTE
+  T -> K ++ : getCosto()
+  return
+end
+return monto
+C -> PT ++ : consultarTurno(t, horas)
+return fechaHora
+C -> UI : mostrarOferta(monto, fechaHora)
+UI --> A : presupuesto y turno
+A --> UI : acepta
+UI --> C : ok
+C -> T : setFechaHora(fechaHora)
+C -> PT : confirmarTurno(t, tu)
+C -> S ++ : agregarTurno(tu)
+S -> L : add(tu)
+return
+C -> UI : mostrarComprobante(tu)
+UI --> A : comprobante
+C -> UI : destroy()
+destroy UI
+destroy C
+@enduml

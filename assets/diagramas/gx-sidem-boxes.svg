@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="688" height="274" viewBox="-14.0 -14.0 688.0 274.0" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Layout de los diez boxes que más recaudaron en el mes, ordenados de mayor a menor, con el porcentaje sobre el total del mes</title><rect x="-14.0" y="-14.0" width="688.0" height="274.0" fill="#ffffff"/><rect x="0" y="0" width="660" height="246" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="16.0" y="14.0" width="150.0" height="30.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="91.0" y="33.0" font-size="11" text-anchor="middle" fill="#1f2933">Municipalidad</text>
+<text x="518.0" y="50.0" font-size="11" text-anchor="start" fill="#1f2933">Emitido el</text>
+<path d="M576 43 V52 H642 V43" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="134.5" y="80.0" font-size="13" text-anchor="start" fill="#1f2933" font-weight="bold">Los 10 boxes que más recaudaron en</text>
+<path d="M374.36515625000004 73 V82 H444.36515625000004 V73" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="409.4" y="79.0" font-size="11" text-anchor="middle" fill="#1f2933">mes</text>
+<text x="452.4" y="80.0" font-size="13" text-anchor="start" fill="#1f2933" font-weight="bold">de</text>
+<path d="M475.53453125000004 73 V82 H525.5345312500001 V73" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="500.5" y="79.0" font-size="11" text-anchor="middle" fill="#1f2933">año</text>
+<path d="M12.0 96.0 L648.0 96.0" fill="none" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+<text x="41.0" y="118.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Puesto</text>
+<text x="116.0" y="118.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">N° de box</text>
+<text x="261.0" y="118.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Ubicación</text>
+<text x="421.0" y="118.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Estacionamientos</text>
+<text x="531.0" y="118.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Recaudado</text>
+<text x="615.0" y="118.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">% del mes</text>
+<path d="M16 133 V142 H66 V133" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M76 133 V142 H156 V133" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M166 133 V142 H356 V133" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M366 133 V142 H476 V133" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M486 133 V142 H576 V133" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M586 133 V142 H644 V133" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="41.0" y="162.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="116.0" y="162.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="261.0" y="162.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="421.0" y="162.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="531.0" y="162.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="615.0" y="162.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<path d="M16 177 V186 H66 V177" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M76 177 V186 H156 V177" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M166 177 V186 H356 V177" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M366 177 V186 H476 V177" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M486 177 V186 H576 V177" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M586 177 V186 H644 V177" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M12.0 206.0 L648.0 206.0" fill="none" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+<text x="476.0" y="228.0" font-size="12" text-anchor="end" fill="#1f2933" font-weight="bold">Recaudación de todos los boxes en el mes</text>
+<path d="M486 221 V230 H576 V221" fill="none" stroke="#1f2933" stroke-width="1.2"/></svg>

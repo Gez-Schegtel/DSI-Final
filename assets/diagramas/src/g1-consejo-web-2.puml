@@ -1,0 +1,40 @@
+@startsalt
+skinparam defaultFontName "Liberation Sans"
+skinparam defaultFontSize 14
+{
+  {+
+    { <b>Nuevo descuento</b> }
+    ==
+    { Comercio * | "La Esquina         " }
+    { Categoría * | ^Alimentación^ }
+    { Descripción * | "Menú del día       " }
+    { Porcentaje * | "20 " | % }
+    { Vigencia * | "01/11/2026" | a | "30/11/2026" }
+    { <b>Límite por asociado *</b> }
+    { ( ) Sin límite }
+    { (X) Hasta | "1 " | vez por | ^mes^ }
+    { [X] Avisarme 7 días antes de que venza }
+    { [Guardar descuento] | [Cancelar] }
+  } | {+
+    { <b>Comercios adheridos</b> | . | 42 comercios }
+    ==
+    { "Razón social o CUIT" | ^Todas las localidades^ | [Buscar] }
+    {#
+      Razón social | CUIT | Dirección | Alta | Descuentos
+      La Esquina | 30-1111-1 | Sarmiento 123, Resistencia | 03/2026 | 2
+      Óptica Luz | 30-2222-2 | Mitre 40, Resistencia | 05/2026 | 1
+      CompuMax | 30-3333-3 | Belgrano 9, Barranqueras | 11/2026 | 1
+    }
+    ==
+    { <b>Descuentos otorgados</b> }
+    { Desde | "01/11/2026" | Hasta | "30/11/2026" | Comercio | ^Todos^ | [Ver] }
+    {#
+      Fecha y hora | Asociado | Comercio | Descuento | Monto
+      14/11 13:10 | Sosa, Ana | La Esquina | 20 % | $ 1.800
+      14/11 12:42 | Paz, Luis | La Esquina | 20 % | $ 2.100
+      13/11 18:05 | Ruiz, Eva | Óptica Luz | 15 % | $ 7.500
+    }
+    { <b>3 usos · $ 11.400</b> }
+  }
+}
+@endsalt

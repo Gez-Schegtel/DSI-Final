@@ -1,0 +1,33 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+actor "Cliente" as A
+participant ":UIConsultarSaldo" as UI
+participant ":CTRLConsultarSaldo" as C
+participant ":CTRLSesion" as SE
+participant "c: Cliente" as CL
+participant "LC(k): Cuenta" as L
+create C
+A --> C : create()
+activate C
+C -> SE ++ : getCliente()
+return c
+C -> CL ++ : getCuentas()
+return LC
+create UI
+C --> UI : create()
+activate UI
+C -> UI ++ : mostrarSaldos(LC)
+loop por cada cuenta k de LC
+  UI -> L ++ : getNumero()
+  return
+  UI -> L ++ : getSaldo()
+  return
+end
+return
+UI --> A : cuentas con su saldo
+C -> UI : destroy()
+destroy UI
+destroy C
+@enduml

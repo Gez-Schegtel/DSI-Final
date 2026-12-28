@@ -1,0 +1,24 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+participant ":CTRLRegistrarJugadora" as C
+participant ":LDS" as S
+participant "j: Jugadora" as J
+participant "h: HistoriaJugadora" as H
+participant "LP(*): Persona" as LP
+participant "tutor: Tutor" as T
+participant "cat: Categoria" as K
+C -> S ++ : agregarJugadora(\ndatos, tutor, cat)
+create J
+S --> J : create(datos, tutor)
+S -> LP : add(j)
+S -> T : addJugadora(j)
+S -> J ++ : setCategoria(hoy, cat)
+create H
+J --> H : create(hoy, j, cat)
+J -> J : addHistoria(h)
+J -> K : addHistoria(h)
+deactivate J
+return j
+@enduml

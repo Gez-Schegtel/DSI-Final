@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="832" height="446" viewBox="-14.0 -14.0 832.0 446.0" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Restaurante, vista de asignación: el dispositivo del cliente se conecta por HTTPS al nodo de entrada; los servicios corren en contenedores replicados dentro de un clúster, con un servidor de bases de datos y otro para el bus de eventos</title><rect x="-14.0" y="-14.0" width="832.0" height="446.0" fill="#ffffff"/><path d="M0 80 l14 -14 h150 l-14 14 Z M150 80 l14 -14 v100 l-14 14 Z" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<rect x="0.0" y="80.0" width="150.0" height="100.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="75.0" y="97.0" font-size="12" text-anchor="middle" fill="#1f2933">«device»</text>
+<text x="75.0" y="113.0" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">PC o celular</text>
+<rect x="15.0" y="126.0" width="120.0" height="40.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="75.0" y="142.0" font-size="11" text-anchor="middle" fill="#1f2933">«artifact»</text>
+<text x="75.0" y="158.0" font-size="13" text-anchor="middle" fill="#1f2933">app</text>
+<path d="M230 80 l14 -14 h140 l-14 14 Z M370 80 l14 -14 v100 l-14 14 Z" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<rect x="230.0" y="80.0" width="140.0" height="100.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="300.0" y="97.0" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">entrada</text>
+<rect x="245.0" y="116.0" width="110.0" height="40.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="300.0" y="132.0" font-size="11" text-anchor="middle" fill="#1f2933">«artifact»</text>
+<text x="300.0" y="148.0" font-size="13" text-anchor="middle" fill="#1f2933">gateway</text>
+<path d="M460 14 l14 -14 h330 l-14 14 Z M790 14 l14 -14 v236 l-14 14 Z" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<rect x="460.0" y="14.0" width="330.0" height="236.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="625.0" y="31.0" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">clúster de contenedores</text>
+<rect x="476.0" y="44.0" width="146.0" height="40.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="549.0" y="60.0" font-size="11" text-anchor="middle" fill="#1f2933">«artifact»</text>
+<text x="549.0" y="76.0" font-size="13" text-anchor="middle" fill="#1f2933">reservas  ×3</text>
+<rect x="628.0" y="44.0" width="146.0" height="40.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="701.0" y="60.0" font-size="11" text-anchor="middle" fill="#1f2933">«artifact»</text>
+<text x="701.0" y="76.0" font-size="13" text-anchor="middle" fill="#1f2933">pedidos  ×3</text>
+<rect x="476.0" y="110.0" width="146.0" height="40.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="549.0" y="126.0" font-size="11" text-anchor="middle" fill="#1f2933">«artifact»</text>
+<text x="549.0" y="142.0" font-size="13" text-anchor="middle" fill="#1f2933">menú  ×2</text>
+<rect x="628.0" y="110.0" width="146.0" height="40.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="701.0" y="126.0" font-size="11" text-anchor="middle" fill="#1f2933">«artifact»</text>
+<text x="701.0" y="142.0" font-size="13" text-anchor="middle" fill="#1f2933">clientes  ×2</text>
+<rect x="476.0" y="176.0" width="146.0" height="40.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="549.0" y="192.0" font-size="11" text-anchor="middle" fill="#1f2933">«artifact»</text>
+<text x="549.0" y="208.0" font-size="13" text-anchor="middle" fill="#1f2933">notificaciones  ×1</text>
+<path d="M460 326 l14 -14 h150 l-14 14 Z M610 326 l14 -14 v92 l-14 14 Z" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<rect x="460.0" y="326.0" width="150.0" height="92.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="535.0" y="343.0" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">servidor de BD</text>
+<rect x="475.0" y="360.0" width="120.0" height="40.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="535.0" y="376.0" font-size="11" text-anchor="middle" fill="#1f2933">«artifact»</text>
+<text x="535.0" y="392.0" font-size="13" text-anchor="middle" fill="#1f2933">4 esquemas</text>
+<path d="M640 326 l14 -14 h150 l-14 14 Z M790 326 l14 -14 v92 l-14 14 Z" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<rect x="640.0" y="326.0" width="150.0" height="92.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="715.0" y="343.0" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">servidor de bus</text>
+<rect x="655.0" y="360.0" width="120.0" height="40.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="715.0" y="376.0" font-size="11" text-anchor="middle" fill="#1f2933">«artifact»</text>
+<text x="715.0" y="392.0" font-size="13" text-anchor="middle" fill="#1f2933">colas</text>
+<path d="M164.0 130.0 L230.0 130.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="197.0" y="122.0" font-size="12" text-anchor="middle" fill="#1f2933">HTTPS</text>
+<path d="M384.0 130.0 L460.0 130.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="422.0" y="122.0" font-size="12" text-anchor="middle" fill="#1f2933">HTTP</text>
+<path d="M535.0 250.0 L535.0 312.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="543.0" y="292.0" font-size="12" text-anchor="start" fill="#1f2933">SQL</text>
+<path d="M715.0 250.0 L715.0 312.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="723.0" y="292.0" font-size="12" text-anchor="start" fill="#1f2933">eventos</text></svg>

@@ -1,0 +1,38 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+actor ":Alumno" as A
+participant ":UIEvDoc" as UI
+participant ":CTRLEvDoc" as C
+participant ":Sistema" as S
+participant "al: Alumno" as AL
+participant "nuevaEval:\nEvaluaciónRealizada" as NE
+participant "curSel:\nCursada" as CS
+participant "LERxA:\nEvaluaciónRealizada" as LER
+participant "LTER:\nEvaluaciónRealizada" as LTER
+activate C
+create NE
+C --> NE : Create()
+ref over A, NE : Evaluar docente - Mostrar evaluación y recolectar respuestas
+C -> NE ++ : VerificarCompletitud()
+return true
+C -> NE : SetFechaHora(fecha, hora)
+C -> NE : SetDocente(docente)
+C -> NE : SetAlumno(al)
+C -> NE : SetCursada(curSel)
+C -> CS : SetEvaluacionRealizada(nuevaEval)
+C -> AL ++ : AddEvaluacionRealizada(nuevaEval)
+AL -> LER : Add(nuevaEval)
+deactivate AL
+C -> S ++ : AddEvaluacionRealizada(nuevaEval)
+S -> LTER : Add(nuevaEval)
+deactivate S
+C -> UI ++ : ConfirmarGuardado()
+UI -> A : Confirmación
+UI --> C
+deactivate UI
+C -> UI : Destroy()
+destroy UI
+destroy C
+@enduml

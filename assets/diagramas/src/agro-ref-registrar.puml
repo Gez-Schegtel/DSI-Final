@@ -1,0 +1,16 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+participant ":CTRLContratarTraslado" as C
+participant ":AgropecuarioMas" as S
+participant "t: Traslado" as T
+participant "LT(*): Traslado" as LT
+participant "cam: Camion" as K
+C -> S ++ : agregarTraslado(ori, des, cam, cant, fecha)
+create T
+S --> T : create(ori, des, cam, cant, fecha)
+S -> LT : add(t)
+S -> K : add(t)
+return t
+@enduml

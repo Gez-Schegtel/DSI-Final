@@ -1,0 +1,81 @@
+@startuml
+!include _estilo.iuml
+class UIRegistrarEspecie {
+  + create()
+  + pedirTaxones(LCL)
+  + mostrarEspecies(LE)
+  + mostrarDetalle(e)
+  + mostrarConfirmacion(r)
+}
+class CTRLRegistrarEspecie {
+  + create()
+  + ingresarTaxones(clase, familia)
+  + elegirEspecie(e)
+  + confirmarIdentificacion()
+}
+class ParquesNacionales {
+  - {static} instancia: ParquesNacionales
+  - ParquesNacionales()
+  + {static} getInstancia()
+  + getClases()
+  + getEspeciesBuscadas(clase, familia)
+  + agregarRegistro(g, e, lat, lon)
+}
+class Guardaparque {
+  - legajo: int
+  - nombreApellido: string
+}
+class AreaProtegida {
+  - nombre: string
+}
+class ClaseTaxonomica {
+  - nombre: string
+  + getFamilias()
+}
+class Familia {
+  - nombre: string
+  + getEspecies()
+}
+class Especie {
+  - nombreCientifico: string
+  - nombreComun: string
+  - descripcion: string
+  - foto: Imagen
+  - buscada: boolean
+  + esBuscada()
+  + getEstado()
+}
+class EstadoConservacion {
+  - nombre: string
+  - nivel: int
+  + esElMasCritico()
+}
+class Registro {
+  - fechaHora: Date
+  - latitud: decimal
+  - longitud: decimal
+  + create(g, e, lat, lon)
+  + setRastreo(ra)
+}
+class Rastreo {
+  - metodo: string
+  - idRastreador: string
+  - exitoso: boolean
+}
+class GPS {
+  + getCoordenadas()
+}
+UIRegistrarEspecie "1" - "1" CTRLRegistrarEspecie
+CTRLRegistrarEspecie "1" -> "1" ParquesNacionales
+CTRLRegistrarEspecie "1" --> "1" GPS : consulta
+ParquesNacionales "1" *--> "*" Registro : guarda
+ParquesNacionales "1" *--> "*" ClaseTaxonomica : clasifica con
+ParquesNacionales "1" *--> "*" AreaProtegida : administra
+AreaProtegida "1" --> "*" Guardaparque : es cuidada por
+ClaseTaxonomica "1" *--> "1..*" Familia : agrupa
+Familia "1" *--> "1..*" Especie : agrupa
+Especie "*" --> "1" EstadoConservacion : está en
+Registro "*" --> "1" Especie : identifica
+Registro "*" --> "1" Guardaparque : lo hace
+Registro "1" *-> "0..1" Rastreo : deja
+@enduml

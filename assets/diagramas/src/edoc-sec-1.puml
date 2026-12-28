@@ -1,0 +1,56 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+actor ":Alumno" as A
+participant ":UIEvDoc" as UI
+participant ":CTRLEvDoc" as C
+participant ":CTRLSesion" as SE
+participant "al:\nAlumno" as AL
+participant "LTC:\nCursada" as LTC
+participant "LTC(i):\nCursada" as CU
+participant ":Materia" as M
+participant ":Docente" as D
+participant "LCEvPend:\nCursada" as LP
+create C
+[--> C : Create()
+activate C
+create UI
+C --> UI : Create()
+C -> SE ++ : GetAlumnoAutenticado()
+return al
+C -> UI ++ : MostrarOpciones(opciones)
+UI -> A : Opciones
+A --> UI : EligeEvaluar
+UI --> C
+deactivate UI
+C -> AL ++ : GetCursadasSinEvaluacion(año)
+create LP
+AL --> LP : Create()
+loop 1, *
+  AL -> LTC ++ : Get(i)
+  return
+  AL -> CU ++ : GetAño()
+  return
+  AL -> AL : EstaEvalRealizada(\nevaluaciones, cursada): resp
+  opt resp = false
+    AL -> LP : Add(cursada)
+  end
+end
+return LCEvPend
+C -> UI ++ : MostrarEvaluaciones\nPendientes(LCEvPend)
+loop 1, *
+  UI -> LP ++ : Get(i)
+  return
+  UI -> CU ++ : GetDescMateriaDocente()
+  CU -> M ++ : GetNombre()
+  return
+  CU -> D ++ : GetNombre()
+  return
+  return
+end
+UI -> A : Evaluaciones
+A --> UI : curSel
+UI --> C : curSel
+deactivate UI
+@enduml

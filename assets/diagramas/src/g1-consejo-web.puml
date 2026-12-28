@@ -1,0 +1,17 @@
+@startsalt
+skinparam defaultFontName "Liberation Sans"
+skinparam defaultFontSize 14
+{+
+  { <b>Consejo de Abogados</b> | <b>Descuentos</b> | <u>Comercios</u> | <u>Asociados</u> | <u>Informes</u> | <u>Administradores</u> | <u>Salir</u> }
+  ==
+  { <b>3 descuentos vencen esta semana</b> | . | <u>Ver cuáles</u> }
+  { Categoría | ^Todas^ | Estado | ^Vigentes^ | "Comercio" | [Buscar] | . | [Nuevo descuento] }
+  {#
+    Descuento | Comercio | Categoría | Vigencia | Límite | Usos | .
+    20 % en menú del día | La Esquina | Alimentación | 01/11 al 30/11/2026 | 1 por mes | 184 | <u>Editar</u>  <u>Dar de baja</u>
+    15 % en anteojos | Óptica Luz | Salud | 01/10 al 31/12/2026 | 1 por año | 36 | <u>Editar</u>  <u>Dar de baja</u>
+    10 % en notebooks | CompuMax | Tecnología | 15/11 al 30/11/2026 | Sin límite | 12 | <u>Editar</u>  <u>Dar de baja</u>
+  }
+  { 1 a 3 de 57 | . | [Anterior] | [Siguiente] }
+}
+@endsalt

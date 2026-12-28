@@ -1,0 +1,16 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+participant ":CTRLReportarMeteorito" as C
+participant ":AsociacionAstronomia" as S
+participant "m: Meteorito" as M
+participant "rep: Persona" as P
+participant "LM(*): Meteorito" as LM
+C -> S ++ : agregarMeteorito(rep, datos, n2, fechaHora)
+create M
+S --> M : create(rep, datos, n2, fechaHora)
+S -> P : add(m)
+S -> LM : add(m)
+return m
+@enduml

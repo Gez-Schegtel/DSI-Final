@@ -1,0 +1,22 @@
+@startuml
+!include _estilo.iuml
+class Contexto {
+  + solicitud(): void
+  + setEstado(e: Estado): void
+}
+abstract class Estado {
+  + {abstract} manejar(c: Contexto): void
+}
+class EstadoConcretoA {
+  + manejar(c: Contexto): void
+}
+class EstadoConcretoB {
+  + manejar(c: Contexto): void
+}
+Contexto o-right-> Estado : - estado
+Estado <|-- EstadoConcretoA
+Estado <|-- EstadoConcretoB
+note bottom of Contexto
+  estado.manejar(this);
+end note
+@enduml

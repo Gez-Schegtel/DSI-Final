@@ -1,0 +1,35 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+actor "Docente" as A
+participant ":UIConsultar\nResultados" as UI
+participant ":CTRLConsultar\nResultados" as C
+participant ":CTRLSesion" as SE
+participant "d: Docente" as D
+participant "LTC(i): Cursada" as L
+participant "LCE(*): Cursada" as E
+create C
+A --> C : create()
+activate C
+C -> SE ++ : getDocenteAutenticado()
+return d
+C -> D ++ : getCursadasEvaluadas()
+create E
+D --> E : create()
+loop por cada cursada i de LTC
+  D -> L ++ : tieneEvaluaciones()
+  return ok
+  opt ok
+    D -> E : add(i)
+  end
+end
+return LCE
+create UI
+C --> UI : create()
+activate UI
+C -> UI : mostrarCursadas(LCE)
+UI --> A : materia y año de cada una
+A --> UI : elige una cursada
+UI --> C : cu
+@enduml

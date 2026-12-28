@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="338" viewBox="-14.0 -11.5 520.0 337.6" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Diagrama de Warnier de un resumen de cuenta: cabecera, cuerpo con n páginas de m movimientos, y pie con los totales</title><rect x="-14.0" y="-11.5" width="520.0" height="337.6" fill="#ffffff"/><text x="0.0" y="161.5" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Resumen</text>
+<path d="M74.015 3 H69.015 V312 H74.015 M69.015 157.5 H63.015" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="80.0" y="59.5" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cabecera</text>
+<text x="80.0" y="74.5" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M154.046875 3 H149.046875 V123 H154.046875 M149.046875 63.0 H143.046875" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="160.0" y="17.5" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Línea Título</text>
+<text x="160.0" y="32.5" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M247.37062500000002 3 H242.37062500000002 V39 H247.37062500000002 M242.37062500000002 21.0 H236.37062500000002" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="253.4" y="14.5" font-size="12" text-anchor="start" fill="#1f2933">Mes (1 vez)</text>
+<text x="253.4" y="35.5" font-size="12" text-anchor="start" fill="#1f2933">Año (1 vez)</text>
+<text x="160.0" y="80.5" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Línea Cliente</text>
+<text x="160.0" y="95.5" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M254.724375 45 H249.724375 V123 H254.724375 M249.724375 84.0 H243.724375" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="260.7" y="56.5" font-size="12" text-anchor="start" fill="#1f2933">Nombre (1 vez)</text>
+<text x="260.7" y="77.5" font-size="12" text-anchor="start" fill="#1f2933">Cliente Nro. (1 vez)</text>
+<text x="260.7" y="98.5" font-size="12" text-anchor="start" fill="#1f2933">Dirección (1 vez)</text>
+<text x="260.7" y="119.5" font-size="12" text-anchor="start" fill="#1f2933">Saldo Ant (1 vez)</text>
+<text x="80.0" y="185.5" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cuerpo</text>
+<text x="80.0" y="200.5" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M142.013125 129 H137.013125 V249 H142.013125 M137.013125 189.0 H131.013125" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="148.0" y="185.5" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Página</text>
+<text x="148.0" y="200.5" font-size="12" text-anchor="start" fill="#1f2933">(n veces)</text>
+<path d="M217.35750000000002 129 H212.35750000000002 V249 H217.35750000000002 M212.35750000000002 189.0 H206.35750000000002" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="223.4" y="143.5" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cabecera</text>
+<text x="223.4" y="158.5" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M297.38937500000003 129 H292.38937500000003 V165 H297.38937500000003 M292.38937500000003 147.0 H286.38937500000003" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="303.4" y="140.5" font-size="12" text-anchor="start" fill="#1f2933">Pág. Actual (1 vez)</text>
+<text x="303.4" y="161.5" font-size="12" text-anchor="start" fill="#1f2933">Total pág. (1 vez)</text>
+<text x="223.4" y="206.5" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cuerpo</text>
+<text x="223.4" y="221.5" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M285.35562500000003 171 H280.35562500000003 V249 H285.35562500000003 M280.35562500000003 210.0 H274.35562500000003" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="291.4" y="206.5" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Movimientos</text>
+<text x="291.4" y="221.5" font-size="12" text-anchor="start" fill="#1f2933">(m veces)</text>
+<path d="M384.69250000000005 171 H379.69250000000005 V249 H384.69250000000005 M379.69250000000005 210.0 H373.69250000000005" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="390.7" y="182.5" font-size="12" text-anchor="start" fill="#1f2933">Fecha (1 vez)</text>
+<text x="390.7" y="203.5" font-size="12" text-anchor="start" fill="#1f2933">Movimiento (1 vez)</text>
+<text x="390.7" y="224.5" font-size="12" text-anchor="start" fill="#1f2933">Débito (1 vez)</text>
+<text x="390.7" y="245.5" font-size="12" text-anchor="start" fill="#1f2933">Crédito (1 vez)</text>
+<text x="80.0" y="280.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Pie</text>
+<text x="80.0" y="295.0" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M136.68625 255 H131.68625 V312 H136.68625 M131.68625 283.5 H125.68625" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="142.7" y="266.5" font-size="12" text-anchor="start" fill="#1f2933">Total Débito (1 vez)</text>
+<text x="142.7" y="287.5" font-size="12" text-anchor="start" fill="#1f2933">Total Crédito (1 vez)</text>
+<text x="142.7" y="308.5" font-size="12" text-anchor="start" fill="#1f2933">Saldo (1 vez)</text></svg>

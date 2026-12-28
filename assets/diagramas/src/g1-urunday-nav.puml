@@ -1,0 +1,26 @@
+@startuml
+!include _estilo.iuml
+skinparam roundCorner 22
+hide empty description
+state "Grilla de eventos" as G : filtrar por día,\nescenario o tipo
+state "Detalle del evento" as E
+state "Aviso del evento" as A
+state "Esculturas" as L
+state "Ficha de la escultura" as F
+state "Registrarse" as V : DNI y rostro (RENAPER)
+state "Confirmar voto" as C
+state "Voto registrado" as R
+[*] --> G
+G --> E : elegir evento
+E --> G : volver
+E --> A : avisarme\n[no pasó]
+A --> E : guardar
+G --> L : menú
+L --> F : elegir obra
+F --> L : volver
+F --> V : votar [abierta\ny sin cuenta]
+F --> C : votar [abierta,\ncon cuenta y no votó]
+V --> C : [identidad válida]
+C --> R : confirmar
+C --> F : volver
+@enduml

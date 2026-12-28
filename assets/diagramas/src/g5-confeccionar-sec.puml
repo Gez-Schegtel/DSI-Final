@@ -1,0 +1,55 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+actor "Gerente" as A
+participant ":UIConfeccionar" as UI
+participant ":CTRLConfeccionar" as C
+participant ":Empresa" as S
+participant "ant: Evaluacion" as AN
+participant "ev: Evaluacion" as E
+participant "it: Item" as I
+participant "LTE(*):\nEvaluacion" as L
+participant ":PasarelaCorreo" as PC
+create C
+A --> C : create()
+activate C
+C -> S ++ : getUltimaEvaluacion()
+return ant
+C -> AN ++ : getItems()
+return LI
+create UI
+C --> UI : create()
+activate UI
+C -> UI : mostrarItems(LI)
+UI --> A : ítems de la evaluación anterior
+A --> UI : elige los que siguen
+UI --> C : LIE
+create E
+C --> E : create(semestre, año, LIE)
+loop mientras el gerente agregue ítems
+  A --> UI : nombre y descripción
+  UI --> C : nombre, desc
+  create I
+  C --> I : create(nombre, desc)
+  C -> E : agregarItem(it)
+end
+C -> UI : mostrarEvaluacion(ev)
+UI --> A : evaluación completa
+A --> UI : confirma la publicación
+UI --> C : ok
+C -> S ++ : publicarEvaluacion(ev)
+S -> E : publicar()
+S -> L : add(ev)
+return
+C -> S ++ : getEmpleados()
+return LE
+loop por cada empleado e de LE
+  C -> PC : notificar(e, ev)
+end
+C -> UI : mostrarConfirmacion()
+UI --> A : evaluación publicada
+C -> UI : destroy()
+destroy UI
+destroy C
+@enduml

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="629" height="672" viewBox="-163.3 -14.0 629.1 672.0" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Cupón3: diagrama de casos de uso</title><rect x="-163.3" y="-14.0" width="629.1" height="672.0" fill="#ffffff"/><rect x="0.0" y="0.0" width="300.0" height="644.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="150.0" y="20.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Cupón3</text>
+<path d="M-102.0 75.0 L29.9 54.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M-102.0 75.0 L29.9 104.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<g fill="none" stroke="#1f2933" stroke-width="1.6"><circle cx="-120" cy="57.0" r="8" fill="#ffffff"/><path d="M-120 65.0 V89.0 M-134 73.0 H-106 M-120 89.0 L-132 107.0 M-120 89.0 L-108 107.0"/></g>
+<text x="-120.0" y="124.0" font-size="13" text-anchor="middle" fill="#1f2933">Internauta</text>
+<path d="M-102.0 185.0 L29.9 154.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M-102.0 185.0 L29.9 204.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<g fill="none" stroke="#1f2933" stroke-width="1.6"><circle cx="-120" cy="167.0" r="8" fill="#ffffff"/><path d="M-120 175.0 V199.0 M-134 183.0 H-106 M-120 199.0 L-132 217.0 M-120 199.0 L-108 217.0"/></g>
+<text x="-120.0" y="234.0" font-size="13" text-anchor="middle" fill="#1f2933">Cliente</text>
+<path d="M-102.0 300.0 L29.9 254.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M-102.0 300.0 L29.9 304.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M-102.0 300.0 L29.9 354.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<g fill="none" stroke="#1f2933" stroke-width="1.6"><circle cx="-120" cy="282" r="8" fill="#ffffff"/><path d="M-120 290 V314 M-134 298 H-106 M-120 314 L-132 332 M-120 314 L-108 332"/></g>
+<text x="-120.0" y="349.0" font-size="13" text-anchor="middle" fill="#1f2933">Comercio</text>
+<path d="M-102.0 525.0 L29.9 504.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M-102.0 525.0 L29.9 554.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<g fill="none" stroke="#1f2933" stroke-width="1.6"><circle cx="-120" cy="507.0" r="8" fill="#ffffff"/><path d="M-120 515.0 V539.0 M-134 523.0 H-106 M-120 539.0 L-132 557.0 M-120 539.0 L-108 557.0"/></g>
+<text x="-120.0" y="574.0" font-size="13" text-anchor="middle" fill="#1f2933">Tiempo</text>
+<path d="M402.0 150.0 L270.1 154.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<g fill="none" stroke="#1f2933" stroke-width="1.6"><circle cx="420" cy="132" r="8" fill="#ffffff"/><path d="M420 140 V164 M406 148 H434 M420 164 L408 182 M420 164 L432 182"/></g>
+<text x="420.0" y="199.0" font-size="13" text-anchor="middle" fill="#1f2933">Entidad</text>
+<text x="420.0" y="214.0" font-size="13" text-anchor="middle" fill="#1f2933">de pago</text>
+<path d="M402.0 440.0 L270.1 404.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M402.0 440.0 L270.1 454.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M402.0 440.0 L270.1 604.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<g fill="none" stroke="#1f2933" stroke-width="1.6"><circle cx="420" cy="422.0" r="8" fill="#ffffff"/><path d="M420 430.0 V454.0 M406 438.0 H434 M420 454.0 L408 472.0 M420 454.0 L432 472.0"/></g>
+<text x="420.0" y="489.0" font-size="13" text-anchor="middle" fill="#1f2933">Personal</text>
+<text x="420.0" y="504.0" font-size="13" text-anchor="middle" fill="#1f2933">de Cupón3</text>
+<ellipse cx="150.0" cy="54" rx="120.1" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="150.0" y="58.5" font-size="13" text-anchor="middle" fill="#1f2933">Registrarse</text>
+<ellipse cx="150.0" cy="104" rx="120.1" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="150.0" y="108.5" font-size="13" text-anchor="middle" fill="#1f2933">Suscribirse al boletín</text>
+<ellipse cx="150.0" cy="154" rx="120.1" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="150.0" y="158.5" font-size="13" text-anchor="middle" fill="#1f2933">Comprar cupón</text>
+<ellipse cx="150.0" cy="204" rx="120.1" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="150.0" y="208.5" font-size="13" text-anchor="middle" fill="#1f2933">Canjear cupón en línea</text>
+<ellipse cx="150.0" cy="254" rx="120.1" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="150.0" y="258.5" font-size="13" text-anchor="middle" fill="#1f2933">Anunciar cupón</text>
+<ellipse cx="150.0" cy="304" rx="120.1" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="150.0" y="308.5" font-size="13" text-anchor="middle" fill="#1f2933">Consultar seguimiento de cupones</text>
+<ellipse cx="150.0" cy="354" rx="120.1" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="150.0" y="358.5" font-size="13" text-anchor="middle" fill="#1f2933">Registrar canje</text>
+<ellipse cx="150.0" cy="404" rx="120.1" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="150.0" y="408.5" font-size="13" text-anchor="middle" fill="#1f2933">Registrar comercio</text>
+<ellipse cx="150.0" cy="454" rx="120.1" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="150.0" y="458.5" font-size="13" text-anchor="middle" fill="#1f2933">Validar cupón</text>
+<ellipse cx="150.0" cy="504" rx="120.1" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="150.0" y="508.5" font-size="13" text-anchor="middle" fill="#1f2933">Enviar ofertas del día</text>
+<ellipse cx="150.0" cy="554" rx="120.1" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="150.0" y="558.5" font-size="13" text-anchor="middle" fill="#1f2933">Dar de baja cupones sin mínimo</text>
+<ellipse cx="150.0" cy="604" rx="120.1" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="150.0" y="608.5" font-size="13" text-anchor="middle" fill="#1f2933">Transferir al comercio</text></svg>

@@ -1,0 +1,27 @@
+@startuml
+!include _estilo.iuml
+class Cliente
+abstract class Agregado {
+  + {abstract} crearIterador(): Iterador
+}
+abstract class Iterador {
+  + {abstract} primero(): void
+  + {abstract} siguiente(): void
+  + {abstract} haTerminado(): boolean
+  + {abstract} elementoActual(): Elemento
+}
+class AgregadoConcreto {
+  + crearIterador(): Iterador
+}
+class IteradorConcreto {
+  - posicion: int
+}
+Agregado <-right- Cliente
+Cliente -right-> Iterador
+Agregado <|-- AgregadoConcreto
+Iterador <|-- IteradorConcreto
+AgregadoConcreto <-right- IteradorConcreto : - agregado
+note bottom of AgregadoConcreto
+  return new IteradorConcreto(this);
+end note
+@enduml

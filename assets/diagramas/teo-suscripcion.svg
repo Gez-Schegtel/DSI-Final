@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="207" height="266" viewBox="26.0 4.0 207.1 266.0" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Subscription y Reservation, con una autoasociación</title><rect x="26.0" y="4.0" width="207.1" height="266.0" fill="#ffffff"/><rect x="40.0" y="90.0" width="120.0" height="26.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="100.0" y="108.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Subscription</text>
+<rect x="40.0" y="230.0" width="120.0" height="26.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="100.0" y="248.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Reservation</text>
+<path d="M75.0 90.0 L75.0 40.0 L215.0 40.0 L215.0 103.0 L160.0 103.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="108.0" y="31.0" font-size="13" text-anchor="start" fill="#1f2933" font-weight="bold">◀ Priority</text>
+<text x="66.0" y="80.0" font-size="13" text-anchor="end" fill="#1f2933">next</text>
+<text x="82.0" y="80.0" font-size="13" text-anchor="start" fill="#1f2933">0..1</text>
+<text x="170.0" y="97.0" font-size="13" text-anchor="start" fill="#1f2933">0..1</text>
+<text x="170.0" y="121.0" font-size="13" text-anchor="start" fill="#1f2933">previous</text>
+<path d="M100.0 116.0 L100.0 230.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="91.0" y="136.0" font-size="13" text-anchor="end" fill="#1f2933">source</text>
+<text x="109.0" y="138.0" font-size="16" text-anchor="start" fill="#1f2933">*</text>
+<text x="91.0" y="221.0" font-size="13" text-anchor="end" fill="#1f2933">tickets</text>
+<text x="109.0" y="226.0" font-size="16" text-anchor="start" fill="#1f2933">*</text></svg>

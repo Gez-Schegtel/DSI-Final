@@ -1,0 +1,79 @@
+@startuml
+!include _estilo.iuml
+class UIArmarHoja {
+  + mostrarPedidos(l: List<Pedido>): Pedido
+  + mostrarTareas(h: HojaDeRuta): void
+  + mostrarOperarios(t: Tarea, l: List<Operario>): List<Operario>
+  + mostrarHoja(h: HojaDeRuta, horas: decimal): bool
+  + imprimir(h: HojaDeRuta): void
+}
+class CTRLArmarHoja
+class Fabrica {
+  - nombre: string
+  + getPedidosPendientes(): List<Pedido>
+  + agregarHoja(h: HojaDeRuta): void
+}
+class Pedido {
+  - numero: int
+  - fecha: Date
+  - fechaEntrega: Date
+  + estaPendiente(): bool
+  + getItems(): List<ItemPedido>
+}
+class ItemPedido {
+  - cantidad: int
+  - especificaciones: string
+  + getTipo(): TipoMueble
+}
+class TipoMueble {
+  - nombre: string
+  + getTareasEstandar(): List<TareaEstandar>
+}
+class TareaEstandar {
+  - descripcion: string
+  - duracion: decimal
+}
+class HojaDeRuta {
+  - numero: int
+  - fecha: Date
+  + create(p: Pedido, f: Date)
+  + cargarPlantillas(): void
+  + agregarTarea(desc: string, dur: decimal, s: Seccion): void
+  + quitarTarea(t: Tarea): void
+  + getTiempoTotal(): decimal
+}
+class Tarea {
+  - descripcion: string
+  - duracion: decimal
+  - completada: bool
+  + create(e: TareaEstandar)
+  + getDuracion(): decimal
+  + getSeccion(): Seccion
+  + asignar(l: List<Operario>): void
+}
+class Seccion {
+  - nombre: string
+  + getDisponibles(f: Date): List<Operario>
+}
+class Operario {
+  - legajo: int
+  - nombre: string
+  + estaDisponible(f: Date): bool
+}
+UIArmarHoja "1" <-right-> "1" CTRLArmarHoja
+CTRLArmarHoja "1" -right-> "1" Fabrica
+Fabrica "1   " *--> "*" HojaDeRuta
+Fabrica "1   " *--> "*" Pedido
+Fabrica "1   " *--> "*" TipoMueble
+HojaDeRuta "*" -right-> "1" Pedido : para
+Pedido "1   " *--> "1..*" ItemPedido
+ItemPedido "*" -right-> "1" TipoMueble : es de
+HojaDeRuta ..> ItemPedido : usa
+HojaDeRuta ..> TipoMueble : usa
+TipoMueble "1   " *--> "1..*" TareaEstandar : plantilla
+HojaDeRuta "1   " *--> "1..*" Tarea
+Tarea "*" --> "1" Seccion : se hace en
+Tarea "*" --> "*" Operario : asignada a
+TareaEstandar "*" --> "1" Seccion
+Seccion "1" -left-> "*" Operario : trabaja en
+@enduml

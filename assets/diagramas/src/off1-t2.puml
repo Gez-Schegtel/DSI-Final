@@ -1,0 +1,47 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+participant ":OffSide" as S
+participant "LT(*): Torneo" as LT
+participant "t: Torneo" as T
+participant "LI(i): Inscripcion" as I
+participant "e: Equipo" as E0
+participant "eq: Equipo" as E
+participant "ins: Inscripcion" as N
+participant "co: Comprobante" as K
+[-> S ++ : darAltaEquipo(\nnombre, clave, nombreTorneo)
+S -> LT ++ : get(nombreTorneo)
+return t
+alt t ≠ nada
+  S -> T ++ : tieneInscripto(nombre)
+  loop por cada inscripción i
+    T -> I ++ : getEquipo()
+    return e
+    T -> E0 ++ : getNombre()
+    return n
+    break n = nombre
+      T --> S : verdadero
+    end
+  end
+  return falso
+  alt no está inscripto
+    create E
+    S --> E : create(nombre, clave)
+    S -> S : add(eq)
+    S -> T ++ : inscribir(eq)
+    create N
+    T --> N : create(eq, hoy)
+    T -> T : add(ins)
+    return ins
+    create K
+    S --> K : create(datos)
+    [<-- S : co
+  else
+    [<-- S : "El equipo ya está inscripto"
+  end
+else
+  [<-- S : "El torneo no existe"
+end
+deactivate S
+@enduml

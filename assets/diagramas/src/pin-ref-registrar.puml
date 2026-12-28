@@ -1,0 +1,22 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+participant ":CTRLRealizarPedido" as C
+participant ":Distribuidora" as S
+participant "ped: Pedido" as P
+participant "it: ItemPedido" as I
+participant "pint: Pintureria" as T
+participant "LP(*): Pedido" as LP
+C -> S ++ : agregarPedido(pint, LD, fp)
+create P
+S --> P : create(pint, fp)
+loop por cada d en LD
+  create I
+  S --> I : create(d.pi, d.pr, d.latas)
+  S -> P : add(it)
+end
+S -> T : add(ped)
+S -> LP : add(ped)
+return ped
+@enduml

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="826" height="305" viewBox="-14.0 -39.0 826.0 305.0" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Flujo de análisis. El arquitecto analiza la arquitectura; el ingeniero de casos de uso analiza cada caso de uso; el ingeniero de componentes analiza cada clase y después cada paquete</title><rect x="-14.0" y="-39.0" width="826.0" height="305.0" fill="#ffffff"/><text x="0.0" y="-12.0" font-size="13" text-anchor="start" fill="#1f2933" font-weight="bold">Quién, y de qué responde</text>
+<text x="206.0" y="-12.0" font-size="13" text-anchor="start" fill="#1f2933" font-weight="bold">Qué hace y en qué orden</text>
+<path d="M0.0 0.0 L798.0 0.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="0.0" y="30.0" font-size="13" text-anchor="start" fill="#1f2933" font-weight="bold">Arquitecto</text>
+<text x="0.0" y="46.0" font-size="12" text-anchor="start" fill="#52606d">modelo de análisis,</text>
+<text x="0.0" y="62.0" font-size="12" text-anchor="start" fill="#52606d">descripción de la arquitectura</text>
+<path d="M0.0 84.0 L798.0 84.0" fill="none" stroke="#b8c2cc" stroke-width="1" stroke-linejoin="round"/>
+<text x="0.0" y="114.0" font-size="13" text-anchor="start" fill="#1f2933" font-weight="bold">Ingeniero de casos de uso</text>
+<text x="0.0" y="130.0" font-size="12" text-anchor="start" fill="#52606d">realizaciones de caso</text>
+<text x="0.0" y="146.0" font-size="12" text-anchor="start" fill="#52606d">de uso-análisis</text>
+<path d="M0.0 168.0 L798.0 168.0" fill="none" stroke="#b8c2cc" stroke-width="1" stroke-linejoin="round"/>
+<text x="0.0" y="206.0" font-size="13" text-anchor="start" fill="#1f2933" font-weight="bold">Ingeniero de componentes</text>
+<text x="0.0" y="222.0" font-size="12" text-anchor="start" fill="#52606d">clases y paquetes de análisis</text>
+<path d="M0.0 252.0 L798.0 252.0" fill="none" stroke="#b8c2cc" stroke-width="1" stroke-linejoin="round"/>
+<rect x="206.0" y="20.0" width="130.0" height="44.0" rx="5" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="271.0" y="38.5" font-size="13" text-anchor="middle" fill="#1f2933">Análisis de</text>
+<text x="271.0" y="54.5" font-size="13" text-anchor="middle" fill="#1f2933">la arquitectura</text>
+<rect x="360.0" y="104.0" width="130.0" height="44.0" rx="5" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="425.0" y="122.5" font-size="13" text-anchor="middle" fill="#1f2933">Analizar</text>
+<text x="425.0" y="138.5" font-size="13" text-anchor="middle" fill="#1f2933">un caso de uso</text>
+<rect x="514.0" y="188.0" width="130.0" height="44.0" rx="5" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="579.0" y="206.5" font-size="13" text-anchor="middle" fill="#1f2933">Analizar</text>
+<text x="579.0" y="222.5" font-size="13" text-anchor="middle" fill="#1f2933">una clase</text>
+<rect x="668.0" y="188.0" width="130.0" height="44.0" rx="5" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="733.0" y="206.5" font-size="13" text-anchor="middle" fill="#1f2933">Analizar</text>
+<text x="733.0" y="222.5" font-size="13" text-anchor="middle" fill="#1f2933">un paquete</text>
+<path d="M336.0 42.0 L425.0 42.0 L425.0 104.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M431.0 93.0 L425.0 104.0 L419.0 93.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M490.0 126.0 L579.0 126.0 L579.0 188.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M585.0 177.0 L579.0 188.0 L573.0 177.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M644.0 210.0 L668.0 210.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M657.0 204.0 L668.0 210.0 L657.0 216.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/></svg>

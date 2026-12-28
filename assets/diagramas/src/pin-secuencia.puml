@@ -1,0 +1,48 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+actor "Referente" as A
+participant ":UIRealizarPedido" as UI
+participant ":CTRLRealizarPedido" as C
+participant ":Distribuidora" as S
+participant "pi: Pintura" as PI
+participant "pint: Pintureria" as T
+create C
+A --> C : create()
+activate C
+create UI
+C --> UI : create()
+C -> S ++ : getPinturas()
+return LPI
+C -> S ++ : getPrioridades()
+return LPR
+C -> UI ++ : mostrarPinturas(LPI, LPR)
+UI -> A : marca, color, calidad y precio
+loop mientras agregue ítems
+  A --> UI : pintura, prioridad y latas
+  UI -> C : agregarItem(pi, pr, latas)
+  C -> PI ++ : getPrecio()
+  return precio
+  C -> UI : mostrarSubtotal(subtotal, total)
+end
+A --> UI : terminar
+UI -> C : terminar()
+deactivate UI
+C -> S ++ : getFormasPago(pint)
+S -> T ++ : tieneCuentaCorriente()
+return cc
+return LF
+C -> UI ++ : mostrarResumen(LD, total, LF)
+UI -> A : ítems, total y formas de pago
+A --> UI : forma de pago y confirma
+UI -> C : confirmar(fp)
+deactivate UI
+ref over C, T : Registrar pedido\n(devuelve ped)
+C -> UI ++ : mostrarConfirmacion(ped)
+UI -> A : número de pedido
+deactivate UI
+C -> UI : destroy()
+destroy UI
+destroy C
+@enduml

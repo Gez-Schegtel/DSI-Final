@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="904" height="421" viewBox="-14.0 -14.0 904.0 421.0" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Editor gráfico: un documento tiene hojas y cada hoja, objetos representables. Texto, objeto geométrico y grupo heredan de objeto representable, y el grupo contiene dos o más objetos representables</title><rect x="-14.0" y="-14.0" width="904.0" height="421.0" fill="#ffffff"/><rect x="0.0" y="0.0" width="140.0" height="112.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="70.0" y="18.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Documento</text>
+<path d="M0.0 26.0 L140.0 26.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="9.0" y="42.0" font-size="13" text-anchor="start" fill="#1f2933">- nombre: string</text>
+<text x="9.0" y="59.0" font-size="13" text-anchor="start" fill="#1f2933">- ubicacion: string</text>
+<path d="M0.0 69.0 L140.0 69.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="9.0" y="85.0" font-size="13" text-anchor="start" fill="#1f2933">+ agregarHoja(h)</text>
+<text x="9.0" y="102.0" font-size="13" text-anchor="start" fill="#1f2933">+ quitarHoja(h)</text>
+<rect x="220.0" y="0.0" width="140.0" height="112.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="290.0" y="18.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Hoja</text>
+<path d="M220.0 26.0 L360.0 26.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="229.0" y="42.0" font-size="13" text-anchor="start" fill="#1f2933">- tamanio: Tamanio</text>
+<path d="M220.0 52.0 L360.0 52.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="229.0" y="68.0" font-size="13" text-anchor="start" fill="#1f2933">+ agregar(o)</text>
+<text x="229.0" y="85.0" font-size="13" text-anchor="start" fill="#1f2933">+ quitar(o)</text>
+<text x="229.0" y="102.0" font-size="13" text-anchor="start" fill="#1f2933">+ dibujar()</text>
+<rect x="440.0" y="0.0" width="170.0" height="112.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="525.0" y="18.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold" font-style="italic">ObjetoRepresentable</text>
+<path d="M440.0 26.0 L610.0 26.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="449.0" y="42.0" font-size="13" text-anchor="start" fill="#1f2933"># posicion: Punto</text>
+<text x="449.0" y="59.0" font-size="13" text-anchor="start" fill="#1f2933"># tamanio: Tamanio</text>
+<path d="M440.0 69.0 L610.0 69.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="449.0" y="85.0" font-size="13" text-anchor="start" fill="#1f2933">+ mover(p: Punto)</text>
+<text x="449.0" y="102.0" font-size="13" text-anchor="start" fill="#1f2933" font-style="italic">+ dibujar()</text>
+<rect x="220.0" y="200.0" width="150.0" height="95.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="295.0" y="218.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Texto</text>
+<path d="M220.0 226.0 L370.0 226.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="229.0" y="242.0" font-size="13" text-anchor="start" fill="#1f2933">- contenido: string</text>
+<text x="229.0" y="259.0" font-size="13" text-anchor="start" fill="#1f2933">- formato: Formato</text>
+<path d="M220.0 269.0 L370.0 269.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="229.0" y="285.0" font-size="13" text-anchor="start" fill="#1f2933">+ dibujar()</text>
+<rect x="440.0" y="200.0" width="170.0" height="78.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="525.0" y="218.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold" font-style="italic">ObjetoGeometrico</text>
+<path d="M440.0 226.0 L610.0 226.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="449.0" y="242.0" font-size="13" text-anchor="start" fill="#1f2933"># color: Color</text>
+<path d="M440.0 252.0 L610.0 252.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="449.0" y="268.0" font-size="13" text-anchor="start" fill="#1f2933">+ cambiarColor(c)</text>
+<rect x="680.0" y="200.0" width="150.0" height="115.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="755.0" y="218.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Grupo</text>
+<path d="M680.0 226.0 L830.0 226.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M680.0 238.0 L830.0 238.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="689.0" y="254.0" font-size="13" text-anchor="start" fill="#1f2933">+ agregar(o)</text>
+<text x="689.0" y="271.0" font-size="13" text-anchor="start" fill="#1f2933">+ desagrupar()</text>
+<text x="689.0" y="288.0" font-size="13" text-anchor="start" fill="#1f2933">+ mover(p: Punto)</text>
+<text x="689.0" y="305.0" font-size="13" text-anchor="start" fill="#1f2933">+ dibujar()</text>
+<path d="M158.0 46.0 L220.0 46.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="140.0,46.0 149.0,51.5 158.0,46.0 149.0,40.5" fill="#1f2933" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="162.0" y="40.0" font-size="12" text-anchor="start" fill="#1f2933">1</text>
+<text x="215.0" y="40.0" font-size="12" text-anchor="end" fill="#1f2933">1..*</text>
+<path d="M378.0 46.0 L440.0 46.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="360.0,46.0 369.0,51.5 378.0,46.0 369.0,40.5" fill="#1f2933" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="382.0" y="40.0" font-size="12" text-anchor="start" fill="#1f2933">1</text>
+<text x="435.0" y="40.0" font-size="12" text-anchor="end" fill="#1f2933">*</text>
+<path d="M525.0 170.0 L525.0 127.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="525.0,112.0 516.5,127.0 533.5,127.0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M295.0 170.0 L755.0 170.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M295.0 170.0 L295.0 200.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M525.0 170.0 L525.0 200.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M755.0 170.0 L755.0 200.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M848.0 260.0 L876.0 260.0 L876.0 46.0 L610.0 46.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M621.0 52.0 L610.0 46.0 L621.0 40.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="830.0,260.0 839.0,265.5 848.0,260.0 839.0,254.5" fill="#ffffff" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="850.0" y="253.0" font-size="12" text-anchor="start" fill="#1f2933">0..1</text>
+<text x="622.0" y="39.0" font-size="12" text-anchor="start" fill="#1f2933">2..*</text>
+<text x="753.0" y="39.0" font-size="12" text-anchor="middle" fill="#1f2933">contiene</text>
+<rect x="263.0" y="367.0" width="92.0" height="26.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="309.0" y="385.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Circulo</text>
+<rect x="371.0" y="367.0" width="92.0" height="26.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="417.0" y="385.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Elipse</text>
+<rect x="479.0" y="367.0" width="92.0" height="26.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="525.0" y="385.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Rectangulo</text>
+<rect x="587.0" y="367.0" width="92.0" height="26.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="633.0" y="385.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Linea</text>
+<rect x="695.0" y="367.0" width="92.0" height="26.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="741.0" y="385.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Cuadrado</text>
+<path d="M525.0 341.0 L525.0 293.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="525.0,278.0 516.5,293.0 533.5,293.0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M309.0 341.0 L741.0 341.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M309.0 341.0 L309.0 367.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M417.0 341.0 L417.0 367.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M525.0 341.0 L525.0 367.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M633.0 341.0 L633.0 367.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M741.0 341.0 L741.0 367.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/></svg>

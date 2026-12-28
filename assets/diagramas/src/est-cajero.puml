@@ -1,0 +1,33 @@
+@startuml
+!include _estilo.iuml
+skinparam roundCorner 22
+hide empty description
+state "Apagado" as A
+state "Autochequeo" as C
+state "En espera" as E
+state "Mantenimiento" as M
+state "Fuera de servicio" as F
+state "Servicio al cliente" as S {
+  state "Autenticación" as S1
+  state "Seleccionar transacción" as S2
+  state "Realizar transacción" as S3
+  [*] -right-> S1
+  S1 -right-> S2
+  S2 -right-> S3
+  S3 -right-> [*]
+}
+[*] -right-> A
+A --> C : prender /\niniciar
+C --> E : chequeoExitoso
+C --> F : errorEnChequeo
+E --> A : apagar /\nfinalizar
+E -right-> M : servicio
+M --> C
+M -right-> F : errorMantenimiento
+F --> M : enServicio
+F --> A : apagar
+E --> S : tarjetaInsertada
+S --> E : cancelar
+S --> E : éxito
+S --> F : error
+@enduml

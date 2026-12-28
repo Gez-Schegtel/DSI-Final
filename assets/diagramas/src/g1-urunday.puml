@@ -1,0 +1,61 @@
+@startsalt
+skinparam defaultFontName "Liberation Sans"
+skinparam defaultFontSize 14
+{
+  {+
+    { <b>Bienal 2026</b> | . | <u>Avisos (2)</u> }
+    ==
+    { [Sáb 18] | [Dom 19] | [Lun 20] }
+    { Escenario | ^Todos^ }
+    { Tipo | ^Todos^ }
+    {^"10:00 a 11:30"
+      { <b>Taller de talla en madera</b> }
+      { Escenario 2 · Parque 2 de Febrero }
+      { <u>Ver detalle</u> }
+    }
+    {^"12:00 a 13:00"
+      { <b>Conferencia: arte y espacio</b> }
+      { Domo del Centenario }
+      { <u>Ver detalle</u> }
+    }
+    ==
+    { <b>Grilla</b> | <u>Esculturas</u> | <u>Votar</u> | <u>Perfil</u> }
+  } | {+
+    { <u>Volver</u> | . | [<&bell> Avisarme] }
+    ==
+    { <b>Taller de talla en madera</b> }
+    { Sábado 18 de julio, 10:00 a 11:30 }
+    { Escenario 2 · <u>Ver en el mapa</u> }
+    { Dicta: M. Fernández }
+    ==
+    { <b>¿Cómo te avisamos?</b> }
+    { [X] Notificación de la aplicación }
+    { [ ] WhatsApp }
+    { [ ] Correo electrónico }
+    { Cuándo | ^1 hora antes^ }
+    { [Guardar aviso] }
+  } | {+
+    { <u>Volver</u> | . | Obra 3 de 10 }
+    ==
+    {+
+      { . }
+      { <b>   Foto de la obra (1 de 4)   </b> }
+      { . }
+    }
+    { <b>Raíces del monte</b> }
+    { A. Costa · Uruguay }
+    { Urunday y hierro. Habla de la }
+    { memoria del monte chaqueño. }
+    { [Anterior] | [Siguiente] }
+    { [Votar esta escultura] }
+  } | {+
+    { <b>Confirmá tu voto</b> }
+    ==
+    { Vas a votar por: }
+    { <b>Raíces del monte</b>, de A. Costa }
+    { Tenés <b>un solo voto</b> y }
+    { no se puede cambiar. }
+    { [Confirmar voto] | [Volver] }
+  }
+}
+@endsalt

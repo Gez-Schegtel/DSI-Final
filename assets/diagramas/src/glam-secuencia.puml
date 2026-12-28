@@ -1,0 +1,47 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+actor "Interesado" as A
+participant ":UISolicitarCita" as UI
+participant ":CTRLSolicitarCita" as C
+participant ":GlamEventos" as S
+create C
+A --> C : create()
+activate C
+create UI
+C --> UI : create()
+ref over C, S : Buscar turnos\ndisponibles\n(devuelve LTD)
+C -> UI ++ : mostrarTurnos(LTD)
+UI -> A : turnos disponibles
+A --> UI : turno elegido
+UI -> C : elegirTurno(t)
+deactivate UI
+C -> S ++ : getTiposEvento()
+return LTE
+C -> S ++ : getServicios()
+return LS
+C -> UI ++ : pedirDatos(LTE, LS)
+UI -> A : formulario
+A --> UI : contacto y datos\ndel evento
+UI -> C : ingresarDatos(contacto, datos)
+deactivate UI
+ref over C, S : Buscar lugares\ndisponibles\n(devuelve LLD)
+C -> UI ++ : mostrarLugares(LLD)
+UI -> A : lugares disponibles
+A --> UI : lugares elegidos
+UI -> C : elegirLugares(LE)
+deactivate UI
+C -> UI ++ : mostrarResumen(resumen)
+UI -> A : resumen
+A --> UI : confirma
+UI -> C : confirmar()
+deactivate UI
+ref over C, S : Registrar cita\n(devuelve c)
+C -> UI ++ : mostrarConfirmacion(c)
+UI -> A : número y fecha de la cita
+deactivate UI
+C -> UI : destroy()
+destroy UI
+destroy C
+@enduml

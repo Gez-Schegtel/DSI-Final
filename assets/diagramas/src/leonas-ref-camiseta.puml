@@ -1,0 +1,23 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+participant ":CTRLModificarCamiseta" as C
+participant ":LDS" as S
+participant "j: Jugadora" as J
+participant "h: HistoriaJugadora" as H
+participant "h2: HistoriaJugadora" as H2
+participant "cat: Categoria" as K
+C -> S ++ : modificarCamiseta(j, nro)
+S -> J ++ : cambiarCamiseta(nro, hoy)
+J -> H : cerrar(hoy)
+J -> H ++ : getCategoria()
+return cat
+create H2
+J --> H2 : create(hoy, nro, h)
+J -> J : addHistoria(h2)
+J -> K : addHistoria(h2)
+deactivate J
+S --> C
+deactivate S
+@enduml

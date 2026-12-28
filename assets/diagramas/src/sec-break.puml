@@ -1,0 +1,26 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+participant ":CTRLNuevoAnalisis" as C
+participant ":CliLab" as S
+participant "LTM(*): Medico" as LM
+participant "LTP(*): Paciente" as LP
+participant "LTA(*): Analisis" as LA
+C -> S ++ : registrarAnalisis(matricula, dni, fecha)
+S -> LM ++ : get(matricula)
+return m
+break no existe m
+  S --> C : falso
+end
+S -> LP ++ : get(dni)
+return p
+break no existe p
+  S --> C : falso
+end
+participant "a: Analisis" as A
+create A
+S --> A : create(m, p, fecha)
+S -> LA : add(a)
+return verdadero
+@enduml

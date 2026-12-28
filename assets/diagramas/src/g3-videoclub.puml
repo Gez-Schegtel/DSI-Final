@@ -1,0 +1,20 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+participant ":Videoclub" as V
+participant "s: Socio" as S
+participant "v: Video" as W
+participant "prestamo: Prestamo" as P
+[-> V ++ : prestar(v, s)
+V -> S ++ : verifSituacion()
+return true
+V -> W ++ : verifDisponibilidad()
+return true
+create P
+V --> P : create()
+V -> P ++ : registrarPrestamo(v, s)
+return true
+[<-- V : prestamo
+deactivate V
+@enduml

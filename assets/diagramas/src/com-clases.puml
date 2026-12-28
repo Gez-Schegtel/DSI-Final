@@ -1,0 +1,103 @@
+@startuml
+!include _estilo.iuml
+class UISolicitarCompra {
+  + create()
+  + mostrarGrupos(LG, LA)
+  + mostrarProyectos(LP)
+  + mostrarRubros(LR)
+  + mostrarArticulos(LAr)
+  + pedirProveedores(total, LPv)
+  + mostrarParcial(LI, total)
+  + mostrarResumen(LI, total)
+  + mostrarConfirmacion(sol)
+}
+class CTRLSolicitarCompra {
+  + create()
+  + elegirGrupo(g, a)
+  + elegirProyecto(p)
+  + elegirRubro(r)
+  + ingresarArticulo(art, d)
+  + sugerirProveedores(LPS)
+  + terminar()
+  + confirmar()
+}
+class CTRLSesion {
+  + getResponsable()
+}
+class SecretariaCyT {
+  - nombre: string
+  + getAreas()
+  + getRubros()
+  + getProveedores()
+  + agregarSolicitud(g, p, a, LI)
+}
+class Responsable {
+  - legajo: int
+  - nombre: string
+  - email: string
+  + getGrupos()
+}
+class Grupo {
+  - sigla: string
+  - nombre: string
+  - habilitado: boolean
+  + getProyectos()
+}
+class Proyecto {
+  - codigo: int
+  - nombre: string
+}
+class AreaPatrimonio {
+  - codigo: int
+  - nombre: string
+}
+class Solicitud {
+  - numero: int
+  - fecha: Date
+  - estado: string
+  + create(g, p, a)
+  + agregarItem(art, d, LPS)
+  + getTotal()
+}
+class ItemSolicitud {
+  - codigoComprar: string
+  - descripcion: string
+  - cantidad: int
+  - precioUnitario: decimal
+  + create(art, d, LPS)
+  + getTotal()
+}
+class Rubro {
+  - codigo: int
+  - nombre: string
+  + getArticulos()
+}
+class Articulo {
+  - codigo: int
+  - nombre: string
+  - inventariable: boolean
+}
+class Proveedor {
+  - cuit: string
+  - razonSocial: string
+  - email: string
+}
+UISolicitarCompra "1" - "1" CTRLSolicitarCompra
+CTRLSolicitarCompra "1" -> "1" SecretariaCyT
+CTRLSolicitarCompra "1" --> "1" CTRLSesion
+CTRLSesion "1" --> "1" Responsable : autenticó a
+Responsable "1" --> "1..*" Grupo : está a cargo de
+Grupo "1" --> "*" Proyecto : lleva adelante
+SecretariaCyT "1" *--> "*" Grupo : habilita
+SecretariaCyT "1" *--> "*" Solicitud : recibe
+SecretariaCyT "1" *--> "*" AreaPatrimonio : conoce
+SecretariaCyT "1" *--> "*" Rubro : clasifica por
+SecretariaCyT "1" *--> "*" Proveedor : registra
+Solicitud "*" --> "1" Grupo : la pide
+Solicitud "*" --> "1" Proyecto : es para
+Solicitud "*" --> "1" AreaPatrimonio : se imputa a
+Solicitud "1" *--> "1..*" ItemSolicitud : detalla
+Rubro "1" *--> "1..*" Articulo : agrupa
+ItemSolicitud "*" --> "1" Articulo : pide
+ItemSolicitud "*" --> "3..*" Proveedor : sugiere
+@enduml

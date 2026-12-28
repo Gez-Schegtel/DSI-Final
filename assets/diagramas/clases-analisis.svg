@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="545" height="149" viewBox="-18.7 -4.0 544.7 148.6" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Íconos de las clases de análisis: frontera, control y entidad</title><rect x="-18.7" y="-4.0" width="544.7" height="148.6" fill="#ffffff"/><circle cx="60" cy="42" r="24" fill="#ffffff" stroke="#1f2933" stroke-width="1.8"/><path d="M36 42 H12 M12 20 V64" fill="#ffffff" stroke="#1f2933" stroke-width="1.8"/>
+<text x="52.0" y="92.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Frontera</text>
+<text x="52.0" y="111.0" font-size="12" text-anchor="middle" fill="#1f2933">«boundary»</text>
+<text x="52.0" y="127.0" font-size="12" text-anchor="middle" fill="#1f2933">habla con los actores</text>
+<circle cx="250" cy="42" r="24" fill="#ffffff" stroke="#1f2933" stroke-width="1.8"/><path d="M258 10 L248 18 L258 26" fill="none" stroke="#1f2933" stroke-width="1.8"/>
+<text x="250.0" y="92.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Control</text>
+<text x="250.0" y="111.0" font-size="12" text-anchor="middle" fill="#1f2933">«control»</text>
+<text x="250.0" y="127.0" font-size="12" text-anchor="middle" fill="#1f2933">coordina y secuencia</text>
+<circle cx="445" cy="42" r="24" fill="#ffffff" stroke="#1f2933" stroke-width="1.8"/><path d="M421 66 H469" fill="#ffffff" stroke="#1f2933" stroke-width="1.8"/>
+<text x="445.0" y="92.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Entidad</text>
+<text x="445.0" y="111.0" font-size="12" text-anchor="middle" fill="#1f2933">«entity»</text>
+<text x="445.0" y="127.0" font-size="12" text-anchor="middle" fill="#1f2933">información de larga vida</text></svg>

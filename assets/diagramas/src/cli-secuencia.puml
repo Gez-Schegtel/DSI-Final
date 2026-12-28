@@ -1,0 +1,45 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+actor "Auxiliar\nadministrativo" as A
+participant ":UIProgramarPago" as UI
+participant ":CTRLProgramarPago" as C
+participant ":Clivixa" as S
+participant "emp: Empresa" as E
+participant ":PasarelaCorreo" as M
+create C
+A --> C : create()
+activate C
+create UI
+C --> UI : create()
+ref over C, E : Buscar proveedores con deuda\n(devuelve LPR)
+C -> UI ++ : mostrarProveedores(LPR)
+UI -> A : proveedores con deuda
+A --> UI : proveedor elegido
+UI -> C : elegirProveedor(prov)
+deactivate UI
+ref over C, E : Buscar facturas pendientes\n(devuelve LF)
+C -> S ++ : getMediosPago()
+return LM
+C -> UI ++ : mostrarFacturas(LF, LM)
+UI -> A : importes y vencimientos
+A --> UI : facturas, medio y fecha
+UI -> C : elegirFacturas(LFS, mp, fecha)
+deactivate UI
+ref over C, E : Calcular retenciones\n(devuelve LR)
+C -> UI ++ : mostrarResumen(LFS, LR, neto)
+UI -> A : total, retenciones y neto
+A --> UI : confirma
+UI -> C : confirmar()
+deactivate UI
+ref over C, E : Registrar pago\n(devuelve pa)
+C -> M ++ : enviar(gerente.email, pa)
+return verdadero
+C -> UI ++ : mostrarConfirmacion(pa)
+UI -> A : número, pendiente de autorización
+deactivate UI
+C -> UI : destroy()
+destroy UI
+destroy C
+@enduml

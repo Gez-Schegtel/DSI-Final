@@ -1,0 +1,30 @@
+@startuml
+!include _estilo.iuml
+class UIInvitarAmigos <<Cliente>> {
+  + mostrarAmigos(): void
+}
+class Amigo {
+  - nombre: string
+  + getNombre(): string
+  + getFoto(): Foto
+}
+interface Foto <<Sujeto>> {
+  + dibujar(): void
+}
+class FotoProxy <<Proxy>> {
+  - url: string
+  + FotoProxy(url: string)
+  + dibujar(): void
+}
+class FotoReal <<Sujeto real>> {
+  - imagen: byte[*]
+  + FotoReal(url: string)
+  - descargar(url: string): void
+  + dibujar(): void
+}
+UIInvitarAmigos "1" -right-> "*" Amigo : - amigos
+Amigo "1" -right-> "1" Foto : - foto
+Foto <|.. FotoProxy
+Foto <|.. FotoReal
+FotoProxy "1" -right-> "0..1" FotoReal : - real
+@enduml

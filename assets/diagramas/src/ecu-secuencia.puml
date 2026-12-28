@@ -1,0 +1,48 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+participant ":ClubEcuestre" as S
+participant "LSO(*): Socio" as LS
+participant "so: Socio" as SO
+participant "LCU(i): Cuota" as Q
+participant "LC(*): Curso" as LC
+participant "cur: Curso" as K
+participant "ins: Inscripcion" as I
+[-> S ++ : InscribirACursoPorDNI(\ndni, nombreCurso)
+S -> LS ++ : get(dni)
+return so
+alt so ≠ nada
+  S -> SO ++ : estaAlDia()
+  loop por cada cuota i
+    SO -> Q ++ : estaPaga()
+    return paga
+  end
+  return alDia
+  alt alDia = verdadero
+    S -> LC ++ : get(nombreCurso)
+    return cur
+    alt cur ≠ nada
+      S -> K ++ : hayCupo()
+      return hay
+      alt hay = verdadero
+        S -> K ++ : inscribir(so, hoy)
+        create I
+        K --> I : create(so, hoy)
+        K -> K : add(ins)
+        return ins
+        [<-- S : ins
+      else
+        [<-- S : "No queda cupo"
+      end
+    else
+      [<-- S : "El curso no existe"
+    end
+  else
+    [<-- S : "Tiene cuotas impagas"
+  end
+else
+  [<-- S : "No es socio"
+end
+deactivate S
+@enduml

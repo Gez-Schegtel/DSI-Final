@@ -1,0 +1,44 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+actor "Cliente" as A
+participant ":UIContratarSuscripcion" as UI
+participant ":CTRLContratarSuscripcion" as C
+participant ":CTRLSesion" as CS
+participant ":Musculo" as S
+participant "su: Suscripcion" as SU
+participant ":EntidadFinanciera" as EF
+create C
+A --> C : create()
+activate C
+create UI
+C --> UI : create()
+C -> CS ++ : getUsuario()
+return cli
+C -> S ++ : getSuscripciones()
+return LS
+C -> S ++ : getFormasPago()
+return LF
+C -> UI ++ : mostrarSuscripciones(LS, LF)
+UI -> A : tipos, precios y formas de pago
+A --> UI : suscripción y forma de pago
+UI -> C : elegirSuscripcion(su, fp)
+deactivate UI
+C -> SU ++ : getPrecio()
+return monto
+C -> UI ++ : pedirDatosPago(monto)
+UI -> A : monto y formulario
+A --> UI : datos de pago y confirma
+UI -> C : ingresarDatosPago(dp)
+deactivate UI
+C -> EF ++ : autorizarPago(dp, monto)
+return nroTr
+ref over C, S : Registrar suscripción\n(devuelve sc)
+C -> UI ++ : mostrarConfirmacion(sc)
+UI -> A : suscripción activa
+deactivate UI
+C -> UI : destroy()
+destroy UI
+destroy C
+@enduml

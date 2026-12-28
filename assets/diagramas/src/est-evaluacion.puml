@@ -1,0 +1,21 @@
+@startuml
+!include _estilo.iuml
+skinparam roundCorner 22
+hide empty description
+state "En definición" as D : agregar ítem
+state "Habilitada" as H
+state "En curso" as C : poner nota(ítem, valor)\nguardar
+state "Publicada" as P : agregar observación
+state "Notificada" as N : comentar
+state "Aprobada" as A
+state "Rechazada" as R
+[*] --> D : crear
+D --> H : completar ítems
+H --> C : poner nota(ítem, valor)
+C --> P : publicar\n[todos los ítems con nota]
+P --> N : notificarse
+N --> A : aprobar
+N --> R : rechazar
+A --> [*]
+R --> [*]
+@enduml

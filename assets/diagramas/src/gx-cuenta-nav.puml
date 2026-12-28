@@ -1,0 +1,14 @@
+@startuml
+!include _estilo.iuml
+skinparam roundCorner 22
+hide empty description
+left to right direction
+state "Ingresar" as I
+state "Clientes" as C : ordenar / reordenar la lista\nfiltrar por zona / actualizar la lista
+state "Cuenta del cliente" as D : filtrar facturas / actualizar el detalle
+[*] --> I
+I --> C : ingresar\n[datos válidos]
+C --> D : elegir cliente
+D --> C : volver
+C --> [*] : salir
+@enduml

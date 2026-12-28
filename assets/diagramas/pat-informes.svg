@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="828" height="559" viewBox="-14.0 -14.0 828.0 559.0" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Exportación de informes con Abstract Factory: cada columna es una familia (PDF, HTML, Excel) y cada fábrica crea solo los elementos de su columna</title><rect x="-14.0" y="-14.0" width="828.0" height="559.0" fill="#ffffff"/><rect x="0.0" y="0.0" width="230.0" height="79.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="115.0" y="16.0" font-size="12" text-anchor="middle" fill="#1f2933">«Cliente»</text>
+<text x="115.0" y="33.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">GeneradorInforme</text>
+<path d="M0.0 41.0 L230.0 41.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M0.0 53.0 L230.0 53.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="9.0" y="69.0" font-size="13" text-anchor="start" fill="#1f2933">+ generar(datos: Datos): Informe</text>
+<rect x="0.0" y="118.0" width="230.0" height="113.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="115.0" y="134.0" font-size="12" text-anchor="middle" fill="#1f2933">«Fábrica abstracta»</text>
+<text x="115.0" y="151.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold" font-style="italic">FabricaInforme</text>
+<path d="M0.0 159.0 L230.0 159.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M0.0 171.0 L230.0 171.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="9.0" y="187.0" font-size="13" text-anchor="start" fill="#1f2933" font-style="italic">+ crearEncabezado(): Encabezado</text>
+<text x="9.0" y="204.0" font-size="13" text-anchor="start" fill="#1f2933" font-style="italic">+ crearTabla(): Tabla</text>
+<text x="9.0" y="221.0" font-size="13" text-anchor="start" fill="#1f2933" font-style="italic">+ crearGrafico(): Grafico</text>
+<path d="M115.0 79.0 L115.0 118.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M121.0 107.0 L115.0 118.0 L109.0 107.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="123.0" y="96.0" font-size="12" text-anchor="start" fill="#1f2933">- fabrica</text>
+<text x="107.0" y="112.0" font-size="12" text-anchor="end" fill="#1f2933">1</text>
+<rect x="300.0" y="160.0" width="140.0" height="41.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="370.0" y="176.0" font-size="12" text-anchor="middle" fill="#1f2933">«Fábrica concreta»</text>
+<text x="370.0" y="193.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">FabricaPDF</text>
+<rect x="480.0" y="160.0" width="140.0" height="41.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="550.0" y="176.0" font-size="12" text-anchor="middle" fill="#1f2933">«Fábrica concreta»</text>
+<text x="550.0" y="193.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">FabricaHTML</text>
+<rect x="660.0" y="160.0" width="140.0" height="41.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="730.0" y="176.0" font-size="12" text-anchor="middle" fill="#1f2933">«Fábrica concreta»</text>
+<text x="730.0" y="193.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">FabricaExcel</text>
+<path d="M370.0 160.0 L370.0 140.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M550.0 160.0 L550.0 140.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M730.0 160.0 L730.0 140.0 L245.0 140.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="230.0,140.0 245.0,148.5 245.0,131.5" fill="#ffffff" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<rect x="60.0" y="268.0" width="170.0" height="79.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="145.0" y="284.0" font-size="12" text-anchor="middle" fill="#1f2933">«Producto abstracto»</text>
+<text x="145.0" y="301.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold" font-style="italic">Encabezado</text>
+<path d="M60.0 309.0 L230.0 309.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M60.0 321.0 L230.0 321.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="69.0" y="337.0" font-size="13" text-anchor="start" fill="#1f2933" font-style="italic">+ dibujar(): void</text>
+<rect x="300.0" y="296.0" width="140.0" height="41.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="370.0" y="312.0" font-size="12" text-anchor="middle" fill="#1f2933">«Producto»</text>
+<text x="370.0" y="329.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">EncabezadoPDF</text>
+<rect x="480.0" y="296.0" width="140.0" height="41.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="550.0" y="312.0" font-size="12" text-anchor="middle" fill="#1f2933">«Producto»</text>
+<text x="550.0" y="329.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">EncabezadoHTML</text>
+<rect x="660.0" y="296.0" width="140.0" height="41.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="730.0" y="312.0" font-size="12" text-anchor="middle" fill="#1f2933">«Producto»</text>
+<text x="730.0" y="329.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">EncabezadoExcel</text>
+<path d="M370.0 296.0 L370.0 280.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M550.0 296.0 L550.0 280.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M730.0 296.0 L730.0 280.0 L245.0 280.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="230.0,280.0 245.0,288.5 245.0,271.5" fill="#ffffff" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<rect x="60.0" y="360.0" width="170.0" height="79.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="145.0" y="376.0" font-size="12" text-anchor="middle" fill="#1f2933">«Producto abstracto»</text>
+<text x="145.0" y="393.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold" font-style="italic">Tabla</text>
+<path d="M60.0 401.0 L230.0 401.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M60.0 413.0 L230.0 413.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="69.0" y="429.0" font-size="13" text-anchor="start" fill="#1f2933" font-style="italic">+ dibujar(): void</text>
+<rect x="300.0" y="388.0" width="140.0" height="41.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="370.0" y="404.0" font-size="12" text-anchor="middle" fill="#1f2933">«Producto»</text>
+<text x="370.0" y="421.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">TablaPDF</text>
+<rect x="480.0" y="388.0" width="140.0" height="41.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="550.0" y="404.0" font-size="12" text-anchor="middle" fill="#1f2933">«Producto»</text>
+<text x="550.0" y="421.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">TablaHTML</text>
+<rect x="660.0" y="388.0" width="140.0" height="41.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="730.0" y="404.0" font-size="12" text-anchor="middle" fill="#1f2933">«Producto»</text>
+<text x="730.0" y="421.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">TablaExcel</text>
+<path d="M370.0 388.0 L370.0 372.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M550.0 388.0 L550.0 372.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M730.0 388.0 L730.0 372.0 L245.0 372.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="230.0,372.0 245.0,380.5 245.0,363.5" fill="#ffffff" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<rect x="60.0" y="452.0" width="170.0" height="79.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="145.0" y="468.0" font-size="12" text-anchor="middle" fill="#1f2933">«Producto abstracto»</text>
+<text x="145.0" y="485.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold" font-style="italic">Grafico</text>
+<path d="M60.0 493.0 L230.0 493.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M60.0 505.0 L230.0 505.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="69.0" y="521.0" font-size="13" text-anchor="start" fill="#1f2933" font-style="italic">+ dibujar(): void</text>
+<rect x="300.0" y="480.0" width="140.0" height="41.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="370.0" y="496.0" font-size="12" text-anchor="middle" fill="#1f2933">«Producto»</text>
+<text x="370.0" y="513.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">GraficoPDF</text>
+<rect x="480.0" y="480.0" width="140.0" height="41.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="550.0" y="496.0" font-size="12" text-anchor="middle" fill="#1f2933">«Producto»</text>
+<text x="550.0" y="513.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">GraficoHTML</text>
+<rect x="660.0" y="480.0" width="140.0" height="41.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="730.0" y="496.0" font-size="12" text-anchor="middle" fill="#1f2933">«Producto»</text>
+<text x="730.0" y="513.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">GraficoExcel</text>
+<path d="M370.0 480.0 L370.0 464.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M550.0 480.0 L550.0 464.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M730.0 480.0 L730.0 464.0 L245.0 464.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="230.0,464.0 245.0,472.5 245.0,455.5" fill="#ffffff" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M312.0 201.0 L312.0 240.0 L286.0 240.0 L286.0 500.5" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<path d="M286.0 316.5 L300.0 316.5" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M289.0 310.5 L300.0 316.5 L289.0 322.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M286.0 408.5 L300.0 408.5" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M289.0 402.5 L300.0 408.5 L289.0 414.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M286.0 500.5 L300.0 500.5" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M289.0 494.5 L300.0 500.5 L289.0 506.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="320.0" y="236.0" font-size="12" text-anchor="start" fill="#1f2933">«create»</text>
+<path d="M492.0 201.0 L492.0 240.0 L466.0 240.0 L466.0 500.5" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<path d="M466.0 316.5 L480.0 316.5" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M469.0 310.5 L480.0 316.5 L469.0 322.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M466.0 408.5 L480.0 408.5" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M469.0 402.5 L480.0 408.5 L469.0 414.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M466.0 500.5 L480.0 500.5" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M469.0 494.5 L480.0 500.5 L469.0 506.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="500.0" y="236.0" font-size="12" text-anchor="start" fill="#1f2933">«create»</text>
+<path d="M672.0 201.0 L672.0 240.0 L646.0 240.0 L646.0 500.5" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<path d="M646.0 316.5 L660.0 316.5" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M649.0 310.5 L660.0 316.5 L649.0 322.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M646.0 408.5 L660.0 408.5" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M649.0 402.5 L660.0 408.5 L649.0 414.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M646.0 500.5 L660.0 500.5" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M649.0 494.5 L660.0 500.5 L649.0 506.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="680.0" y="236.0" font-size="12" text-anchor="start" fill="#1f2933">«create»</text></svg>

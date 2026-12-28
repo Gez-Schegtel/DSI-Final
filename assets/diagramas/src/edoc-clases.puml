@@ -1,0 +1,103 @@
+@startuml
+!include _estilo.iuml
+class Sistema {
+  + AddEvaluacionRealizada(evalRealizada: EvaluaciónRealizada)
+  + GetEvaluacion(año: Integer): Evaluación
+}
+class Evaluación {
+  - año: Integer
+  + BuscarPyREval(idEncuesta: Integer)
+  + GetPreguntas(): Pregunta
+}
+class Pregunta {
+  - descripPgta: String
+  + GetDescripcion(): String
+  + GetRespuestasPosibles(): Respuesta
+}
+class Respuesta {
+  - descripRta: String
+  + GetDescripcion(): String
+  + create()
+}
+class EvaluaciónRealizada {
+  - fecha: Date
+  - hora: Time
+  + Create()
+  + SetFechaHora(fecha, hora)
+  + NuevaRta(unaRespuesta: Respuesta)
+  + VerificarCompletitud(): Boolean
+  + SetDocente(docente: Docente)
+  + SetAlumno(alumno: Alumno)
+  + SetCursada(cursada: Cursada)
+}
+class Alumno {
+  - fechaIngreso: Date
+  + EstaEvalRealizada(evaluaciones: EvaluaciónRealizada, cursada: Cursada): Boolean
+  + GetCursadasSinEvaluacion(año): Cursada
+  + AddEvaluacionRealizada(evalRealizada: EvaluaciónRealizada)
+}
+class Cursada {
+  - año: Integer
+  - nivel: Integer
+  + GetDescMateriaDocente(): String
+  + SetEvaluacionRealizada(evalRealizada: EvaluaciónRealizada)
+  + GetAño()
+}
+class Materia {
+  - nombre
+  - carrera
+  + GetNombre()
+}
+class Docente {
+  - añoIngreso: Date
+  - cargo: String
+}
+class Director {
+  - fechaInicio: Date
+}
+class Persona {
+  - apellidoNombre: String
+  - legajo: Integer
+  - dni: Integer
+  + GetNombre(): String
+}
+class UIEvDoc {
+  + Create()
+  + MostrarOpciones(opciones: Evaluación)
+  + MostrarEvaluacionesPendientes(CursadasEvPendientes: Evaluación): Evaluación
+  + MostrarEvaluacionConPyR(evaluacion: Evaluación)
+  + SeleccionarRta(unaRespuesta: Respuesta)
+  + ConfirmarGuardado(finalizada: Boolean)
+}
+class CTRLEvDoc {
+  + Create()
+  + mostrarEvaluaciones(unaEvaluacion: Evaluación)
+  + RtaSeleccionada(unaRespuesta: Respuesta)
+  + Destroy()
+}
+class CTRLSesion {
+  - usuarioAutenticado
+  + GetAlumnoAutenticado(): Persona
+}
+UIEvDoc "1" - "1" CTRLEvDoc
+CTRLEvDoc "1" - "1" CTRLSesion
+CTRLEvDoc -[hidden]down- Sistema
+Sistema "1" *--> "*" Evaluación
+Sistema "1" *--> "*" EvaluaciónRealizada
+Sistema "1" *--> "*" Alumno
+Sistema "1" *--> "*" Docente
+Sistema "1" *--> "*" Director
+Evaluación "1" *--> "*" Pregunta : compuesta de
+Pregunta "1" *-- "*" Respuesta : puede responderse con
+Evaluación "1" -- "*" EvaluaciónRealizada : a partir de
+Respuesta "1..*" -- "1" EvaluaciónRealizada : contesta
+Alumno "1" -- "*" EvaluaciónRealizada : por
+EvaluaciónRealizada "1..*" -- "1" Cursada : corresponde
+EvaluaciónRealizada "1" -- "1" Docente : es de un
+Alumno "1..*" -- "1..*" Cursada : está inscripto
+Docente "1" -- "1..*" Cursada : responsable de
+Cursada "1..*" -- "1" Materia
+Persona <|-- Alumno
+Persona <|-- Docente
+Persona <|-- Director
+@enduml

@@ -1,0 +1,93 @@
+@startuml
+!include _estilo.iuml
+class UIProgramarPago {
+  + create()
+  + mostrarProveedores(LPR)
+  + mostrarFacturas(LF, LM)
+  + mostrarResumen(LFS, LR, neto)
+  + mostrarConfirmacion(pa)
+}
+class CTRLProgramarPago {
+  + create()
+  + elegirProveedor(prov)
+  + elegirFacturas(LFS, mp, fecha)
+  + confirmar()
+}
+class Clivixa {
+  - direccion: string
+  + getMediosPago()
+  + agregarPago(emp, LFS, LR, mp, fecha)
+}
+class Empresa {
+  - cuit: string
+  - razonSocial: string
+  - rubro: string
+  - esAgenteRetencion: boolean
+  + getProveedoresConDeuda()
+  + getFacturasPendientes(prov)
+  + calcularRetenciones(total)
+  + add(pa)
+}
+class Proveedor {
+  - cuit: string
+  - razonSocial: string
+  - email: string
+  - cbu: string
+}
+class Factura {
+  - numero: string
+  - fecha: Date
+  - vencimiento: Date
+  - importe: decimal
+  + estaPendiente()
+  + esDe(prov)
+  + getProveedor()
+}
+class Pago {
+  - numero: int
+  - fecha: Date
+  - estado: string
+  + create(mp, fecha)
+  + add(f)
+  + add(r)
+  + getNeto()
+}
+class MedioPago {
+  - nombre: string
+}
+class Retencion {
+  - nroComprobante: string
+  - importe: decimal
+  + create(tr, importe)
+}
+class TipoRetencion {
+  - nombre: string
+  - organismo: string
+  - alicuota: decimal
+  - montoMinimo: decimal
+  + corresponde(total)
+  + calcular(total)
+}
+class Recibo {
+  - numero: string
+  - fecha: Date
+}
+class PasarelaCorreo {
+  + enviar(email, pa)
+}
+UIProgramarPago "1" - "1" CTRLProgramarPago
+CTRLProgramarPago "1" -> "1" Clivixa
+CTRLProgramarPago "1" --> "1" PasarelaCorreo : avisa
+Clivixa "1" *--> "9" Empresa : agrupa
+Clivixa "1" *--> "3" MedioPago : admite
+Empresa "*" --> "*" Proveedor : compra a
+Empresa "1" *--> "*" Factura : debe
+Empresa "1" *--> "*" Pago : programa
+Empresa "*" --> "*" TipoRetencion : aplica
+Factura "*" -> "1" Proveedor : la emite
+Pago "0..1" --> "1..*" Factura : cancela
+Pago "*" --> "1" MedioPago : con
+Pago "1" *--> "*" Retencion : descuenta
+Pago "1" *--> "0..1" Recibo : recibe
+Retencion "*" --> "1" TipoRetencion : es de
+@enduml

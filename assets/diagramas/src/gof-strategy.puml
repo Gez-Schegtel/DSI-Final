@@ -1,0 +1,22 @@
+@startuml
+!include _estilo.iuml
+class Contexto {
+  + setEstrategia(e: Estrategia): void
+  + operacion(): void
+}
+abstract class Estrategia {
+  + {abstract} ejecutarAlgoritmo(): void
+}
+class EstrategiaConcretaA {
+  + ejecutarAlgoritmo(): void
+}
+class EstrategiaConcretaB {
+  + ejecutarAlgoritmo(): void
+}
+Contexto o-right-> Estrategia : - estrategia
+Estrategia <|-- EstrategiaConcretaA
+Estrategia <|-- EstrategiaConcretaB
+note bottom of Contexto
+  estrategia.ejecutarAlgoritmo();
+end note
+@enduml

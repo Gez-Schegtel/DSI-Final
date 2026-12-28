@@ -1,0 +1,57 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+actor "Jefe de taller" as A
+participant ":UIArmarHoja" as UI
+participant ":CTRLArmarHoja" as C
+participant ":Fabrica" as S
+participant "LTP(i):\nPedido" as L
+participant "LPP(*):\nPedido" as R
+participant "p:\nPedido" as P
+participant "h: Hoja\nDeRuta" as H
+participant "LI(j):\nItemPedido" as I
+participant "tm:\nTipoMueble" as TM
+participant "t:\nTarea" as T
+participant "LT(*):\nTarea" as LT
+create C
+A --> C : create()
+activate C
+C -> S ++ : getPedidosPendientes()
+create R
+S --> R : create()
+loop por cada pedido i de LTP
+  S -> L ++ : estaPendiente()
+  return ok
+  opt ok
+    S -> R : add(i)
+  end
+end
+return LPP
+create UI
+C --> UI : create()
+activate UI
+C -> UI : mostrarPedidos(LPP)
+UI --> A : pedidos pendientes
+A --> UI : elige un pedido
+UI --> C : p
+create H
+C --> H : create(p, fecha)
+C -> H ++ : cargarPlantillas()
+H -> P ++ : getItems()
+return LI
+loop por cada ítem j de LI
+  H -> I ++ : getTipo()
+  return tm
+  H -> TM ++ : getTareasEstandar()
+  return LTE
+  loop por cada tarea estándar e de LTE
+    create T
+    H --> T : create(e)
+    H -> LT : add(t)
+  end
+end
+return
+C -> UI : mostrarTareas(h)
+UI --> A : tareas, duración y sección
+@enduml

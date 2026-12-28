@@ -1,0 +1,23 @@
+@startuml
+!include _estilo.iuml
+left to right direction
+hide empty description
+state "Ingreso" as I
+state "Mis eventos" as M
+state "Seguimiento" as S
+state "Detalle del servicio" as D
+state "Contrato" as C
+state "Pagos" as P
+state "Invitaciones" as V
+[*] --> I
+I --> I : [credenciales incorrectas]\n/ informar error
+I --> S : [tiene un evento]\n/ mostrar evento
+I --> M : [tiene varios]\n/ listar eventos
+M --> S : elegir evento
+S --> M : ver otro evento
+S --> D : elegir servicio
+S --> C
+S --> P
+S --> V
+S --> [*] : salir
+@enduml

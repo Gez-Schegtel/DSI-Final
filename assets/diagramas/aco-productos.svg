@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="922" height="440" viewBox="-18.0 -14.0 922.0 439.6" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Primera estructura: Consulta llama a Leo Productos, Leo Facturas, Trato Zona, Comparación, Imp. Estadística e Imp. Listado. Trato Zona llama a Busco Cliente y Sumo Zona/Pro. Comparación llama, según una decisión, a Prod. No Vend. y devuelve una marca de control</title><rect x="-18.0" y="-14.0" width="922.0" height="439.6" fill="#ffffff"/><rect x="372.0" y="0.0" width="150.0" height="42.0" rx="0" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="447.0" y="25.5" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">CONSULTA</text>
+<rect x="0.0" y="142.0" width="118.0" height="42.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="59.0" y="167.5" font-size="13" text-anchor="middle" fill="#1f2933">Leo Productos</text>
+<rect x="140.0" y="142.0" width="118.0" height="42.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="199.0" y="167.5" font-size="13" text-anchor="middle" fill="#1f2933">Leo Facturas</text>
+<rect x="312.0" y="142.0" width="110.0" height="42.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="367.0" y="167.5" font-size="13" text-anchor="middle" fill="#1f2933">Trato Zona</text>
+<rect x="470.0" y="142.0" width="112.0" height="42.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="526.0" y="167.5" font-size="13" text-anchor="middle" fill="#1f2933">Comparación</text>
+<rect x="640.0" y="142.0" width="122.0" height="42.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="701.0" y="167.5" font-size="13" text-anchor="middle" fill="#1f2933">Imp. Estadística</text>
+<rect x="786.0" y="142.0" width="104.0" height="42.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="838.0" y="167.5" font-size="13" text-anchor="middle" fill="#1f2933">Imp. Listado</text>
+<rect x="212.0" y="284.0" width="118.0" height="42.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="271.0" y="309.5" font-size="13" text-anchor="middle" fill="#1f2933">Busco Cliente</text>
+<rect x="356.0" y="284.0" width="118.0" height="42.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="415.0" y="309.5" font-size="13" text-anchor="middle" fill="#1f2933">Sumo Zona/Pro</text>
+<rect x="520.0" y="284.0" width="122.0" height="42.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="581.0" y="309.5" font-size="13" text-anchor="middle" fill="#1f2933">Prod. No Vend.</text>
+<path d="M384.0 42.0 L59.0 142.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M71.3 144.5 L59.0 142.0 L67.7 133.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M409.5 42.0 L199.0 142.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M211.5 142.7 L199.0 142.0 L206.4 131.9" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M435.0 42.0 L367.0 142.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M378.1 136.3 L367.0 142.0 L368.2 129.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M462.0 42.0 L526.0 142.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M525.1 129.5 L526.0 142.0 L515.0 136.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M492.0 42.0 L701.0 142.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M693.7 131.8 L701.0 142.0 L688.5 142.7" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M514.5 42.0 L838.0 142.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M829.3 133.0 L838.0 142.0 L825.7 144.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M339.5 184.0 L271.0 284.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M282.2 278.3 L271.0 284.0 L272.3 271.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M394.5 184.0 L415.0 284.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M418.7 272.0 L415.0 284.0 L406.9 274.4" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M526.0 192.0 L581.0 284.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M580.5 271.5 L581.0 284.0 L570.2 277.6" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M514.0 184 L526.0 176 L538.0 184 L526.0 192 Z" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<path d="M375.0 42 C375.0 72 474.0 72 474.0 45" fill="none" stroke="#1f2933" stroke-width="1.3"/>
+<path d="M469.0 52 L474.0 43 L479.0 52" fill="none" stroke="#1f2933" stroke-width="1.3"/>
+<path d="M190.0 88.1 L212.9 81.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M200.6 78.5 L212.9 81.0 L204.1 90.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<circle cx="190.0" cy="88.1" r="4" fill="#ffffff" stroke="#1f2933" stroke-width="1.2"/>
+<text x="198.2" y="76.1" font-size="12" text-anchor="end" fill="#1f2933">B</text>
+<path d="M262.6 97.4 L284.3 87.1" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M271.7 86.4 L284.3 87.1 L276.9 97.2" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<circle cx="262.6" cy="97.4" r="4" fill="#ffffff" stroke="#1f2933" stroke-width="1.2"/>
+<text x="268.7" y="84.5" font-size="12" text-anchor="end" fill="#1f2933">A</text>
+<path d="M397.0 74.8 L383.5 94.6" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M394.6 88.9 L383.5 94.6 L384.7 82.1" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<circle cx="397.0" cy="74.8" r="4" fill="#ffffff" stroke="#1f2933" stroke-width="1.2"/>
+<text x="381.2" y="81.4" font-size="12" text-anchor="end" fill="#1f2933">A</text>
+<path d="M390.0 131.2 L403.5 111.4" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M392.4 117.1 L403.5 111.4 L402.3 123.9" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<circle cx="390.0" cy="131.2" r="4" fill="#ffffff" stroke="#1f2933" stroke-width="1.2"/>
+<text x="405.9" y="132.6" font-size="12" text-anchor="start" fill="#1f2933">F</text>
+<path d="M490.7 110.9 L503.6 131.1" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M502.7 118.6 L503.6 131.1 L492.6 125.1" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<circle cx="490.7" cy="110.9" r="4" fill="#ffffff" stroke="#1f2933" stroke-width="1.2"/>
+<text x="487.9" y="132.0" font-size="12" text-anchor="end" fill="#1f2933">G</text>
+<path d="M511.4 95.1 L498.5 74.9" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M499.4 87.4 L498.5 74.9 L509.5 80.9" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<circle cx="511.4" cy="95.1" r="4" fill="#1f2933" stroke="#1f2933" stroke-width="1.2"/>
+<text x="514.2" y="82.0" font-size="12" text-anchor="start" fill="#1f2933">marca</text>
+<path d="M633.1 95.1 L654.7 105.5" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M647.4 95.3 L654.7 105.5 L642.2 106.1" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<circle cx="633.1" cy="95.1" r="4" fill="#ffffff" stroke="#1f2933" stroke-width="1.2"/>
+<text x="648.7" y="92.5" font-size="12" text-anchor="start" fill="#1f2933">F</text>
+<path d="M308.2 206.8 L294.6 226.6" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M305.8 220.9 L294.6 226.6 L295.9 214.1" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<circle cx="308.2" cy="206.8" r="4" fill="#ffffff" stroke="#1f2933" stroke-width="1.2"/>
+<text x="292.3" y="213.3" font-size="12" text-anchor="end" fill="#1f2933">C</text>
+<path d="M301.0 263.2 L314.5 243.4" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M303.4 249.1 L314.5 243.4 L313.3 255.9" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<circle cx="301.0" cy="263.2" r="4" fill="#ffffff" stroke="#1f2933" stroke-width="1.2"/>
+<text x="316.8" y="264.7" font-size="12" text-anchor="start" fill="#1f2933">D</text>
+<path d="M388.6 219.9 L393.4 243.4" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M397.1 231.4 L393.4 243.4 L385.3 233.8" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<circle cx="388.6" cy="219.9" r="4" fill="#ffffff" stroke="#1f2933" stroke-width="1.2"/>
+<text x="380.2" y="238.2" font-size="12" text-anchor="end" fill="#1f2933">E</text>
+<path d="M419.9 243.1 L415.1 219.6" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M411.4 231.6 L415.1 219.6 L423.2 229.2" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<circle cx="419.9" cy="243.1" r="4" fill="#ffffff" stroke="#1f2933" stroke-width="1.2"/>
+<text x="428.3" y="232.8" font-size="12" text-anchor="start" fill="#1f2933">F</text>
+<path d="M558.5 221.0 L570.8 241.6" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M570.3 229.1 L570.8 241.6 L560.0 235.3" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<circle cx="558.5" cy="221.0" r="4" fill="#ffffff" stroke="#1f2933" stroke-width="1.2"/>
+<text x="574.1" y="228.7" font-size="12" text-anchor="start" fill="#1f2933">B</text>
+<text x="0.0" y="360.0" font-size="12" text-anchor="start" fill="#1f2933">A: producto, cantidad, cliente</text>
+<text x="178.8" y="360.0" font-size="12" text-anchor="start" fill="#1f2933">B: código, nombre</text>
+<text x="300.1" y="360.0" font-size="12" text-anchor="start" fill="#1f2933">C: cliente</text>
+<text x="374.2" y="360.0" font-size="12" text-anchor="start" fill="#1f2933">D: zona de venta</text>
+<text x="0.0" y="378.0" font-size="12" text-anchor="start" fill="#1f2933">E: zona, producto, cantidad</text>
+<text x="170.1" y="378.0" font-size="12" text-anchor="start" fill="#1f2933">F: tabla</text>
+<text x="234.1" y="378.0" font-size="12" text-anchor="start" fill="#1f2933">G: producto, código, nombre</text>
+<path d="M0.0 404.0 L24.0 404.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M13.0 398.0 L24.0 404.0 L13.0 410.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<circle cx="0" cy="404" r="4" fill="#ffffff" stroke="#1f2933" stroke-width="1.2"/>
+<text x="32.0" y="408.0" font-size="12" text-anchor="start" fill="#1f2933">dato</text>
+<path d="M85.4 404.0 L109.4 404.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M98.4 398.0 L109.4 404.0 L98.4 410.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<circle cx="85.353125" cy="404" r="4" fill="#1f2933" stroke="#1f2933" stroke-width="1.2"/>
+<text x="117.4" y="408.0" font-size="12" text-anchor="start" fill="#1f2933">control (bandera)</text></svg>

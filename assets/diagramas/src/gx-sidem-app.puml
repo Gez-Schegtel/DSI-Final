@@ -1,0 +1,48 @@
+@startsalt
+skinparam defaultFontName "Liberation Sans"
+skinparam defaultFontSize 14
+{
+  {+
+    { <b>SIDEM</b> | . | <u>Mi cuenta</u> }
+    ==
+    { Saldo: <b>$ 4.350</b> }
+    { [ Cargar saldo ] }
+    ==
+    { No tenés estacionamientos en curso }
+    { [       Estacionar       ] }
+  } | {+
+    { <u>Volver</u> | . | <b>Estacionar</b> }
+    ==
+    { N° de box * }
+    { "1042                " }
+    { San Martín 350 }
+    { Vehículo * }
+    { ^AB 123 CD              ^ }
+    { Tarifa: $ 600 la hora }
+    { Ya incluye tu bonificación }
+    { [       Comenzar       ] }
+  } | {+
+    { <b>SIDEM</b> | . | <u>Mi cuenta</u> }
+    ==
+    { Saldo: <b>$ 4.350</b> }
+    { [ Cargar saldo ] }
+    ==
+    { <b>En curso: box 1042</b> }
+    { AB 123 CD, San Martín 350 }
+    { Desde las 9:10 (1 h 5 min) }
+    { Hasta ahora: $ 650 }
+    { [        Finalizar        ] }
+  } | {+
+    { <u>Volver</u> | . | <b>Cargar saldo</b> }
+    ==
+    { Importe * }
+    { "$ 5.000            " }
+    { Forma de pago * }
+    { (X) Billetera virtual }
+    { () Tarjeta de crédito o débito }
+    { () Banco adherido }
+    { [    Cargar $ 5.000    ] }
+    { <u>Prefiero ir a un punto de venta</u> }
+  }
+}
+@endsalt

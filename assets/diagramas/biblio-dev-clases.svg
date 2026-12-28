@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="569" viewBox="-14.0 -14.0 850.0 569.0" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>BiblioUTN: clases que realizan «Registrar devolución»</title><rect x="-14.0" y="-14.0" width="850.0" height="569.0" fill="#ffffff"/><rect x="0.0" y="0.0" width="228.0" height="115.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="114.0" y="18.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">UIRegistrarDevolucion</text>
+<path d="M0.0 26.0 L228.0 26.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M0.0 38.0 L228.0 38.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="9.0" y="54.0" font-size="13" text-anchor="start" fill="#1f2933">+ create()</text>
+<text x="9.0" y="71.0" font-size="13" text-anchor="start" fill="#1f2933">+ pedirEjemplar()</text>
+<text x="9.0" y="88.0" font-size="13" text-anchor="start" fill="#1f2933">+ mostrarPendientes(e, LPend)</text>
+<text x="9.0" y="105.0" font-size="13" text-anchor="start" fill="#1f2933">+ mostrarConfirmacion(LPend)</text>
+<rect x="286.0" y="0.0" width="222.0" height="98.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="397.0" y="18.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">CTRLRegistrarDevolucion</text>
+<path d="M286.0 26.0 L508.0 26.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M286.0 38.0 L508.0 38.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="295.0" y="54.0" font-size="13" text-anchor="start" fill="#1f2933">+ create()</text>
+<text x="295.0" y="71.0" font-size="13" text-anchor="start" fill="#1f2933">+ ingresarCodigo(codigo)</text>
+<text x="295.0" y="88.0" font-size="13" text-anchor="start" fill="#1f2933">+ confirmarDevolucion(LSel)</text>
+<rect x="600.0" y="0.0" width="222.0" height="112.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="711.0" y="18.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">BiblioUTN</text>
+<path d="M600.0 26.0 L822.0 26.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="609.0" y="42.0" font-size="13" text-anchor="start" fill="#1f2933">- direccion: string</text>
+<text x="609.0" y="59.0" font-size="13" text-anchor="start" fill="#1f2933">- telefono: string</text>
+<path d="M600.0 69.0 L822.0 69.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="609.0" y="85.0" font-size="13" text-anchor="start" fill="#1f2933">+ getPrestamo(codigo)</text>
+<text x="609.0" y="102.0" font-size="13" text-anchor="start" fill="#1f2933">+ registrarDevolucion(e, LSel)</text>
+<rect x="0.0" y="212.0" width="212.0" height="112.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="106.0" y="230.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Estudiante</text>
+<path d="M0.0 238.0 L212.0 238.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="9.0" y="254.0" font-size="13" text-anchor="start" fill="#1f2933">- legajo: string</text>
+<text x="9.0" y="271.0" font-size="13" text-anchor="start" fill="#1f2933">- nombre: string</text>
+<text x="9.0" y="288.0" font-size="13" text-anchor="start" fill="#1f2933">- email: string</text>
+<path d="M0.0 298.0 L212.0 298.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="9.0" y="314.0" font-size="13" text-anchor="start" fill="#1f2933">+ agregarSancion(motivo, dias)</text>
+<rect x="320.0" y="212.0" width="190.0" height="112.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="415.0" y="230.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Prestamo</text>
+<path d="M320.0 238.0 L510.0 238.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="329.0" y="254.0" font-size="13" text-anchor="start" fill="#1f2933">- numero: int</text>
+<text x="329.0" y="271.0" font-size="13" text-anchor="start" fill="#1f2933">- fecha: Date</text>
+<path d="M320.0 281.0 L510.0 281.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="329.0" y="297.0" font-size="13" text-anchor="start" fill="#1f2933">+ getEstudiante()</text>
+<text x="329.0" y="314.0" font-size="13" text-anchor="start" fill="#1f2933">+ getPendientes()</text>
+<rect x="632.0" y="212.0" width="190.0" height="103.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="727.0" y="230.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Libro</text>
+<path d="M632.0 238.0 L822.0 238.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="641.0" y="254.0" font-size="13" text-anchor="start" fill="#1f2933">- titulo: string</text>
+<text x="641.0" y="271.0" font-size="13" text-anchor="start" fill="#1f2933">- autores: List&lt;string&gt;</text>
+<text x="641.0" y="288.0" font-size="13" text-anchor="start" fill="#1f2933">- editorial: string</text>
+<text x="641.0" y="305.0" font-size="13" text-anchor="start" fill="#1f2933">- anio: int</text>
+<rect x="0.0" y="412.0" width="212.0" height="129.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="106.0" y="430.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Sancion</text>
+<path d="M0.0 438.0 L212.0 438.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="9.0" y="454.0" font-size="13" text-anchor="start" fill="#1f2933">- motivo: string</text>
+<text x="9.0" y="471.0" font-size="13" text-anchor="start" fill="#1f2933">- fechaInicio: Date</text>
+<text x="9.0" y="488.0" font-size="13" text-anchor="start" fill="#1f2933">- fechaFin: Date</text>
+<path d="M0.0 498.0 L212.0 498.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="9.0" y="514.0" font-size="13" text-anchor="start" fill="#1f2933">+ create(motivo, inicio, fin)</text>
+<text x="9.0" y="531.0" font-size="13" text-anchor="start" fill="#1f2933">+ estaVigente()</text>
+<rect x="290.0" y="412.0" width="250.0" height="129.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="415.0" y="430.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">LineaPrestamo</text>
+<path d="M290.0 438.0 L540.0 438.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="299.0" y="454.0" font-size="13" text-anchor="start" fill="#1f2933">- fechaLimite: Date</text>
+<text x="299.0" y="471.0" font-size="13" text-anchor="start" fill="#1f2933">- fechaDevolucion: Date</text>
+<path d="M290.0 481.0 L540.0 481.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="299.0" y="497.0" font-size="13" text-anchor="start" fill="#1f2933">+ estaPendiente()</text>
+<text x="299.0" y="514.0" font-size="13" text-anchor="start" fill="#1f2933">+ registrarDevolucion(fecha, sano)</text>
+<text x="299.0" y="531.0" font-size="13" text-anchor="start" fill="#1f2933">+ diasDeAtraso()</text>
+<rect x="632.0" y="412.0" width="190.0" height="95.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="727.0" y="430.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Ejemplar</text>
+<path d="M632.0 438.0 L822.0 438.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="641.0" y="454.0" font-size="13" text-anchor="start" fill="#1f2933">- codigoInventario: string</text>
+<text x="641.0" y="471.0" font-size="13" text-anchor="start" fill="#1f2933">- estado: string</text>
+<path d="M632.0 481.0 L822.0 481.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="641.0" y="497.0" font-size="13" text-anchor="start" fill="#1f2933">+ devolver(sano)</text>
+<path d="M228.0 40.0 L286.0 40.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="234.0" y="34.0" font-size="13" text-anchor="start" fill="#1f2933">1</text>
+<text x="274.0" y="34.0" font-size="13" text-anchor="start" fill="#1f2933">1</text>
+<path d="M508.0 40.0 L600.0 40.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M589.0 34.0 L600.0 40.0 L589.0 46.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="514.0" y="34.0" font-size="13" text-anchor="start" fill="#1f2933">1</text>
+<text x="576.0" y="34.0" font-size="13" text-anchor="start" fill="#1f2933">1</text>
+<path d="M616.0 130.0 L616.0 158.0 L106.0 158.0 L106.0 212.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="616.0,112.0 610.5,121.0 616.0,130.0 621.5,121.0" fill="#1f2933" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="598.0" y="128.0" font-size="13" text-anchor="start" fill="#1f2933">1</text>
+<text x="114.0" y="204.0" font-size="13" text-anchor="start" fill="#1f2933">*</text>
+<path d="M650.0 130.0 L650.0 184.0 L415.0 184.0 L415.0 212.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="650.0,112.0 644.5,121.0 650.0,130.0 655.5,121.0" fill="#1f2933" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="659.0" y="137.0" font-size="13" text-anchor="start" fill="#1f2933">1</text>
+<text x="423.0" y="204.0" font-size="13" text-anchor="start" fill="#1f2933">*</text>
+<path d="M727.0 130.0 L727.0 212.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="727.0,112.0 721.5,121.0 727.0,130.0 732.5,121.0" fill="#1f2933" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="736.0" y="137.0" font-size="13" text-anchor="start" fill="#1f2933">1</text>
+<text x="735.0" y="204.0" font-size="13" text-anchor="start" fill="#1f2933">*</text>
+<path d="M212.0 272.0 L320.0 272.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="218.0" y="266.0" font-size="13" text-anchor="start" fill="#1f2933">1</text>
+<text x="307.0" y="266.0" font-size="13" text-anchor="start" fill="#1f2933">*</text>
+<text x="266.0" y="288.0" font-size="12" text-anchor="middle" fill="#1f2933" font-style="italic">pide</text>
+<path d="M106.0 342.0 L106.0 412.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M112.0 401.0 L106.0 412.0 L100.0 401.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="106.0,324.0 100.5,333.0 106.0,342.0 111.5,333.0" fill="#1f2933" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="115.0" y="349.0" font-size="13" text-anchor="start" fill="#1f2933">1</text>
+<text x="115.0" y="401.0" font-size="13" text-anchor="start" fill="#1f2933">*</text>
+<path d="M415.0 342.0 L415.0 412.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M421.0 401.0 L415.0 412.0 L409.0 401.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="415.0,324.0 409.5,333.0 415.0,342.0 420.5,333.0" fill="#1f2933" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="424.0" y="349.0" font-size="13" text-anchor="start" fill="#1f2933">1</text>
+<text x="424.0" y="401.0" font-size="13" text-anchor="start" fill="#1f2933">1..3</text>
+<path d="M540.0 456.0 L632.0 456.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M621.0 450.0 L632.0 456.0 L621.0 462.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="546.0" y="450.0" font-size="13" text-anchor="start" fill="#1f2933">*</text>
+<text x="608.0" y="450.0" font-size="13" text-anchor="start" fill="#1f2933">1</text>
+<text x="586.0" y="472.0" font-size="12" text-anchor="middle" fill="#1f2933" font-style="italic">lleva</text>
+<path d="M727.0 333.0 L727.0 412.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="727.0,315.0 721.5,324.0 727.0,333.0 732.5,324.0" fill="#1f2933" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="736.0" y="340.0" font-size="13" text-anchor="start" fill="#1f2933">1</text>
+<text x="735.0" y="404.0" font-size="13" text-anchor="start" fill="#1f2933">1..*</text></svg>

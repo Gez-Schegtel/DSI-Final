@@ -1,0 +1,37 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+actor "Recepcionista" as A
+participant ":UIBuscarPaciente" as UI
+participant ":CTRLBuscarPaciente" as C
+participant ":CliLab" as S
+participant "LTP(p): Paciente" as L
+participant "LEP(*): Paciente" as R
+create C
+A --> C : create()
+activate C
+create UI
+C --> UI : create()
+activate UI
+A -> UI : apellido
+UI --> C : apellido
+C -> S ++ : buscarPacientes(apellido)
+create R
+S --> R : create()
+loop por cada paciente p de LTP
+  S -> L ++ : getApellido()
+  return ap
+  opt ap == apellido
+    S -> R : add(p)
+  end
+end
+return LEP
+C -> UI : mostrarPacientes(LEP)
+UI --> A : pacientes encontrados
+A --> UI : elige uno
+UI --> C : p
+C -> UI : destroy()
+destroy UI
+destroy C
+@enduml

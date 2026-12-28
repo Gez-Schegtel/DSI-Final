@@ -1,0 +1,60 @@
+@startsalt
+skinparam defaultFontName "Liberation Sans"
+skinparam defaultFontSize 14
+{
+  {+
+    { <b>Descuentos</b> | . | <u>Mis favoritos</u> }
+    ==
+    { "Comercio o producto       " }
+    { ^Todas las categorías^ }
+    { [X] Cerca de mí }
+    {^"La Esquina, a 200 m"
+      { <b>20 %</b> en menú del día }
+      { Hasta el 30/11 · 1 por mes }
+      { [Ver descuento] }
+    }
+    {^"Óptica Luz, a 600 m"
+      { <b>15 %</b> en anteojos }
+      { Hasta el 31/12 · 1 por año }
+      { [Ver descuento] }
+    }
+    ==
+    { <b>Buscar</b> | <u>Favoritos</u> | <u>Mis usos</u> | <u>Perfil</u> }
+  } | {+
+    { <u>Volver</u> | . | La Esquina }
+    ==
+    { <b>20 % en menú del día</b> }
+    { Hasta el 30/11/2026 }
+    { Una vez por mes · te queda 1 uso }
+    { Sarmiento 123 | <u>Cómo llegar</u> }
+    ==
+    { [X] Guardar en favoritos }
+    { [X] Avisarme si vence o cambia }
+    ==
+    { [Generar código QR] }
+  } | {+
+    { <u>Volver</u> | . | Tu código }
+    ==
+    { Mostralo en La Esquina }
+    {+
+      { . }
+      { <size:22><b>   QR   </b> }
+      { . }
+    }
+    { Sirve <b>una sola vez</b> }
+    { Vence en 04:32 }
+    { [Generar otro] }
+  } | {+
+    { <b>Descuento usado</b> }
+    ==
+    { La Esquina · 20 % }
+    { Ahorraste $ 1.800 }
+    ==
+    { <b>¿Cómo te atendieron?</b> }
+    { ( ) 1 | ( ) 2 | ( ) 3 | (X) 4 | ( ) 5 }
+    { Comentario (opcional) }
+    { "                          " }
+    { [Enviar] | <u>Ahora no</u> }
+  }
+}
+@endsalt

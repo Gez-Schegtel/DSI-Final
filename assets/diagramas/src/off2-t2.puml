@@ -1,0 +1,54 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+actor "Responsable" as A
+participant ":UIInscribirEquipo" as UI
+participant ":CTRLInscribirEquipo" as C
+participant ":CTRLSesion" as CS
+participant "p: Persona" as P
+participant ":OffSide" as S
+participant "t: Torneo" as T
+participant "i: Inscripcion" as I
+participant ":PasarelaCorreo" as M
+create C
+A --> C : create()
+activate C
+create UI
+C --> UI : create()
+C -> CS ++ : getUsuario()
+return p
+C -> P ++ : getEquiposACargo()
+return LE
+C -> UI ++ : mostrarEquipos(LE)
+UI -> A : sus equipos
+A --> UI : equipo elegido
+UI -> C : elegirEquipo(eq)
+deactivate UI
+ref over C, S : Buscar torneos abiertos\n(devuelve LT)
+C -> UI ++ : mostrarTorneos(LT)
+UI -> A : fechas, modalidad y arancel
+A --> UI : torneo elegido
+UI -> C : elegirTorneo(t)
+deactivate UI
+C -> T ++ : tieneEquipo(eq)
+return falso
+C -> UI ++ : mostrarResumen(eq, t)
+UI -> A : resumen
+A --> UI : confirma
+UI -> C : confirmar()
+deactivate UI
+C -> S ++ : agregarInscripcion(eq, t)
+create I
+S --> I : create(eq, hoy)
+S -> T : add(i)
+return i
+C -> M ++ : enviar(p.email, i)
+return verdadero
+C -> UI ++ : mostrarConfirmacion(i)
+UI -> A : preinscripción y plazo de pago
+deactivate UI
+C -> UI : destroy()
+destroy UI
+destroy C
+@enduml

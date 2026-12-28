@@ -1,0 +1,31 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+actor "cliente" as C
+participant ":PantallaVenta" as UI
+participant ":GestorVenta" as G
+participant "v: Venta" as V
+participant "LV(*): Venta" as L
+participant ":ServicioCorreo" as M
+C -> UI ++ : confirmar compra
+UI -> G ++ : registrarVenta(items)
+create V
+G --> V : create()
+loop por cada item
+  G -> V ++ : agregarLinea(prod, cant)
+  return
+end
+G -> V ++ : calcularTotal()
+return total
+alt total > 0
+  G -> L : add(v)
+  G ->> M : enviarComprobante(v)
+else total = 0
+  G -> V ++ #e8edf2 : anular()
+  return
+  destroy V
+end
+return comprobante
+return
+@enduml

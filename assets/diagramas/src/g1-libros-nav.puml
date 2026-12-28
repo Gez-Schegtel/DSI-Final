@@ -1,0 +1,22 @@
+@startuml
+!include _estilo.iuml
+skinparam roundCorner 22
+hide empty description
+state "Catálogo" as C : buscar / filtrar
+state "Detalle del libro" as D : ver vista previa
+state "Carrito" as K : quitar libro
+state "Ingresar o registrarse" as I
+state "Pago" as P
+state "Mi biblioteca" as B : leer / descargar
+[*] --> C
+C --> D : elegir libro
+D --> C : volver
+C --> K : agregar al carrito
+D --> K : agregar al carrito
+K --> C : seguir comprando
+K --> P : confirmar [autenticado]
+K --> I : confirmar [no autenticado]
+I --> P : [credenciales válidas]
+P --> B : [pago aprobado]
+P --> K : [pago rechazado]
+@enduml

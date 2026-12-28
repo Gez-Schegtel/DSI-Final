@@ -1,0 +1,23 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+participant ":CTRLSolicitarCita" as C
+participant ":GlamEventos" as S
+participant "LT(*): Turno" as LT
+participant "LT(i): Turno" as T
+participant "LTD(*): Turno" as LD
+C -> S ++ : getTurnosDisponibles()
+create LD
+S --> LD : create()
+loop por cada turno i
+  S -> LT ++ : get(i)
+  return LT(i)
+  S -> T ++ : estaDisponible()
+  return d
+  opt d = verdadero
+    S -> LD : add(LT(i))
+  end
+end
+return LTD
+@enduml

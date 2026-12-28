@@ -1,0 +1,52 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+actor "Vendedor" as A
+participant ":UIRegistrarVenta" as UI
+participant ":CTRLRegistrarVenta" as C
+participant ":Libreria" as S
+participant "c: ClientePremium" as CL
+participant "t: Tarjeta" as T
+participant "li: Libro" as LI
+participant "v: Venta" as V
+participant "LTV(*): Venta" as L
+participant "ac: Acumulacion" as AC
+create C
+A --> C : create()
+activate C
+create UI
+C --> UI : create()
+activate UI
+A -> UI : DNI del cliente e ISBN
+UI --> C : dni, isbn
+C -> S ++ : buscarCliente(dni)
+return c
+C -> S ++ : buscarLibro(isbn)
+return li
+C -> UI : mostrarResumen(c, li)
+UI --> A : cliente, libro y precio
+A --> UI : confirma
+UI --> C : confirmar
+C -> S ++ : registrarVenta(c, li)
+S -> LI ++ : getPrecio()
+return precio
+create V
+S --> V : create(c, li, precio)
+S -> L : add(v)
+S -> S ++ : calcularPuntos(precio)
+return puntos
+S -> CL ++ : getTarjeta()
+return t
+S -> T ++ : acumular(puntos, v)
+create AC
+T --> AC : create(puntos, v)
+T -> T : add(ac)
+return
+return v
+C -> UI : mostrarComprobante(v)
+UI --> A : venta y puntos sumados
+C -> UI : destroy()
+destroy UI
+destroy C
+@enduml

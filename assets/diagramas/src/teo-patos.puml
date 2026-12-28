@@ -1,0 +1,50 @@
+@startuml
+!include _estilo.iuml
+hide empty members
+abstract class Duck {
+  flyBehavior: FlyBehavior
+  quackBehavior: QuackBehavior
+  swim()
+  {abstract} display()
+  performFly()
+  performQuack()
+  setFlyBehavior(b)
+  setQuackBehavior(b)
+}
+class MallardDuck {
+  display()
+}
+class RubberDuck {
+  display()
+}
+interface FlyBehavior <<interface>> {
+  fly()
+}
+interface QuackBehavior <<interface>> {
+  quack()
+}
+class FlyWithWings {
+  fly()
+}
+class FlyNoWay {
+  fly()
+}
+class Quack {
+  quack()
+}
+class Squeak {
+  quack()
+}
+class MuteQuack {
+  quack()
+}
+Duck <|-- MallardDuck
+Duck <|-- RubberDuck
+Duck -right-> FlyBehavior
+Duck -right-> QuackBehavior
+FlyBehavior <|.. FlyWithWings
+FlyBehavior <|.. FlyNoWay
+QuackBehavior <|.. Quack
+QuackBehavior <|.. Squeak
+QuackBehavior <|.. MuteQuack
+@enduml

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="635" height="481" viewBox="-169.0 -14.0 635.3 480.9" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>FeedTheWorld: diagrama de casos de uso</title><rect x="-169.0" y="-14.0" width="635.3" height="480.9" fill="#ffffff"/><rect x="0.0" y="0.0" width="290.0" height="444.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="145.0" y="20.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">FeedTheWorld</text>
+<path d="M-102.0 100.0 L37.6 54.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M-102.0 100.0 L37.6 104.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M-102.0 100.0 L37.6 154.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<g fill="none" stroke="#1f2933" stroke-width="1.6"><circle cx="-120" cy="82" r="8" fill="#ffffff"/><path d="M-120 90 V114 M-134 98 H-106 M-120 114 L-132 132 M-120 114 L-108 132"/></g>
+<text x="-120.0" y="149.0" font-size="13" text-anchor="middle" fill="#1f2933">Internauta</text>
+<path d="M-102.0 250.0 L37.6 204.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M-102.0 250.0 L37.6 254.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M-102.0 250.0 L37.6 304.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<g fill="none" stroke="#1f2933" stroke-width="1.6"><circle cx="-120" cy="232" r="8" fill="#ffffff"/><path d="M-120 240 V264 M-134 248 H-106 M-120 264 L-132 282 M-120 264 L-108 282"/></g>
+<text x="-120.0" y="299.0" font-size="13" text-anchor="middle" fill="#1f2933">Consumidor</text>
+<path d="M392.0 180.0 L252.4 254.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<g fill="none" stroke="#1f2933" stroke-width="1.6"><circle cx="410" cy="162.0" r="8" fill="#ffffff"/><path d="M410 170.0 V194.0 M396 178.0 H424 M410 194.0 L398 212.0 M410 194.0 L422 212.0"/></g>
+<text x="410.0" y="229.0" font-size="13" text-anchor="middle" fill="#1f2933">Servicio</text>
+<text x="410.0" y="244.0" font-size="13" text-anchor="middle" fill="#1f2933">de mapas</text>
+<path d="M392.0 290.0 L252.4 304.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<g fill="none" stroke="#1f2933" stroke-width="1.6"><circle cx="410" cy="272.0" r="8" fill="#ffffff"/><path d="M410 280.0 V304.0 M396 288.0 H424 M410 304.0 L398 322.0 M410 304.0 L422 322.0"/></g>
+<text x="410.0" y="339.0" font-size="13" text-anchor="middle" fill="#1f2933">Mercado Pago</text>
+<path d="M392.0 400.0 L252.4 354.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M392.0 400.0 L252.4 404.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<g fill="none" stroke="#1f2933" stroke-width="1.6"><circle cx="410" cy="382" r="8" fill="#ffffff"/><path d="M410 390 V414 M396 398 H424 M410 414 L398 432 M410 414 L422 432"/></g>
+<text x="410.0" y="449.0" font-size="13" text-anchor="middle" fill="#1f2933">Negocio</text>
+<ellipse cx="145.0" cy="54" rx="107.4" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="145.0" y="58.5" font-size="13" text-anchor="middle" fill="#1f2933">Registrarse como consumidor</text>
+<ellipse cx="145.0" cy="104" rx="107.4" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="145.0" y="108.5" font-size="13" text-anchor="middle" fill="#1f2933">Inscribir negocio</text>
+<ellipse cx="145.0" cy="154" rx="107.4" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="145.0" y="158.5" font-size="13" text-anchor="middle" fill="#1f2933">Autenticarse</text>
+<ellipse cx="145.0" cy="204" rx="107.4" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="145.0" y="208.5" font-size="13" text-anchor="middle" fill="#1f2933">Consultar ofertas</text>
+<ellipse cx="145.0" cy="254" rx="107.4" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="145.0" y="258.5" font-size="13" text-anchor="middle" fill="#1f2933">Consultar comercios cercanos</text>
+<ellipse cx="145.0" cy="304" rx="107.4" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="145.0" y="308.5" font-size="13" text-anchor="middle" fill="#1f2933">Comprar oferta</text>
+<ellipse cx="145.0" cy="354" rx="107.4" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="145.0" y="358.5" font-size="13" text-anchor="middle" fill="#1f2933">Publicar oferta</text>
+<ellipse cx="145.0" cy="404" rx="107.4" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="145.0" y="408.5" font-size="13" text-anchor="middle" fill="#1f2933">Registrar entrega</text></svg>

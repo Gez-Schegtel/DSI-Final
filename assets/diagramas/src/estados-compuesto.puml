@@ -1,0 +1,25 @@
+@startuml
+!include _estilo.iuml
+skinparam roundCorner 22
+hide empty description
+left to right direction
+state "En espera" as E
+state "Vendiendo" as Vd {
+  Vd : exit / devolverTarjeta
+  state "Identificando" as I
+  state "Seleccionando" as S
+  state "Confirmando" as F
+  state "Cobrando" as K
+  [*] --> I
+  I --> S : tarjetaValida
+  S --> S : elegir(butaca)
+  S --> F : finalizarSeleccion
+  F --> K : confirmar
+  K --> [*]
+}
+[*] --> E
+E --> Vd : insertarTarjeta
+Vd --> E : cancelar
+Vd --> E : after (2 min)
+Vd --> E
+@enduml

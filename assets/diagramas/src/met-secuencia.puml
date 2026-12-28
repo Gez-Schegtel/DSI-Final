@@ -1,0 +1,40 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+actor "Reportador" as A
+participant ":UIReportarMeteorito" as UI
+participant ":CTRLReportarMeteorito" as C
+participant ":AsociacionAstronomia" as S
+create C
+A --> C : create()
+activate C
+create UI
+C --> UI : create()
+C -> S ++ : getClasificaciones()
+return LCL
+C -> UI ++ : pedirDatos(LCL)
+UI -> A : formulario y clasificaciones
+A --> UI : fecha, coordenadas, foto,\ntamaño, peso y dos niveles
+UI -> C : ingresarDatos(datos, n1, n2)
+deactivate UI
+C -> S ++ : estaEnArgentina(lat, lon)
+return verdadero
+C -> UI ++ : pedirContacto()
+UI -> A : pide fecha y hora de contacto
+A --> UI : fecha y hora
+UI -> C : ingresarContacto(fechaHora)
+deactivate UI
+C -> UI ++ : mostrarResumen(datos, fechaHora)
+UI -> A : resumen
+A --> UI : confirma
+UI -> C : confirmar()
+deactivate UI
+ref over C, S : Registrar meteorito\n(devuelve m)
+C -> UI ++ : mostrarConfirmacion(m)
+UI -> A : número para el seguimiento
+deactivate UI
+C -> UI : destroy()
+destroy UI
+destroy C
+@enduml

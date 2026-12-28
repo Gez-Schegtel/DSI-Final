@@ -1,0 +1,32 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+participant ":CTRLSolicitarCita" as C
+participant ":GlamEventos" as S
+participant "i: Interesado" as I
+participant "LI(*): Interesado" as LI
+participant "e: Evento" as E
+participant "c: Cita" as CI
+participant "t: Turno" as T
+participant "LC(*): Cita" as LC
+C -> S ++ : agregarCita(\ncontacto, datos, LE, t)
+create I
+S --> I : create(contacto)
+S -> LI : add(i)
+create E
+S --> E : create(tipo, fecha, cantidad)
+loop por cada servicio elegido s
+  S -> E : agregarServicio(s)
+end
+loop por cada lugar elegido l
+  S -> E : agregarLugar(l)
+end
+create CI
+S --> CI : create(i, e, t)
+activate CI
+CI -> T : reservar()
+deactivate CI
+S -> LC : add(c)
+return c
+@enduml

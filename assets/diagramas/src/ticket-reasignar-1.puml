@@ -1,0 +1,48 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+actor "Líder técnico" as A
+participant ":UIReasignarTickets" as UI
+participant ":CTRLReasignarTickets" as C
+participant ":CTRLSesion" as SE
+participant "lider: Desarrollador" as L
+participant "eq: Equipo" as EQ
+participant ":DevTrack" as S
+participant "LT(*): Ticket" as LT
+participant "LTC(*): Ticket" as LTC
+participant ":PasarelaTrello" as PT
+create C
+A --> C : create()
+activate C
+create UI
+C --> UI : create()
+C -> SE ++ : getUsuario()
+return lider
+C -> L ++ : getEquipo()
+return eq
+C -> EQ ++ : getIntegrantes()
+return LD
+C -> UI ++ : mostrarIntegrantes(LD)
+UI -> A : integrantes del equipo
+A --> UI : quién se ausenta
+UI -> C : elegirAusente(d)
+deactivate UI
+C -> S ++ : getTicketsActivos(d)
+loop por cada t en LT
+  S -> LT ++ : estaActivoDe(d)
+  return activo
+  opt activo
+    S -> S : LTA.add(t)
+  end
+end
+return LTA
+loop por cada t en LTA
+  C -> PT ++ : sigueActiva(t.enlace)
+  return vigente
+  opt vigente
+    C -> LTC : add(t)
+  end
+end
+deactivate C
+@enduml

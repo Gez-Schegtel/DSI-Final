@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="888" height="406" viewBox="-14.0 -14.0 888.0 406.0" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Museo digital con Iterator: cada colección crea su propio iterador y los tres módulos usan solo las dos interfaces</title><rect x="-14.0" y="-14.0" width="888.0" height="406.0" fill="#ffffff"/><rect x="0.0" y="78.0" width="225.0" height="79.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="112.5" y="94.0" font-size="12" text-anchor="middle" fill="#1f2933">«Agregado»</text>
+<text x="112.5" y="111.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold" font-style="italic">Coleccion</text>
+<path d="M0.0 119.0 L225.0 119.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M0.0 131.0 L225.0 131.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="9.0" y="147.0" font-size="13" text-anchor="start" fill="#1f2933" font-style="italic">+ crearIterador(): IteradorObras</text>
+<rect x="0.0" y="248.0" width="225.0" height="130.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="112.5" y="264.0" font-size="12" text-anchor="middle" fill="#1f2933">«Iterador»</text>
+<text x="112.5" y="281.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold" font-style="italic">IteradorObras</text>
+<path d="M0.0 289.0 L225.0 289.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M0.0 301.0 L225.0 301.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="9.0" y="317.0" font-size="13" text-anchor="start" fill="#1f2933" font-style="italic">+ primero(): void</text>
+<text x="9.0" y="334.0" font-size="13" text-anchor="start" fill="#1f2933" font-style="italic">+ siguiente(): void</text>
+<text x="9.0" y="351.0" font-size="13" text-anchor="start" fill="#1f2933" font-style="italic">+ haTerminado(): bool</text>
+<text x="9.0" y="368.0" font-size="13" text-anchor="start" fill="#1f2933" font-style="italic">+ obraActual(): Obra</text>
+<rect x="0.0" y="0.0" width="90.0" height="41.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="45.0" y="16.0" font-size="12" text-anchor="middle" fill="#1f2933">«Cliente»</text>
+<text x="45.0" y="33.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Catalogo</text>
+<rect x="105.0" y="0.0" width="130.0" height="41.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="170.0" y="16.0" font-size="12" text-anchor="middle" fill="#1f2933">«Cliente»</text>
+<text x="170.0" y="33.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">RecorridoVirtual</text>
+<rect x="250.0" y="0.0" width="105.0" height="41.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="302.5" y="16.0" font-size="12" text-anchor="middle" fill="#1f2933">«Cliente»</text>
+<text x="302.5" y="33.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Estadisticas</text>
+<path d="M45.0 41.0 L45.0 78.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M51.0 67.0 L45.0 78.0 L39.0 67.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M170.0 41.0 L170.0 78.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M176.0 67.0 L170.0 78.0 L164.0 67.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M302.0 41.0 L302.0 96.0 L225.0 96.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M236.0 102.0 L225.0 96.0 L236.0 90.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="300.0" y="150.0" width="150.0" height="93.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="375.0" y="166.0" font-size="12" text-anchor="middle" fill="#1f2933">«Agregado concreto»</text>
+<text x="375.0" y="183.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Pinturas</text>
+<path d="M300.0 191.0 L450.0 191.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="309.0" y="207.0" font-size="13" text-anchor="start" fill="#1f2933">- lista: List&lt;Obra&gt;</text>
+<path d="M300.0 217.0 L450.0 217.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="309.0" y="233.0" font-size="13" text-anchor="start" fill="#1f2933">+ crearIterador()</text>
+<rect x="480.0" y="150.0" width="150.0" height="93.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="555.0" y="166.0" font-size="12" text-anchor="middle" fill="#1f2933">«Agregado concreto»</text>
+<text x="555.0" y="183.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Esculturas</text>
+<path d="M480.0 191.0 L630.0 191.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="489.0" y="207.0" font-size="13" text-anchor="start" fill="#1f2933">- arbol: Sala</text>
+<path d="M480.0 217.0 L630.0 217.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="489.0" y="233.0" font-size="13" text-anchor="start" fill="#1f2933">+ crearIterador()</text>
+<rect x="660.0" y="150.0" width="200.0" height="93.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="760.0" y="166.0" font-size="12" text-anchor="middle" fill="#1f2933">«Agregado concreto»</text>
+<text x="760.0" y="183.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Fotografias</text>
+<path d="M660.0 191.0 L860.0 191.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="669.0" y="207.0" font-size="13" text-anchor="start" fill="#1f2933">- mapa: Map&lt;int, List&lt;Obra&gt;&gt;</text>
+<path d="M660.0 217.0 L860.0 217.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="669.0" y="233.0" font-size="13" text-anchor="start" fill="#1f2933">+ crearIterador()</text>
+<path d="M375.0 150.0 L375.0 126.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M555.0 150.0 L555.0 126.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M760.0 150.0 L760.0 126.0 L240.0 126.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="225.0,126.0 240.0,134.5 240.0,117.5" fill="#ffffff" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<rect x="300.0" y="306.0" width="150.0" height="67.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="375.0" y="322.0" font-size="12" text-anchor="middle" fill="#1f2933">«Iterador concreto»</text>
+<text x="375.0" y="339.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">IteradorPinturas</text>
+<path d="M300.0 347.0 L450.0 347.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="309.0" y="363.0" font-size="13" text-anchor="start" fill="#1f2933">- posicion</text>
+<rect x="480.0" y="306.0" width="150.0" height="67.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="555.0" y="322.0" font-size="12" text-anchor="middle" fill="#1f2933">«Iterador concreto»</text>
+<text x="555.0" y="339.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">IteradorEsculturas</text>
+<path d="M480.0 347.0 L630.0 347.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="489.0" y="363.0" font-size="13" text-anchor="start" fill="#1f2933">- posicion</text>
+<rect x="660.0" y="306.0" width="200.0" height="67.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="760.0" y="322.0" font-size="12" text-anchor="middle" fill="#1f2933">«Iterador concreto»</text>
+<text x="760.0" y="339.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">IteradorFotografias</text>
+<path d="M660.0 347.0 L860.0 347.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="669.0" y="363.0" font-size="13" text-anchor="start" fill="#1f2933">- posicion</text>
+<path d="M375.0 306.0 L375.0 274.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M555.0 306.0 L555.0 274.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M760.0 306.0 L760.0 274.0 L240.0 274.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="225.0,274.0 240.0,282.5 240.0,265.5" fill="#ffffff" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M324.0 243.0 L324.0 306.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<path d="M330.0 295.0 L324.0 306.0 L318.0 295.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="332.0" y="259.0" font-size="12" text-anchor="start" fill="#1f2933">«create»</text>
+<path d="M504.0 243.0 L504.0 306.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<path d="M510.0 295.0 L504.0 306.0 L498.0 295.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="512.0" y="259.0" font-size="12" text-anchor="start" fill="#1f2933">«create»</text>
+<path d="M684.0 243.0 L684.0 306.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<path d="M690.0 295.0 L684.0 306.0 L678.0 295.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="692.0" y="259.0" font-size="12" text-anchor="start" fill="#1f2933">«create»</text></svg>

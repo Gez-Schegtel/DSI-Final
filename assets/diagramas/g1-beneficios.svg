@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="688" height="494" viewBox="-14.0 -14.0 688.0 494.0" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Layout del uso mensual de los beneficios: corte de control por mes y, adentro, por comercio, con subtotal y total</title><rect x="-14.0" y="-14.0" width="688.0" height="494.0" fill="#ffffff"/><rect x="0" y="0" width="660" height="466" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="16.0" y="14.0" width="150.0" height="30.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="91.0" y="33.0" font-size="11" text-anchor="middle" fill="#1f2933">Logo del Consejo</text>
+<text x="518.0" y="28.0" font-size="11" text-anchor="start" fill="#1f2933">Página</text>
+<path d="M558 21 V30 H588 V21" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="594.0" y="28.0" font-size="11" text-anchor="start" fill="#1f2933">de</text>
+<path d="M612 21 V30 H642 V21" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="518.0" y="50.0" font-size="11" text-anchor="start" fill="#1f2933">Emitido el</text>
+<path d="M576 43 V52 H642 V43" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="164.6" y="80.0" font-size="13" text-anchor="start" fill="#1f2933" font-weight="bold">Uso de los beneficios del</text>
+<path d="M328.591796875 73 V82 H398.591796875 V73" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="363.6" y="79.0" font-size="11" text-anchor="middle" fill="#1f2933">desde</text>
+<text x="406.6" y="80.0" font-size="13" text-anchor="start" fill="#1f2933" font-weight="bold">al</text>
+<path d="M425.432578125 73 V82 H495.432578125 V73" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="460.4" y="79.0" font-size="11" text-anchor="middle" fill="#1f2933">hasta</text>
+<path d="M12.0 96.0 L648.0 96.0" fill="none" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+<text x="16.0" y="118.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Mes:</text>
+<path d="M50 111 V120 H120 V111" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="126.0" y="118.0" font-size="12" text-anchor="start" fill="#1f2933">de</text>
+<path d="M146 111 V120 H196 V111" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="28.0" y="140.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Comercio:</text>
+<path d="M92 133 V142 H312 V133" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="165.0" y="162.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Descuento</text>
+<text x="365.0" y="162.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Categoría</text>
+<text x="470.0" y="162.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Usos</text>
+<text x="577.0" y="162.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Monto descontado</text>
+<path d="M40 177 V186 H290 V177" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M300 177 V186 H430 V177" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M440 177 V186 H500 V177" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M510 177 V186 H644 V177" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="165.0" y="206.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="365.0" y="206.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="470.0" y="206.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="577.0" y="206.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<path d="M40 221 V230 H290 V221" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M300 221 V230 H430 V221" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M440 221 V230 H500 V221" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M510 221 V230 H644 V221" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="430.0" y="250.0" font-size="12" text-anchor="end" fill="#1f2933">Subtotal del comercio</text>
+<path d="M440 243 V252 H500 V243" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M510 243 V252 H644 V243" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="28.0" y="272.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Comercio:</text>
+<path d="M92 265 V274 H312 V265" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="165.0" y="294.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Descuento</text>
+<text x="365.0" y="294.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Categoría</text>
+<text x="470.0" y="294.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Usos</text>
+<text x="577.0" y="294.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Monto descontado</text>
+<path d="M40 309 V318 H290 V309" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M300 309 V318 H430 V309" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M440 309 V318 H500 V309" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M510 309 V318 H644 V309" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="165.0" y="338.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="365.0" y="338.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="470.0" y="338.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="577.0" y="338.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<path d="M40 353 V362 H290 V353" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M300 353 V362 H430 V353" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M440 353 V362 H500 V353" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M510 353 V362 H644 V353" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="430.0" y="382.0" font-size="12" text-anchor="end" fill="#1f2933">Subtotal del comercio</text>
+<path d="M440 375 V384 H500 V375" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M510 375 V384 H644 V375" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="430.0" y="404.0" font-size="12" text-anchor="end" fill="#1f2933" font-weight="bold">Total del mes</text>
+<path d="M440 397 V406 H500 V397" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M510 397 V406 H644 V397" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M12.0 426.0 L648.0 426.0" fill="none" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+<text x="430.0" y="448.0" font-size="12" text-anchor="end" fill="#1f2933" font-weight="bold">Total del período</text>
+<path d="M440 441 V450 H500 V441" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M510 441 V450 H644 V441" fill="none" stroke="#1f2933" stroke-width="1.2"/></svg>

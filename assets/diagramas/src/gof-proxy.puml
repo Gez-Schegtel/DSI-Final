@@ -1,0 +1,21 @@
+@startuml
+!include _estilo.iuml
+class Cliente
+abstract class Sujeto {
+  + {abstract} solicitud(): void
+}
+class SujetoReal {
+  + solicitud(): void
+}
+class Proxy {
+  + solicitud(): void
+}
+Cliente -right-> Sujeto
+Sujeto <|-- SujetoReal
+Sujeto <|-- Proxy
+Proxy -left-> SujetoReal : - sujetoReal
+note right of Proxy
+  // controla el acceso
+  sujetoReal.solicitud();
+end note
+@enduml

@@ -1,0 +1,55 @@
+@startuml
+!include _estilo.iuml
+class OffSide {
+  - direccion: string
+  + agregarJugadorAEquipo(dni, nombreEquipo, esTitular)
+  + darAltaEquipo(nombre, clave, nombreTorneo)
+  - add(eq)
+}
+class Torneo {
+  - nombre: string
+  - fechaInicio: Date
+  - fechaFin: Date
+  + tieneInscripto(nombre)
+  + inscribir(eq)
+  - add(ins)
+}
+class Inscripcion {
+  - codigo: string
+  - fecha: Date
+  - confirmada: boolean
+  + create(eq, fecha)
+  + getEquipo()
+}
+class Equipo {
+  - nombre: string
+  - clave: string
+  + create(nombre, clave)
+  + getNombre()
+  + estaCompleto()
+  + agregarJugador(j, esTitular)
+  - add(j)
+}
+class Jugador {
+  - dni: int
+  - nombreApellido: string
+  - telefono: string
+  - fechaNacimiento: Date
+  - esTitular: boolean
+  + getEquipo()
+  + setEquipo(eq, esTitular)
+}
+class Comprobante {
+  - fecha: Date
+  - nombreEquipo: string
+  - detalle: string
+  + create(datos)
+}
+OffSide "1" *--> "*" Torneo : organiza
+OffSide "1" *--> "*" Equipo : conoce
+OffSide "1" *--> "*" Jugador : registra
+OffSide "1" ..> "*" Comprobante : emite
+Torneo "1" *--> "*" Inscripcion : recibe
+Inscripcion "*" --> "1" Equipo : es de
+Equipo "0..1" <-> "0..7" Jugador : juega en
+@enduml

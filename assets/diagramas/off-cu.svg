@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="637" height="672" viewBox="-171.9 -14.0 636.8 672.0" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Off-Side: diagrama de casos de uso</title><rect x="-171.9" y="-14.0" width="636.8" height="672.0" fill="#ffffff"/><rect x="0.0" y="0.0" width="290.0" height="644.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="145.0" y="20.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Off-Side</text>
+<path d="M-102.0 75.0 L42.6 54.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M-102.0 75.0 L42.6 104.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<g fill="none" stroke="#1f2933" stroke-width="1.6"><circle cx="-120" cy="57.0" r="8" fill="#ffffff"/><path d="M-120 65.0 V89.0 M-134 73.0 H-106 M-120 89.0 L-132 107.0 M-120 89.0 L-108 107.0"/></g>
+<text x="-120.0" y="124.0" font-size="13" text-anchor="middle" fill="#1f2933">Internauta</text>
+<path d="M-102.0 200.0 L42.6 154.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M-102.0 200.0 L42.6 204.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M-102.0 200.0 L42.6 254.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<g fill="none" stroke="#1f2933" stroke-width="1.6"><circle cx="-120" cy="182" r="8" fill="#ffffff"/><path d="M-120 190 V214 M-134 198 H-106 M-120 214 L-132 232 M-120 214 L-108 232"/></g>
+<text x="-120.0" y="249.0" font-size="13" text-anchor="middle" fill="#1f2933">Jugador</text>
+<path d="M-102.0 350.0 L42.6 304.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M-102.0 350.0 L42.6 354.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M-102.0 350.0 L42.6 404.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<g fill="none" stroke="#1f2933" stroke-width="1.6"><circle cx="-120" cy="332" r="8" fill="#ffffff"/><path d="M-120 340 V364 M-134 348 H-106 M-120 364 L-132 382 M-120 364 L-108 382"/></g>
+<text x="-120.0" y="399.0" font-size="13" text-anchor="middle" fill="#1f2933">Responsable</text>
+<text x="-120.0" y="414.0" font-size="13" text-anchor="middle" fill="#1f2933">del equipo</text>
+<path d="M-102.0 480.0 L42.6 454.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<g fill="none" stroke="#1f2933" stroke-width="1.6"><circle cx="-120" cy="462.0" r="8" fill="#ffffff"/><path d="M-120 470.0 V494.0 M-134 478.0 H-106 M-120 494.0 L-132 512.0 M-120 494.0 L-108 512.0"/></g>
+<text x="-120.0" y="529.0" font-size="13" text-anchor="middle" fill="#1f2933">Tiempo</text>
+<path d="M392.0 300.0 L247.4 354.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<g fill="none" stroke="#1f2933" stroke-width="1.6"><circle cx="410" cy="282" r="8" fill="#ffffff"/><path d="M410 290 V314 M396 298 H424 M410 314 L398 332 M410 314 L422 332"/></g>
+<text x="410.0" y="349.0" font-size="13" text-anchor="middle" fill="#1f2933">Servicio</text>
+<text x="410.0" y="364.0" font-size="13" text-anchor="middle" fill="#1f2933">de correo</text>
+<path d="M392.0 400.0 L247.4 404.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<g fill="none" stroke="#1f2933" stroke-width="1.6"><circle cx="410" cy="382" r="8" fill="#ffffff"/><path d="M410 390 V414 M396 398 H424 M410 414 L398 432 M410 414 L422 432"/></g>
+<text x="410.0" y="449.0" font-size="13" text-anchor="middle" fill="#1f2933">Entidad</text>
+<text x="410.0" y="464.0" font-size="13" text-anchor="middle" fill="#1f2933">financiera</text>
+<path d="M392.0 550.0 L247.4 504.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M392.0 550.0 L247.4 554.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M392.0 550.0 L247.4 604.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<g fill="none" stroke="#1f2933" stroke-width="1.6"><circle cx="410" cy="532" r="8" fill="#ffffff"/><path d="M410 540 V564 M396 548 H424 M410 564 L398 582 M410 564 L422 582"/></g>
+<text x="410.0" y="599.0" font-size="13" text-anchor="middle" fill="#1f2933">Administrativo</text>
+<ellipse cx="145.0" cy="54" rx="102.4" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="145.0" y="58.5" font-size="13" text-anchor="middle" fill="#1f2933">Registrarse</text>
+<ellipse cx="145.0" cy="104" rx="102.4" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="145.0" y="108.5" font-size="13" text-anchor="middle" fill="#1f2933">Autenticarse</text>
+<ellipse cx="145.0" cy="154" rx="102.4" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="145.0" y="158.5" font-size="13" text-anchor="middle" fill="#1f2933">Agregar jugador a equipo</text>
+<ellipse cx="145.0" cy="204" rx="102.4" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="145.0" y="208.5" font-size="13" text-anchor="middle" fill="#1f2933">Consultar partidos</text>
+<ellipse cx="145.0" cy="254" rx="102.4" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="145.0" y="258.5" font-size="13" text-anchor="middle" fill="#1f2933">Consultar resultados</text>
+<ellipse cx="145.0" cy="304" rx="102.4" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="145.0" y="308.5" font-size="13" text-anchor="middle" fill="#1f2933">Agregar equipo</text>
+<ellipse cx="145.0" cy="354" rx="102.4" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="145.0" y="358.5" font-size="13" text-anchor="middle" fill="#1f2933">Inscribir equipo a torneo</text>
+<ellipse cx="145.0" cy="404" rx="102.4" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="145.0" y="408.5" font-size="13" text-anchor="middle" fill="#1f2933">Pagar inscripción</text>
+<ellipse cx="145.0" cy="454" rx="102.4" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="145.0" y="458.5" font-size="13" text-anchor="middle" fill="#1f2933">Dar de baja preinscripciones</text>
+<ellipse cx="145.0" cy="504" rx="102.4" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="145.0" y="508.5" font-size="13" text-anchor="middle" fill="#1f2933">Cargar torneo</text>
+<ellipse cx="145.0" cy="554" rx="102.4" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="145.0" y="558.5" font-size="13" text-anchor="middle" fill="#1f2933">Cargar fixture</text>
+<ellipse cx="145.0" cy="604" rx="102.4" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="145.0" y="608.5" font-size="13" text-anchor="middle" fill="#1f2933">Registrar resultado</text></svg>

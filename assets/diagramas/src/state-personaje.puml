@@ -1,0 +1,21 @@
+@startuml
+!include _estilo.iuml
+class Personaje {
+  + mover(): void
+  + atacar(): void
+  + detener(): void
+  ~ setEstado(e: EstadoPersonaje): void
+}
+abstract class EstadoPersonaje {
+  + {abstract} mover(p: Personaje): void
+  + {abstract} atacar(p: Personaje): void
+  + {abstract} detener(p: Personaje): void
+}
+class Detenido
+class Moviendose
+class Atacando
+Personaje o-right-> "1" EstadoPersonaje : - estado
+EstadoPersonaje <|-- Detenido
+EstadoPersonaje <|-- Moviendose
+EstadoPersonaje <|-- Atacando
+@enduml

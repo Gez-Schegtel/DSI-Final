@@ -1,0 +1,54 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+actor "Cliente" as A
+participant ":UIReservarServicio" as UI
+participant ":CTRLReservarServicio" as C
+participant ":Beautiful" as S
+participant "s: Servicio" as SV
+participant ":PasarelaPago" as PP
+create C
+A --> C : create()
+activate C
+create UI
+C --> UI : create()
+C -> S ++ : getServicios()
+return LS
+C -> UI ++ : mostrarServicios(LS)
+UI -> A : nombre, precio y duración
+A --> UI : servicio elegido
+UI -> C : elegirServicio(s)
+deactivate UI
+C -> SV ++ : getCaracteristicas()
+return LCA
+C -> UI ++ : pedirDetalle(LCA)
+UI -> A : formulario del servicio
+A --> UI : observaciones y opciones
+UI -> C : ingresarDetalle(obs, LD)
+deactivate UI
+ref over C, SV : Buscar turnos libres\n(devuelve LT)
+C -> UI ++ : mostrarTurnos(LT)
+UI -> A : días y horarios
+A --> UI : turno elegido
+UI -> C : elegirTurno(t)
+deactivate UI
+C -> SV ++ : getSenia()
+return senia
+C -> S ++ : getFormasPago()
+return LF
+C -> UI ++ : mostrarResumen(resumen, LF)
+UI -> A : total, seña y formas de pago
+A --> UI : forma de pago, monto y datos
+UI -> C : pagar(fp, monto, dp)
+deactivate UI
+C -> PP ++ : cobrar(dp, monto)
+return nroTr
+ref over C, S : Registrar reserva\n(devuelve r)
+C -> UI ++ : mostrarConfirmacion(r)
+UI -> A : número de reserva
+deactivate UI
+C -> UI : destroy()
+destroy UI
+destroy C
+@enduml

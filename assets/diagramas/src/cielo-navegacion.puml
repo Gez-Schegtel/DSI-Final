@@ -1,0 +1,16 @@
+@startuml
+!include _estilo.iuml
+skinparam roundCorner 22
+hide empty description
+left to right direction
+state "Buscar vuelo" as B
+state "Elegir asiento" as E
+state "Boarding pass" as P
+[*] --> B
+B --> B : [reserva inválida o sin\nvuelo en 48 h] / informar
+B --> E : [reserva válida]\n/ mostrar asientos
+E --> B : volver
+E --> E : [asiento ocupado]\n/ actualizar asientos
+E --> P : confirmar\n/ enviar correo
+P --> [*] : terminar
+@enduml

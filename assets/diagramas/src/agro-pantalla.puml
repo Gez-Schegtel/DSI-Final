@@ -1,0 +1,18 @@
+@startsalt
+skinparam defaultFontName "Liberation Sans"
+skinparam defaultFontSize 14
+{+
+  { Agropecuario+ | . | . | <u>Mis traslados</u> | <u>Salir</u> }
+  ==
+  { <b>Contratar traslado</b> | . | Paso 2 de 3 }
+  { Animales: <b>40</b> | Destino: <b>Frigorífico del Norte (Santa Fe)</b> | Carga: <b>12/09 06:00</b> | <u>Cambiar</u> }
+  { 3 camiones pueden hacer este viaje | . | Ordenar por | ^Capacidad^ }
+  {#
+    . | Empresa | Patente | Tipo | Capacidad | Conductor
+    () | Transportes Ríos | AD 123 BC | Simple | 42 | M. Sosa
+    (X) | La Ganadera | AE 456 CD | Doble | 80 | J. Vera
+    () | La Ganadera | AF 789 DE | Simple | 45 | R. Paz
+  }
+  { [Volver] | [Ver resumen] }
+}
+@endsalt

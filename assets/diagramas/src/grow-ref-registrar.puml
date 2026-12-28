@@ -1,0 +1,25 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+participant ":CTRLContratarServicio" as C
+participant ":GrowStronger" as S
+participant "c: Cliente" as CL
+participant "LCl(*): Cliente" as LCL
+participant "fm: FichaMedica" as FM
+participant "fp: FormaPago" as FP
+participant "s: Solicitud" as SO
+participant "LS(*): Solicitud" as LS
+C -> S ++ : agregarSolicitud(dp, dm, dfp, t)
+create CL
+S --> CL : create(dp)
+S -> LCL : add(c)
+create FM
+S --> FM : create(dm)
+create FP
+S --> FP : create(dfp)
+create SO
+S --> SO : create(c, t, fm, fp)
+S -> LS : add(s)
+return s
+@enduml

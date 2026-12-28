@@ -1,0 +1,27 @@
+@startuml
+!include _estilo.iuml
+skinparam roundCorner 22
+hide empty description
+state "Registrado" as R : pagar [menos del 50 %]
+state "Confirmado" as C
+state "Pendiente de stock" as S
+state "En preparación" as P
+state "Listo para entrega" as L : asignar chofer
+state "En camino" as K
+state "Pendiente de reentrega" as Q
+state "Entregado con\npago pendiente" as D
+state "Entregado" as E
+[*] --> R : registrar pedido
+R --> C : pagar [50 % o más]
+C --> P : preparar [hay stock]
+C --> S : preparar [falta stock]
+S --> P : reponer stock [alcanza]
+P --> L : terminar preparación
+L --> K : comenzar reparto\n[tiene chofer]
+K --> Q : cliente ausente /\nreprogramar
+Q --> K : comenzar reparto\n[tiene chofer]
+K --> E : entregar [pagó todo]
+K --> D : entregar [falta pagar]
+D --> E : pagar [completa el total]
+E --> [*]
+@enduml

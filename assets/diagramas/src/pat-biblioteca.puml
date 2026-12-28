@@ -1,0 +1,32 @@
+@startuml
+!include _estilo.iuml
+class UISolicitarPrestamo <<Cliente>>
+class Biblioteca <<Fachada>> {
+  + solicitarPrestamo(legajo: int, isbn: string): Prestamo
+}
+package "Alumnado" <<subsystem>> {
+  class ServicioAlumnado {
+    + esRegular(legajo: int): bool
+  }
+}
+package "Administración" <<subsystem>> {
+  class ServicioCuotas {
+    + tieneCuotaAlDia(legajo: int): bool
+  }
+}
+package "Préstamos" <<subsystem>> {
+  class GestorPrestamos {
+    + adeudaLibros(legajo: int): bool
+    + registrar(legajo: int, isbn: string): Prestamo
+  }
+  class Prestamo {
+    - fecha: DateTime
+    - fechaDevolucion: DateTime
+  }
+}
+UISolicitarPrestamo -right-> Biblioteca
+Biblioteca ....> ServicioAlumnado
+Biblioteca ....> ServicioCuotas
+Biblioteca ....> GestorPrestamos
+GestorPrestamos "1" *--- "*" Prestamo
+@enduml

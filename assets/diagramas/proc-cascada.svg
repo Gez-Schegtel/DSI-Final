@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="552" height="262" viewBox="-14.0 -14.0 552.0 262.0" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Modelo en cascada: comunicación, planificación, modelado, construcción y despliegue, uno después del otro</title><rect x="-14.0" y="-14.0" width="552.0" height="262.0" fill="#ffffff"/><rect x="0.0" y="0.0" width="124.0" height="34.0" rx="4" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="62.0" y="22.0" font-size="13" text-anchor="middle" fill="#1f2933">Comunicación</text>
+<rect x="100.0" y="50.0" width="124.0" height="34.0" rx="4" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="162.0" y="72.0" font-size="13" text-anchor="middle" fill="#1f2933">Planificación</text>
+<path d="M124.0 17.0 L180.0 17.0 L180.0 39.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="180.0,50.0 185.5,38.0 174.5,38.0" fill="#1f2933"/>
+<rect x="200.0" y="100.0" width="124.0" height="34.0" rx="4" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="262.0" y="122.0" font-size="13" text-anchor="middle" fill="#1f2933">Modelado</text>
+<path d="M224.0 67.0 L280.0 67.0 L280.0 89.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="280.0,100.0 285.5,88.0 274.5,88.0" fill="#1f2933"/>
+<rect x="300.0" y="150.0" width="124.0" height="34.0" rx="4" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="362.0" y="172.0" font-size="13" text-anchor="middle" fill="#1f2933">Construcción</text>
+<path d="M324.0 117.0 L380.0 117.0 L380.0 139.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="380.0,150.0 385.5,138.0 374.5,138.0" fill="#1f2933"/>
+<rect x="400.0" y="200.0" width="124.0" height="34.0" rx="4" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="462.0" y="222.0" font-size="13" text-anchor="middle" fill="#1f2933">Despliegue</text>
+<path d="M424.0 167.0 L480.0 167.0 L480.0 189.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="480.0,200.0 485.5,188.0 474.5,188.0" fill="#1f2933"/></svg>

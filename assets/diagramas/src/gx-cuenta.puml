@@ -1,0 +1,35 @@
+@startsalt
+skinparam defaultFontName "Liberation Sans"
+skinparam defaultFontSize 14
+{
+  {+
+    { <b>Cuenta corriente</b> | . | <u>Salir</u> }
+    ==
+    { Buscar | "Código o apellido   " | [Buscar] }
+    { Ordenar por | ^Apellido^ | Zona | ^Todas^ }
+    {#
+      Código | Apellido y nombre | Zona | Saldo
+      1042 | <u>Acosta, Mirta</u> | Norte | $ 48.200
+      0877 | <u>Benítez, Raúl</u> | Centro | $ 0
+      1310 | <u>Cardozo, Inés</u> | Norte | $ 12.500
+    }
+    { <b>3 clientes · deben $ 60.700</b> }
+  } | {+
+    { <u>Clientes</u> | . | <b>Acosta, Mirta</b> }
+    ==
+    { Código 1042 · Zona Norte }
+    { Av. Alberdi 1250, Resistencia }
+    { 362 455-0101 }
+    ==
+    { <b>Composición del saldo</b> }
+    { () Todas | (X) Impagas }
+    {#
+      Factura | Fecha | Monto | Estado
+      A-00812 | 03/10/2026 | $ 30.000 | Impaga
+      A-00840 | 05/11/2026 | $ 18.200 | Impaga
+    }
+    { <b>Saldo: $ 48.200</b> }
+    { [Imprimir detalle] }
+  }
+}
+@endsalt

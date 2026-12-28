@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="598" height="343" viewBox="6.0 6.0 598.0 343.0" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Pedidos de clientes que llegan a una capa de API y, debajo, servicios que tienen cada uno su propia base de datos</title><rect x="6.0" y="6.0" width="598.0" height="343.0" fill="#ffffff"/><rect x="20.0" y="20.0" width="120.0" height="34.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="80.0" y="42.0" font-size="13" text-anchor="middle" fill="#1f2933">Client requests</text>
+<path d="M80.0 54.0 L80.0 92.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M86.0 81.0 L80.0 92.0 L74.0 81.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="170.0" y="20.0" width="120.0" height="34.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="230.0" y="42.0" font-size="13" text-anchor="middle" fill="#1f2933">Client requests</text>
+<path d="M230.0 54.0 L230.0 92.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M236.0 81.0 L230.0 92.0 L224.0 81.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="320.0" y="20.0" width="120.0" height="34.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="380.0" y="42.0" font-size="13" text-anchor="middle" fill="#1f2933">Client requests</text>
+<path d="M380.0 54.0 L380.0 92.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M386.0 81.0 L380.0 92.0 L374.0 81.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="470.0" y="20.0" width="120.0" height="34.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="530.0" y="42.0" font-size="13" text-anchor="middle" fill="#1f2933">Client requests</text>
+<path d="M530.0 54.0 L530.0 92.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M536.0 81.0 L530.0 92.0 L524.0 81.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="20.0" y="92.0" width="570.0" height="34.0" rx="0" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="305.0" y="114.0" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">API layer</text>
+<rect x="20.0" y="166.0" width="120.0" height="84.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3" stroke-dasharray="6 4"/>
+<path d="M80.0 126.0 L80.0 166.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M86.0 155.0 L80.0 166.0 L74.0 155.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="80.0" y="185.0" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Service</text>
+<rect x="30.0" y="198.0" width="48.0" height="36.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="54.0" y="220.0" font-size="11" text-anchor="middle" fill="#1f2933">module</text>
+<rect x="82.0" y="198.0" width="48.0" height="36.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="106.0" y="220.0" font-size="11" text-anchor="middle" fill="#1f2933">module</text>
+<path d="M80.0 250.0 L80.0 282.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M54.0 290 V326 A26 9 0 0 0 106.0 326 V290" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/><ellipse cx="80.0" cy="290" rx="26" ry="9" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="170.0" y="166.0" width="120.0" height="84.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3" stroke-dasharray="6 4"/>
+<path d="M230.0 126.0 L230.0 166.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M236.0 155.0 L230.0 166.0 L224.0 155.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="230.0" y="185.0" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Service</text>
+<rect x="180.0" y="198.0" width="48.0" height="36.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="204.0" y="220.0" font-size="11" text-anchor="middle" fill="#1f2933">module</text>
+<rect x="232.0" y="198.0" width="48.0" height="36.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="256.0" y="220.0" font-size="11" text-anchor="middle" fill="#1f2933">module</text>
+<path d="M230.0 250.0 L230.0 282.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M204.0 290 V326 A26 9 0 0 0 256.0 326 V290" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/><ellipse cx="230.0" cy="290" rx="26" ry="9" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="320.0" y="166.0" width="120.0" height="84.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3" stroke-dasharray="6 4"/>
+<path d="M380.0 126.0 L380.0 166.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M386.0 155.0 L380.0 166.0 L374.0 155.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="380.0" y="185.0" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Service</text>
+<rect x="330.0" y="198.0" width="48.0" height="36.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="354.0" y="220.0" font-size="11" text-anchor="middle" fill="#1f2933">module</text>
+<rect x="382.0" y="198.0" width="48.0" height="36.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="406.0" y="220.0" font-size="11" text-anchor="middle" fill="#1f2933">module</text>
+<path d="M380.0 250.0 L380.0 282.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M354.0 290 V326 A26 9 0 0 0 406.0 326 V290" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/><ellipse cx="380.0" cy="290" rx="26" ry="9" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="470.0" y="166.0" width="120.0" height="84.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3" stroke-dasharray="6 4"/>
+<path d="M530.0 126.0 L530.0 166.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M536.0 155.0 L530.0 166.0 L524.0 155.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="530.0" y="185.0" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Service</text>
+<rect x="480.0" y="198.0" width="48.0" height="36.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="504.0" y="220.0" font-size="11" text-anchor="middle" fill="#1f2933">module</text>
+<rect x="532.0" y="198.0" width="48.0" height="36.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="556.0" y="220.0" font-size="11" text-anchor="middle" fill="#1f2933">module</text>
+<path d="M530.0 250.0 L530.0 282.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M504.0 290 V326 A26 9 0 0 0 556.0 326 V290" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/><ellipse cx="530.0" cy="290" rx="26" ry="9" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/></svg>

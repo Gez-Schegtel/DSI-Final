@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="769" height="277" viewBox="-14.0 -11.5 768.8 276.9" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Warnier-Orr del listado de jugadoras por categoría: el corte de control es la categoría, con cabecera, una línea por jugadora y un total</title><rect x="-14.0" y="-11.5" width="768.8" height="276.9" fill="#ffffff"/><text x="0.0" y="123.6" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Jugadoras</text>
+<text x="0.0" y="138.6" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">del año</text>
+<path d="M80.68062499999999 3 H75.68062499999999 V251.1 H80.68062499999999 M75.68062499999999 127.05 H69.68062499999999" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="86.7" y="17.5" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cabecera</text>
+<text x="86.7" y="32.5" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M160.71249999999998 3 H155.71249999999998 V39 H160.71249999999998 M155.71249999999998 21.0 H149.71249999999998" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="166.7" y="14.5" font-size="12" text-anchor="start" fill="#1f2933">Fecha de impresión (1 vez)</text>
+<text x="166.7" y="35.5" font-size="12" text-anchor="start" fill="#1f2933">Año (1 vez)</text>
+<text x="86.7" y="126.7" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cuerpo</text>
+<text x="86.7" y="141.7" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M148.67874999999998 45 H143.67874999999998 V215.4 H148.67874999999998 M143.67874999999998 130.2 H137.67874999999998" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="154.7" y="126.7" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Página</text>
+<text x="154.7" y="141.7" font-size="12" text-anchor="start" fill="#1f2933">(p veces)</text>
+<path d="M224.023125 45 H219.023125 V215.4 H224.023125 M219.023125 130.2 H213.023125" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="230.0" y="105.7" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cuerpo</text>
+<text x="230.0" y="120.7" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M292.02125 45 H287.02125 V173.4 H292.02125 M287.02125 109.2 H281.02125" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="298.0" y="98.2" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Corte por</text>
+<text x="298.0" y="113.2" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">categoría</text>
+<text x="298.0" y="128.2" font-size="12" text-anchor="start" fill="#1f2933">(c veces)</text>
+<path d="M372.019375 45 H367.019375 V173.4 H372.019375 M367.019375 109.2 H361.019375" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="378.0" y="56.3" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cabecera</text>
+<text x="378.0" y="71.3" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M452.05125000000004 45 H447.05125000000004 V74.69999999999999 H452.05125000000004 M447.05125000000004 59.849999999999994 H441.05125000000004" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="458.1" y="56.5" font-size="12" text-anchor="start" fill="#1f2933">Categoría (1 vez)</text>
+<text x="378.0" y="105.7" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cuerpo</text>
+<text x="378.0" y="120.7" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M440.01750000000004 80.69999999999999 H435.01750000000004 V137.7 H440.01750000000004 M435.01750000000004 109.19999999999999 H429.01750000000004" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="446.0" y="105.7" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Línea jugadora</text>
+<text x="446.0" y="120.7" font-size="12" text-anchor="start" fill="#1f2933">(L veces)</text>
+<path d="M551.3581250000001 80.69999999999999 H546.3581250000001 V137.7 H551.3581250000001 M546.3581250000001 109.19999999999999 H540.3581250000001" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="557.4" y="92.2" font-size="12" text-anchor="start" fill="#1f2933">Nombre y apellido (1 vez)</text>
+<text x="557.4" y="113.2" font-size="12" text-anchor="start" fill="#1f2933">Fecha de nacimiento (1 vez)</text>
+<text x="557.4" y="134.2" font-size="12" text-anchor="start" fill="#1f2933">Nombre y apellido del tutor (1 vez)</text>
+<text x="378.0" y="155.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Pie</text>
+<text x="378.0" y="170.0" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M434.690625 143.7 H429.690625 V173.39999999999998 H434.690625 M429.690625 158.54999999999998 H423.690625" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="440.7" y="155.2" font-size="12" text-anchor="start" fill="#1f2933">Total de la categoría (1 vez)</text>
+<text x="230.0" y="193.9" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Pie</text>
+<text x="230.0" y="208.9" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M286.694375 179.4 H281.694375 V215.4 H286.694375 M281.694375 197.4 H275.694375" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="292.7" y="190.9" font-size="12" text-anchor="start" fill="#1f2933">Nro. de página (1 vez)</text>
+<text x="292.7" y="211.9" font-size="12" text-anchor="start" fill="#1f2933">Total de páginas (1 vez)</text>
+<text x="86.7" y="232.8" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Pie</text>
+<text x="86.7" y="247.8" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M143.351875 221.4 H138.351875 V251.1 H143.351875 M138.351875 236.25 H132.351875" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="149.4" y="232.9" font-size="12" text-anchor="start" fill="#1f2933">Total de jugadoras (1 vez)</text></svg>

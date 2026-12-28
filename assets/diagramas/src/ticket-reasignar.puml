@@ -1,0 +1,40 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+actor "Líder técnico" as A
+participant ":UIReasignarTickets" as UI
+participant ":CTRLReasignarTickets" as C
+participant ":DevTrack" as S
+participant "t: Ticket" as T
+loop mientras el líder no finalice
+  C -> UI ++ : mostrarTickets(LTC)
+  UI -> A : tickets a reasignar
+  A --> UI : ticket elegido
+  UI -> C : elegirTicket(t)
+  deactivate UI
+  C -> UI ++ : mostrarDesarrolladores(LD)
+  UI -> A : desarrolladores
+  A --> UI : desarrollador elegido
+  UI -> C : elegirDesarrollador(nuevo)
+  deactivate UI
+  C -> S ++ : reasignarTicket(t, nuevo, lider)
+  S -> T ++ : reasignar(nuevo, lider, hoy)
+  participant "r: Reasignacion" as R
+  create R
+  T --> R : create(anterior,\nnuevo, lider, hoy)
+  participant "LR(*): Reasignacion" as LR
+  T -> LR : add(r)
+  deactivate T
+  S --> C
+  deactivate S
+end
+A --> UI : terminó
+UI -> C : finalizar()
+C -> UI ++ : mostrarResumen(LR)
+UI -> A : tickets reasignados
+deactivate UI
+C -> UI : destroy()
+destroy UI
+destroy C
+@enduml

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="705" height="325" viewBox="-14.0 -11.5 704.7 325.2" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Warnier-Orr de los asociados incorporados por mes</title><rect x="-14.0" y="-11.5" width="704.7" height="325.2" fill="#ffffff"/><text x="0.0" y="147.7" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Asociados</text>
+<text x="0.0" y="162.7" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">incorporados</text>
+<path d="M96.670625 3 H91.670625 V299.4 H96.670625 M91.670625 151.2 H85.670625" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="102.7" y="28.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cabecera</text>
+<text x="102.7" y="43.0" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M176.7025 3 H171.7025 V60 H176.7025 M171.7025 31.5 H165.7025" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="182.7" y="14.5" font-size="12" text-anchor="start" fill="#1f2933">Fecha desde (1 vez)</text>
+<text x="182.7" y="35.5" font-size="12" text-anchor="start" fill="#1f2933">Fecha hasta (1 vez)</text>
+<text x="182.7" y="56.5" font-size="12" text-anchor="start" fill="#1f2933">Fecha de emisión (1 vez)</text>
+<text x="102.7" y="161.3" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cuerpo</text>
+<text x="102.7" y="176.3" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M164.66875 66 H159.66875 V263.7 H164.66875 M159.66875 164.85 H153.66875" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="170.7" y="161.3" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Página</text>
+<text x="170.7" y="176.3" font-size="12" text-anchor="start" fill="#1f2933">(n veces)</text>
+<path d="M240.013125 66 H235.013125 V263.7 H240.013125 M235.013125 164.85 H229.013125" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="246.0" y="80.5" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cabecera</text>
+<text x="246.0" y="95.5" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M320.045 66 H315.045 V102 H320.045 M315.045 84.0 H309.045" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="326.0" y="77.5" font-size="12" text-anchor="start" fill="#1f2933">Nro. de página (1 vez)</text>
+<text x="326.0" y="98.5" font-size="12" text-anchor="start" fill="#1f2933">Total de páginas (1 vez)</text>
+<text x="246.0" y="182.4" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cuerpo</text>
+<text x="246.0" y="197.4" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M308.01125 108 H303.01125 V263.70000000000005 H308.01125 M303.01125 185.85000000000002 H297.01125" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="314.0" y="182.4" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Mes</text>
+<text x="314.0" y="197.4" font-size="12" text-anchor="start" fill="#1f2933">(m veces)</text>
+<path d="M386.678125 108 H381.678125 V263.70000000000005 H386.678125 M381.678125 185.85000000000002 H375.678125" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="392.7" y="122.5" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cabecera</text>
+<text x="392.7" y="137.5" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M466.71000000000004 108 H461.71000000000004 V144 H466.71000000000004 M461.71000000000004 126.0 H455.71000000000004" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="472.7" y="119.5" font-size="12" text-anchor="start" fill="#1f2933">Mes (1 vez)</text>
+<text x="472.7" y="140.5" font-size="12" text-anchor="start" fill="#1f2933">Año (1 vez)</text>
+<text x="392.7" y="185.5" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cuerpo</text>
+<text x="392.7" y="200.5" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M454.67625000000004 150 H449.67625000000004 V228 H454.67625000000004 M449.67625000000004 189.0 H443.67625000000004" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="460.7" y="185.5" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Asociado</text>
+<text x="460.7" y="200.5" font-size="12" text-anchor="start" fill="#1f2933">(a veces)</text>
+<path d="M534.68375 150 H529.68375 V228 H534.68375 M529.68375 189.0 H523.68375" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="540.7" y="161.5" font-size="12" text-anchor="start" fill="#1f2933">Fecha de alta (1 vez)</text>
+<text x="540.7" y="182.5" font-size="12" text-anchor="start" fill="#1f2933">Matrícula (1 vez)</text>
+<text x="540.7" y="203.5" font-size="12" text-anchor="start" fill="#1f2933">Apellido y nombre (1 vez)</text>
+<text x="540.7" y="224.5" font-size="12" text-anchor="start" fill="#1f2933">Lugar de trabajo (1 vez)</text>
+<text x="392.7" y="245.3" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Pie</text>
+<text x="392.7" y="260.4" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M449.349375 234 H444.349375 V263.7 H449.349375 M444.349375 248.85 H438.349375" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="455.3" y="245.5" font-size="12" text-anchor="start" fill="#1f2933">Incorporados en el mes (1 vez)</text>
+<text x="102.7" y="281.1" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Pie</text>
+<text x="102.7" y="296.1" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M159.34187500000002 269.7 H154.34187500000002 V299.4 H159.34187500000002 M154.34187500000002 284.55 H148.34187500000002" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="165.3" y="281.2" font-size="12" text-anchor="start" fill="#1f2933">Total del período (1 vez)</text></svg>

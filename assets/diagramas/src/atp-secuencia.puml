@@ -1,0 +1,22 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+participant ":InteligenciaFiscal" as S
+participant "LCA(i): Caso" as C
+participant "LC(*): Contribuyente" as LC
+[-> S ++ : ObtenerContribConCaso(interesF)
+create LC
+S --> LC : create()
+loop por cada caso i
+  S -> C ++ : tieneInteresFiscal()
+  return tiene
+  opt tiene = interesF
+    S -> C ++ : getContribuyente()
+    return co
+    S -> LC : add(co)
+  end
+end
+[<-- S : LC
+deactivate S
+@enduml

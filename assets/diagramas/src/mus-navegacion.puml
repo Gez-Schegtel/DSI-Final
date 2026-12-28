@@ -1,0 +1,18 @@
+@startuml
+!include _estilo.iuml
+skinparam roundCorner 22
+hide empty description
+left to right direction
+state "Series" as S
+state "Detalle de la serie" as D
+state "Suscripción" as U
+state "Rutina del día" as R
+[*] --> S
+S --> D : ver serie
+D --> S : volver
+D --> U : unirse\n[sin suscripción activa]
+U --> D : [pago aprobado]
+D --> R : unirse\n[suscripción activa]
+R --> S : dejar la serie
+R --> [*] : salir
+@enduml

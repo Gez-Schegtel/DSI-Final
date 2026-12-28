@@ -1,0 +1,52 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+actor "Bibliotecario" as A
+participant ":UIRenovarPrestamo" as UI
+participant ":CTRLRenovarPrestamo" as C
+participant ":BiblioUTN" as S
+participant "LSel(l): LineaPrestamo" as L
+participant "LE(e): Estudiante" as E
+participant ":PasarelaAlumnado" as PA
+participant ":CTRLSesion" as SE
+create C
+A --> C : create()
+activate C
+create UI
+C --> UI : create()
+C -> UI ++ : pedirLegajo()
+UI -> A : pide el legajo
+A --> UI : legajo
+UI -> C : ingresarLegajo(legajo)
+deactivate UI
+C -> PA ++ : esRegular(legajo)
+return verdadero
+C -> S ++ : getEstudiante(legajo)
+return e
+C -> E ++ : getPrestamosPendientes()
+return LP
+C -> UI ++ : mostrarPrestamos(LP)
+UI -> A : préstamos, ejemplares\ny fechas límite
+A --> UI : préstamo y ejemplares
+UI -> C : elegirEjemplares(p, LSel)
+deactivate UI
+loop por cada línea l en LSel
+  C -> L ++ : puedeRenovarse()
+  return verdadero
+end
+C -> UI ++ : pedirConfirmacion(LSel)
+UI -> A : qué se va a renovar
+A --> UI : confirma
+UI -> C : confirmar()
+deactivate UI
+C -> SE ++ : getBibliotecario()
+return b
+ref over C, L : Registrar renovación
+C -> UI ++ : mostrarConfirmacion(LSel)
+UI -> A : fechas nuevas
+deactivate UI
+C -> UI : destroy()
+destroy UI
+destroy C
+@enduml

@@ -1,0 +1,19 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+participant "v: Venta" as V
+participant "total: Dinero" as T
+participant "lineas(linea):\nLineaVenta" as L
+[-> V ++ : getTotal()
+create T
+V --> T : create()
+loop foreach linea in lineas
+  V -> L ++ : getSubtotal()
+  return subtotal
+  V -> T ++ : Sumar(subtotal)
+  return
+end
+[<-- V : total
+deactivate V
+@enduml

@@ -1,0 +1,49 @@
+@startuml
+!include _estilo.iuml
+class Universidad {
+  - nombre: string
+  + agregarEstudiante(datos)
+  + agregarMateria(datos)
+  + getMaterias()
+}
+abstract class Persona {
+  # dni: int
+  # nombre: string
+  # direccion: string
+}
+class Estudiante {
+  - estadoCivil: string
+  + matricular(c: Cursada)
+  + getMatriculas()
+}
+class Profesor
+class Beca {
+  - codigo: string
+  - importe: decimal
+}
+class Matricula {
+  - fecha: Date
+  - nota: int
+  + setNota(n)
+}
+class Cursada {
+  - anio: int
+  + getMatriculas()
+  + imprimirActa()
+}
+class Materia {
+  - codigo: string
+  - nombre: string
+  - curso: int
+  + abrirCursada(anio, prof)
+}
+Universidad "1" *--> "*" Persona
+Universidad "1" *--> "*" Materia
+Persona <|-- Estudiante
+Persona <|-- Profesor
+Estudiante "1" --> "0..1" Beca : recibe
+Estudiante "1" -- "*" Matricula : hace
+Matricula "*" -- "1" Cursada : a una
+Cursada "*" --> "1" Profesor : a cargo de
+Materia "1" *-- "*" Cursada : se dicta en
+@enduml

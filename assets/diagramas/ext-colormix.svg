@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="688" height="562" viewBox="-14.0 -14.0 688.0 562.0" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Layout de los productos más vendidos: corte por localidad y, adentro, por tipo de pintura, con total por tipo, por localidad y general</title><rect x="-14.0" y="-14.0" width="688.0" height="562.0" fill="#ffffff"/><rect x="0" y="0" width="660" height="534" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="16.0" y="14.0" width="150.0" height="30.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="91.0" y="33.0" font-size="11" text-anchor="middle" fill="#1f2933">ColorMix Distribuciones S.A.</text>
+<text x="518.0" y="28.0" font-size="11" text-anchor="start" fill="#1f2933">Página</text>
+<path d="M558 21 V30 H588 V21" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="594.0" y="28.0" font-size="11" text-anchor="start" fill="#1f2933">de</text>
+<path d="M612 21 V30 H642 V21" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="518.0" y="50.0" font-size="11" text-anchor="start" fill="#1f2933">Emitido el</text>
+<path d="M576 43 V52 H642 V43" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="193.5" y="80.0" font-size="13" text-anchor="start" fill="#1f2933" font-weight="bold">Productos más vendidos por tipo de pintura</text>
+<text x="229.2" y="104.0" font-size="13" text-anchor="start" fill="#1f2933" font-weight="bold">del</text>
+<path d="M255.970078125 97 V106 H329.970078125 V97" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="293.0" y="103.0" font-size="11" text-anchor="middle" fill="#1f2933">desde</text>
+<text x="338.0" y="104.0" font-size="13" text-anchor="start" fill="#1f2933" font-weight="bold">al</text>
+<path d="M356.810859375 97 V106 H430.810859375 V97" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="393.8" y="103.0" font-size="11" text-anchor="middle" fill="#1f2933">hasta</text>
+<path d="M12.0 120.0 L648.0 120.0" fill="none" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+<text x="16.0" y="142.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Localidad:</text>
+<path d="M82 135 V144 H302 V135" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="36.0" y="164.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Tipo de pintura:</text>
+<path d="M142 157 V166 H312 V157" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="61.0" y="186.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Puesto</text>
+<text x="196.0" y="186.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Producto</text>
+<text x="351.0" y="186.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Color</text>
+<text x="458.0" y="186.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Presentación</text>
+<text x="582.0" y="186.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Unidades</text>
+<path d="M36 201 V210 H86 V201" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M96 201 V210 H296 V201" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M306 201 V210 H396 V201" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M406 201 V210 H510 V201" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M520 201 V210 H644 V201" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="61.0" y="230.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="196.0" y="230.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="351.0" y="230.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="458.0" y="230.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="582.0" y="230.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<path d="M36 245 V254 H86 V245" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M96 245 V254 H296 V245" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M306 245 V254 H396 V245" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M406 245 V254 H510 V245" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M520 245 V254 H644 V245" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="510.0" y="274.0" font-size="12" text-anchor="end" fill="#1f2933">Total del tipo</text>
+<path d="M520 267 V276 H644 V267" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M12.0 296.0 L648.0 296.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<text x="36.0" y="318.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Tipo de pintura:</text>
+<path d="M142 311 V320 H312 V311" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="61.0" y="340.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Puesto</text>
+<text x="196.0" y="340.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Producto</text>
+<text x="351.0" y="340.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Color</text>
+<text x="458.0" y="340.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Presentación</text>
+<text x="582.0" y="340.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Unidades</text>
+<path d="M36 355 V364 H86 V355" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M96 355 V364 H296 V355" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M306 355 V364 H396 V355" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M406 355 V364 H510 V355" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M520 355 V364 H644 V355" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="61.0" y="384.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="196.0" y="384.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="351.0" y="384.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="458.0" y="384.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="582.0" y="384.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<path d="M36 399 V408 H86 V399" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M96 399 V408 H296 V399" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M306 399 V408 H396 V399" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M406 399 V408 H510 V399" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M520 399 V408 H644 V399" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="510.0" y="428.0" font-size="12" text-anchor="end" fill="#1f2933">Total del tipo</text>
+<path d="M520 421 V430 H644 V421" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M12.0 450.0 L648.0 450.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<text x="510.0" y="472.0" font-size="12" text-anchor="end" fill="#1f2933" font-weight="bold">Total de la localidad</text>
+<path d="M520 465 V474 H644 V465" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M12.0 494.0 L648.0 494.0" fill="none" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+<text x="510.0" y="516.0" font-size="12" text-anchor="end" fill="#1f2933" font-weight="bold">Total general</text>
+<path d="M520 509 V518 H644 V509" fill="none" stroke="#1f2933" stroke-width="1.2"/></svg>

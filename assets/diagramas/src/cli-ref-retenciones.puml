@@ -1,0 +1,24 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+participant ":CTRLProgramarPago" as C
+participant "emp: Empresa" as E
+participant "LTR(k): TipoRetencion" as T
+participant "LR(*): DatoRetencion" as LR
+C -> E ++ : calcularRetenciones(total)
+create LR
+E --> LR : create()
+opt esAgenteRetencion = verdadero
+  loop por cada tipo de retención k
+    E -> T ++ : corresponde(total)
+    return b
+    opt b = verdadero
+      E -> T ++ : calcular(total)
+      return importe
+      E -> LR : add(tr, importe)
+    end
+  end
+end
+return LR
+@enduml

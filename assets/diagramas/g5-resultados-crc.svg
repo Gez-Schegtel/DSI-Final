@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="588" height="576" viewBox="-14.0 -14.0 588.0 576.0" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Consultar resultados: tarjetas CRC de Docente, Cursada y Resultado</title><rect x="-14.0" y="-14.0" width="588.0" height="576.0" fill="#ffffff"/><rect x="0.0" y="0.0" width="560.0" height="165.0" rx="5" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="0.0" y="0.0" width="560.0" height="55.0" rx="5" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="12.0" y="23.0" font-size="15" text-anchor="start" fill="#1f2933" font-weight="bold">Docente</text>
+<text x="12.0" y="41.0" font-size="12" text-anchor="start" fill="#1f2933">Propósito: saber de qué cursadas puede ver los resultados.</text>
+<path d="M0.0 55.0 L560.0 55.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="73.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Responsabilidades</text>
+<text x="402.0" y="73.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Colaboraciones</text>
+<path d="M0.0 81.0 L560.0 81.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M390.0 55.0 L390.0 165.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="99.0" font-size="13" text-anchor="start" fill="#1f2933">Conocer su legajo y su nombre</text>
+<text x="402.0" y="99.0" font-size="13" text-anchor="start" fill="#1f2933">—</text>
+<path d="M0.0 107.0 L560.0 107.0" fill="none" stroke="#c9d2da" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="125.0" font-size="13" text-anchor="start" fill="#1f2933">Conocer las cursadas que dicta</text>
+<text x="402.0" y="125.0" font-size="13" text-anchor="start" fill="#1f2933">Cursada</text>
+<path d="M0.0 133.0 L560.0 133.0" fill="none" stroke="#c9d2da" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="151.0" font-size="13" text-anchor="start" fill="#1f2933">Armar la lista de las que ya fueron evaluadas</text>
+<text x="402.0" y="151.0" font-size="13" text-anchor="start" fill="#1f2933">Cursada</text>
+<rect x="0.0" y="183.0" width="560.0" height="182.0" rx="5" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="0.0" y="183.0" width="560.0" height="55.0" rx="5" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="12.0" y="206.0" font-size="15" text-anchor="start" fill="#1f2933" font-weight="bold">Cursada</text>
+<text x="12.0" y="224.0" font-size="12" text-anchor="start" fill="#1f2933">Propósito: juntar lo que contestaron los alumnos de una edición de la materia.</text>
+<path d="M0.0 238.0 L560.0 238.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="256.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Responsabilidades</text>
+<text x="402.0" y="256.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Colaboraciones</text>
+<path d="M0.0 264.0 L560.0 264.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M390.0 238.0 L390.0 365.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="282.0" font-size="13" text-anchor="start" fill="#1f2933">Conocer su año, su cuatrimestre y su materia</text>
+<text x="402.0" y="282.0" font-size="13" text-anchor="start" fill="#1f2933">Materia</text>
+<path d="M0.0 290.0 L560.0 290.0" fill="none" stroke="#c9d2da" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="308.0" font-size="13" text-anchor="start" fill="#1f2933">Determinar si ya recibió evaluaciones</text>
+<text x="402.0" y="308.0" font-size="13" text-anchor="start" fill="#1f2933">EvaluacionRealizada</text>
+<path d="M0.0 316.0 L560.0 316.0" fill="none" stroke="#c9d2da" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="334.0" font-size="13" text-anchor="start" fill="#1f2933">Armar sus resultados</text>
+<text x="402.0" y="334.0" font-size="13" text-anchor="start" fill="#1f2933">EvaluacionRealizada,</text>
+<text x="402.0" y="351.0" font-size="13" text-anchor="start" fill="#1f2933">Resultado</text>
+<rect x="0.0" y="383.0" width="560.0" height="165.0" rx="5" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="0.0" y="383.0" width="560.0" height="55.0" rx="5" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="12.0" y="406.0" font-size="15" text-anchor="start" fill="#1f2933" font-weight="bold">Resultado</text>
+<text x="12.0" y="424.0" font-size="12" text-anchor="start" fill="#1f2933">Propósito: resumir las respuestas sin decir quién contestó cada una.</text>
+<path d="M0.0 438.0 L560.0 438.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="456.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Responsabilidades</text>
+<text x="402.0" y="456.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Colaboraciones</text>
+<path d="M0.0 464.0 L560.0 464.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M390.0 438.0 L390.0 548.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="482.0" font-size="13" text-anchor="start" fill="#1f2933">Conocer cuántas evaluaciones se contaron</text>
+<text x="402.0" y="482.0" font-size="13" text-anchor="start" fill="#1f2933">—</text>
+<path d="M0.0 490.0 L560.0 490.0" fill="none" stroke="#c9d2da" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="508.0" font-size="13" text-anchor="start" fill="#1f2933">Contar cada vez que se eligió una respuesta</text>
+<text x="402.0" y="508.0" font-size="13" text-anchor="start" fill="#1f2933">Respuesta</text>
+<path d="M0.0 516.0 L560.0 516.0" fill="none" stroke="#c9d2da" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="534.0" font-size="13" text-anchor="start" fill="#1f2933">Informar cuántas veces se eligió una respuesta</text>
+<text x="402.0" y="534.0" font-size="13" text-anchor="start" fill="#1f2933">Respuesta</text></svg>

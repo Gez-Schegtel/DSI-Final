@@ -1,0 +1,58 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+actor "Odontólogo" as A
+participant ":UIAgregarOdontograma" as UI
+participant ":CTRLAgregarOdontograma" as C
+participant ":SonrisaFeliz" as S
+participant "tr: Trabajo" as T
+create C
+A --> C : create()
+activate C
+create UI
+C --> UI : create()
+ref over C, S : Buscar pacientes del día\nsin odontograma (devuelve LP)
+C -> UI ++ : mostrarPacientes(LP)
+UI -> A : hora, nombre y obra social
+A --> UI : paciente elegido
+UI -> C : elegirPaciente(p)
+deactivate UI
+C -> S ++ : getTrabajos()
+return LTR
+C -> UI ++ : mostrarOdontograma(p, LTR)
+UI -> A : datos, 32 dientes y sus caras
+loop por cada trabajo en un diente
+  A --> UI : diente, cara y trabajo
+  UI -> C : agregarTrabajo(diente, cara, tr)
+  C -> T ++ : getPrecio()
+  return monto
+  C -> UI : mostrarMonto(monto, total)
+end
+A --> UI : terminó con los dientes
+UI -> C : terminarDientes()
+deactivate UI
+C -> S ++ : getTrabajosGenerales()
+return LTG
+C -> UI ++ : pedirGenerales(LTG)
+UI -> A : flúor, limpieza…
+A --> UI : trabajos y cantidad de veces
+UI -> C : agregarGenerales(LG)
+deactivate UI
+loop por cada trabajo tr de LG
+  C -> T ++ : getPrecio()
+  return monto
+end
+C -> UI ++ : mostrarResumen(LD, total)
+UI -> A : odontograma completo
+A --> UI : confirma
+UI -> C : confirmar()
+deactivate UI
+ref over C, S : Registrar odontograma\n(devuelve o)
+C -> UI ++ : mostrarConfirmacion(o)
+UI -> A : copia impresa para autorizar
+deactivate UI
+C -> UI : destroy()
+destroy UI
+destroy C
+@enduml

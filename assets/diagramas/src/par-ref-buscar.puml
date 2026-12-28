@@ -1,0 +1,23 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+participant ":CTRLRegistrarEspecie" as C
+participant ":ParquesNacionales" as S
+participant "familia: Familia" as F
+participant "LTE(i): Especie" as TE
+participant "LE(*): Especie" as LE
+C -> S ++ : getEspeciesBuscadas(clase, familia)
+create LE
+S --> LE : create()
+S -> F ++ : getEspecies()
+return LTE
+loop por cada especie i
+  S -> TE ++ : esBuscada()
+  return b
+  opt b = verdadero
+    S -> LE : add(e)
+  end
+end
+return LE
+@enduml

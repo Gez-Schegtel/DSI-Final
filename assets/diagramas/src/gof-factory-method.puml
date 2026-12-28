@@ -1,0 +1,23 @@
+@startuml
+!include _estilo.iuml
+abstract class Producto
+class ProductoConcreto
+abstract class Creador {
+  + {abstract} crearProducto(): Producto
+  + operacion(): void
+}
+class CreadorConcreto {
+  + crearProducto(): Producto
+}
+Producto <|-- ProductoConcreto
+Creador <|-- CreadorConcreto
+ProductoConcreto <. CreadorConcreto : <<create>>
+Producto -[hidden]right- Creador
+note right of Creador
+  operacion() usa el producto:
+  Producto p = crearProducto();
+end note
+note right of CreadorConcreto
+  return new ProductoConcreto();
+end note
+@enduml

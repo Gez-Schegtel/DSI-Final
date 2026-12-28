@@ -1,0 +1,33 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+participant ":CTRLListarAlDia" as C
+participant ":LDS" as S
+participant "LC(*): Categoria" as LC
+participant "cat: Categoria" as K
+participant "LH(i): HistoriaJugadora" as H
+participant "j: Jugadora" as J
+participant "LJ(*): Jugadora" as LJ
+C -> S ++ : getJugadorasAlDia(\n"Sub-12", mes)
+S -> LC ++ : get("Sub-12")
+return cat
+S -> K ++ : getHistorias()
+return LH
+create LJ
+S --> LJ : create()
+loop por cada historia i
+  S -> H ++ : estaVigente()
+  return v
+  opt v = verdadero
+    S -> H ++ : getJugadora()
+    return j
+    S -> J ++ : pagoMes(mes)
+    return p
+    opt p = verdadero
+      S -> LJ : add(j)
+    end
+  end
+end
+return LJ
+@enduml

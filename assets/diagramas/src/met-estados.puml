@@ -1,0 +1,25 @@
+@startuml
+!include _estilo.iuml
+skinparam roundCorner 22
+hide empty description
+state "Reportado" as R
+state "En análisis" as A {
+  state "Inicial" as I
+  state "Laboratorio de la Asociación" as L
+  state "Laboratorio de alta complejidad" as H
+  [*] --> I
+  I --> L : derivar\n[no concluyente]
+  I --> H : derivar\n[no concluyente]
+  L --> H : derivar
+}
+state "Certificado" as C
+state "No certificado" as N
+state "Devuelto" as D
+[*] --> R : reportar
+R --> A : entregar al especialista
+A --> C : certificar /\npublicar en el sitio
+A --> N : descartar
+C --> D : devolver
+N --> D : devolver
+D --> [*]
+@enduml

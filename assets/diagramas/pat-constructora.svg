@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="888" height="408" viewBox="-14.0 -14.0 888.0 408.0" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Costo de una obra con Composite: materiales, herramientas y mano de obra son hojas; el proyecto es el compuesto y puede contener otros proyectos</title><rect x="-14.0" y="-14.0" width="888.0" height="408.0" fill="#ffffff"/><rect x="120.0" y="20.0" width="118.8" height="41.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="179.4" y="36.0" font-size="12" text-anchor="middle" fill="#1f2933">«Cliente»</text>
+<text x="179.4" y="53.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">UIPresupuesto</text>
+<rect x="340.0" y="0.0" width="190.0" height="110.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="435.0" y="16.0" font-size="12" text-anchor="middle" fill="#1f2933">«Componente»</text>
+<text x="435.0" y="33.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold" font-style="italic">ElementoObra</text>
+<path d="M340.0 41.0 L530.0 41.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="349.0" y="57.0" font-size="13" text-anchor="start" fill="#1f2933">- nombre: string</text>
+<path d="M340.0 67.0 L530.0 67.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="349.0" y="83.0" font-size="13" text-anchor="start" fill="#1f2933" font-style="italic">+ getCosto(): Money</text>
+<text x="349.0" y="100.0" font-size="13" text-anchor="start" fill="#1f2933" font-style="italic">+ getDuracion(): int</text>
+<rect x="0.0" y="190.0" width="175.0" height="127.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="87.5" y="206.0" font-size="12" text-anchor="middle" fill="#1f2933">«Hoja»</text>
+<text x="87.5" y="223.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Material</text>
+<path d="M0.0 231.0 L175.0 231.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="9.0" y="247.0" font-size="13" text-anchor="start" fill="#1f2933">- precioUnitario: Money</text>
+<text x="9.0" y="264.0" font-size="13" text-anchor="start" fill="#1f2933">- cantidad: decimal</text>
+<path d="M0.0 274.0 L175.0 274.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="9.0" y="290.0" font-size="13" text-anchor="start" fill="#1f2933">+ getCosto(): Money</text>
+<text x="9.0" y="307.0" font-size="13" text-anchor="start" fill="#1f2933">+ getDuracion(): int</text>
+<rect x="195.0" y="190.0" width="175.0" height="127.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="282.5" y="206.0" font-size="12" text-anchor="middle" fill="#1f2933">«Hoja»</text>
+<text x="282.5" y="223.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Herramienta</text>
+<path d="M195.0 231.0 L370.0 231.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="204.0" y="247.0" font-size="13" text-anchor="start" fill="#1f2933">- valorDiario: Money</text>
+<text x="204.0" y="264.0" font-size="13" text-anchor="start" fill="#1f2933">- dias: int</text>
+<path d="M195.0 274.0 L370.0 274.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="204.0" y="290.0" font-size="13" text-anchor="start" fill="#1f2933">+ getCosto(): Money</text>
+<text x="204.0" y="307.0" font-size="13" text-anchor="start" fill="#1f2933">+ getDuracion(): int</text>
+<rect x="390.0" y="190.0" width="175.0" height="127.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="477.5" y="206.0" font-size="12" text-anchor="middle" fill="#1f2933">«Hoja»</text>
+<text x="477.5" y="223.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">ManoDeObra</text>
+<path d="M390.0 231.0 L565.0 231.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="399.0" y="247.0" font-size="13" text-anchor="start" fill="#1f2933">- valorHora: Money</text>
+<text x="399.0" y="264.0" font-size="13" text-anchor="start" fill="#1f2933">- horas: decimal</text>
+<path d="M390.0 274.0 L565.0 274.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="399.0" y="290.0" font-size="13" text-anchor="start" fill="#1f2933">+ getCosto(): Money</text>
+<text x="399.0" y="307.0" font-size="13" text-anchor="start" fill="#1f2933">+ getDuracion(): int</text>
+<rect x="585.0" y="190.0" width="235.0" height="130.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="702.5" y="206.0" font-size="12" text-anchor="middle" fill="#1f2933">«Compuesto»</text>
+<text x="702.5" y="223.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Proyecto</text>
+<path d="M585.0 231.0 L820.0 231.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M585.0 243.0 L820.0 243.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="594.0" y="259.0" font-size="13" text-anchor="start" fill="#1f2933">+ agregar(e: ElementoObra): void</text>
+<text x="594.0" y="276.0" font-size="13" text-anchor="start" fill="#1f2933">+ quitar(e: ElementoObra): void</text>
+<text x="594.0" y="293.0" font-size="13" text-anchor="start" fill="#1f2933">+ getCosto(): Money</text>
+<text x="594.0" y="310.0" font-size="13" text-anchor="start" fill="#1f2933">+ getDuracion(): int</text>
+<path d="M238.8 40.5 L340.0 40.5" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M329.0 34.5 L340.0 40.5 L329.0 46.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M87.5 190.0 L87.5 158.0 L435.0 158.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M282.5 190.0 L282.5 158.0 L435.0 158.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M477.5 190.0 L477.5 158.0 L435.0 158.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M702.5 190.0 L702.5 158.0 L435.0 158.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M435.0 158.0 L435.0 125.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="435.0,110.0 426.5,125.0 443.5,125.0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M838.0 250.0 L860.0 250.0 L860.0 40.0 L530.0 40.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M541.0 46.0 L530.0 40.0 L541.0 34.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="820.0,250.0 829.0,255.5 838.0,250.0 829.0,244.5" fill="#ffffff" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="546.0" y="32.0" font-size="14" text-anchor="start" fill="#1f2933">*</text>
+<text x="852.0" y="60.0" font-size="13" text-anchor="end" fill="#1f2933">- elementos</text>
+<text x="826.0" y="270.0" font-size="13" text-anchor="start" fill="#1f2933">0..1</text>
+<path d="M645.0 336.0 L645.0 320.0" fill="none" stroke="#8a7a3a" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<path d="M585 336 H765.1 L775.1 346 V380 H585 Z M765.1 336 V346 H775.1" fill="#fff7d6" stroke="#8a7a3a" stroke-width="1"/>
+<text x="594.0" y="354.0" font-size="12" text-anchor="start" fill="#1f2933">getCosto(): suma el getCosto()</text>
+<text x="594.0" y="370.0" font-size="12" text-anchor="start" fill="#1f2933">de cada uno de sus elementos</text></svg>

@@ -1,0 +1,51 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+actor "Guardaparque" as A
+participant ":UIRegistrarEspecie" as UI
+participant ":CTRLRegistrarEspecie" as C
+participant ":ParquesNacionales" as S
+participant "e: Especie" as E
+participant "r: Registro" as R
+participant "LR(*): Registro" as LR
+participant ":GPS" as G
+create C
+A --> C : create()
+activate C
+create UI
+C --> UI : create()
+C -> S ++ : getClases()
+return LCL
+C -> UI ++ : pedirTaxones(LCL)
+UI -> A : clases y familias
+A --> UI : clase y familia
+UI -> C : ingresarTaxones(clase, familia)
+deactivate UI
+ref over C, S : Buscar especies\n(devuelve LE)
+C -> UI ++ : mostrarEspecies(LE)
+UI -> A : nombres
+A --> UI : especie elegida
+UI -> C : elegirEspecie(e)
+deactivate UI
+C -> UI ++ : mostrarDetalle(e)
+UI -> A : descripción, estado de\nconservación y foto
+A --> UI : es esa
+UI -> C : confirmarIdentificacion()
+deactivate UI
+C -> E ++ : getEstado()
+return est
+C -> G ++ : getCoordenadas()
+return lat, lon
+C -> S ++ : agregarRegistro(g, e, lat, lon)
+create R
+S --> R : create(g, e, lat, lon)
+S -> LR : add(r)
+return r
+C -> UI ++ : mostrarConfirmacion(r)
+UI -> A : registro guardado
+deactivate UI
+C -> UI : destroy()
+destroy UI
+destroy C
+@enduml

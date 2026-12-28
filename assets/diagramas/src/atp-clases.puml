@@ -1,0 +1,62 @@
+@startuml
+!include _estilo.iuml
+class InteligenciaFiscal {
+  - direccion: string
+  + ObtenerContribConCaso(interesF)
+  + agregarCaso(co, ag, desde, hasta)
+}
+class Agente {
+  - legajo: int
+  - nombreApellido: string
+  - contrasena: string
+}
+class Contribuyente {
+  - cuit: string
+  - razonSocial: string
+  - fechaAlta: Date
+  + getInconsistencias()
+}
+class Actividad {
+  - codigo: int
+  - nombre: string
+  - alicuota: decimal
+}
+class DeclaracionJurada {
+  - periodo: string
+  - montoImponible: decimal
+  - fechaPresentacion: Date
+  + getImpuestoDevengado()
+}
+class Caso {
+  - numero: int
+  - fecha: Date
+  - periodoDesde: string
+  - periodoHasta: string
+  - interesFiscal: boolean
+  - conclusion: string
+  + create(co, ag, desde, hasta)
+  + tieneInteresFiscal()
+  + getContribuyente()
+}
+class EstadoCaso {
+  - nombre: string
+}
+class Pase {
+  - fecha: Date
+}
+class Area {
+  - nombre: string
+}
+InteligenciaFiscal "1" *--> "*" Agente : tiene
+InteligenciaFiscal "1" *--> "*" Contribuyente : controla
+InteligenciaFiscal "1" *--> "*" Caso : analiza
+InteligenciaFiscal "1" *--> "*" Actividad : clasifica con
+Contribuyente "*" --> "1..*" Actividad : ejerce
+Contribuyente "1" *--> "*" DeclaracionJurada : presenta
+DeclaracionJurada "*" --> "1" Actividad : es por
+Caso "*" --> "1" Contribuyente : es de
+Caso "*" --> "1" Agente : tiene como responsable a
+Caso "*" -> "1" EstadoCaso : está
+Caso "1" *--> "*" Pase : se envía con
+Pase "*" --> "1" Area : va a
+@enduml

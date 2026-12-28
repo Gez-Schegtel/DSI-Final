@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="435" height="247" viewBox="-14.0 -11.5 434.8 247.4" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Warnier-Orr de los diez boxes que más recaudaron: el box se repite diez veces y no hay nivel de página</title><rect x="-14.0" y="-11.5" width="434.8" height="247.4" fill="#ffffff"/><text x="0.0" y="108.8" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Boxes que más</text>
+<text x="0.0" y="123.8" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">recaudaron</text>
+<path d="M108.03125 3 H103.03125 V221.7 H108.03125 M103.03125 112.35 H97.03125" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="114.0" y="28.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cabecera</text>
+<text x="114.0" y="43.0" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M188.063125 3 H183.063125 V60 H188.063125 M183.063125 31.5 H177.063125" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="194.1" y="14.5" font-size="12" text-anchor="start" fill="#1f2933">Mes (1 vez)</text>
+<text x="194.1" y="35.5" font-size="12" text-anchor="start" fill="#1f2933">Año (1 vez)</text>
+<text x="194.1" y="56.5" font-size="12" text-anchor="start" fill="#1f2933">Fecha de emisión (1 vez)</text>
+<text x="114.0" y="122.5" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cuerpo</text>
+<text x="114.0" y="137.5" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M176.02937500000002 66 H171.02937500000002 V186 H176.02937500000002 M171.02937500000002 126.0 H165.02937500000002" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="182.0" y="122.5" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Box</text>
+<text x="182.0" y="137.5" font-size="12" text-anchor="start" fill="#1f2933">(10 veces)</text>
+<path d="M258.046875 66 H253.046875 V186 H258.046875 M253.046875 126.0 H247.046875" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="264.0" y="77.5" font-size="12" text-anchor="start" fill="#1f2933">Puesto (1 vez)</text>
+<text x="264.0" y="98.5" font-size="12" text-anchor="start" fill="#1f2933">N° de box (1 vez)</text>
+<text x="264.0" y="119.5" font-size="12" text-anchor="start" fill="#1f2933">Ubicación (1 vez)</text>
+<text x="264.0" y="140.5" font-size="12" text-anchor="start" fill="#1f2933">Estacionamientos (1 vez)</text>
+<text x="264.0" y="161.5" font-size="12" text-anchor="start" fill="#1f2933">Recaudado (1 vez)</text>
+<text x="264.0" y="182.5" font-size="12" text-anchor="start" fill="#1f2933">Porcentaje del mes (1 vez)</text>
+<text x="114.0" y="203.3" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Pie</text>
+<text x="114.0" y="218.3" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M170.7025 192 H165.7025 V221.7 H170.7025 M165.7025 206.85 H159.7025" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="176.7" y="203.5" font-size="12" text-anchor="start" fill="#1f2933">Recaudación del mes (1 vez)</text></svg>

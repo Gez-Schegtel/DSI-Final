@@ -1,0 +1,19 @@
+@startuml
+!include _estilo.iuml
+class Cliente
+abstract class Objetivo {
+  + {abstract} solicitud(): void
+}
+class Adaptador {
+  + solicitud(): void
+}
+class Adaptado {
+  + solicitudEspecifica(): void
+}
+Cliente -right-> Objetivo
+Objetivo <|-- Adaptador
+Adaptador -right-> Adaptado : - adaptado
+note bottom of Adaptador
+  adaptado.solicitudEspecifica();
+end note
+@enduml

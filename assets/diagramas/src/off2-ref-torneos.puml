@@ -1,0 +1,20 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+participant ":CTRLInscribirEquipo" as C
+participant ":OffSide" as S
+participant "LTO(k): Torneo" as T
+participant "LT(*): Torneo" as LT
+C -> S ++ : getTorneosAbiertos(hoy)
+create LT
+S --> LT : create()
+loop por cada torneo k
+  S -> T ++ : estaAbierto(hoy)
+  return abierto
+  opt abierto = verdadero
+    S -> LT : add(t)
+  end
+end
+return LT
+@enduml

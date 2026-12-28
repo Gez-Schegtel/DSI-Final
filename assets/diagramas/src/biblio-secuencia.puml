@@ -1,0 +1,55 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+actor "Bibliotecario" as A
+participant ":UIRegistrarPrestamo" as UI
+participant ":CTRLRegistrarPrestamo" as C
+participant ":BiblioUTN" as S
+participant "LE(e): Estudiante" as E
+participant "LEj(ej): Ejemplar" as EJ
+participant ":PasarelaAlumnado" as PA
+create C
+A --> C : create()
+activate C
+create UI
+C --> UI : create()
+C -> UI ++ : pedirLegajo()
+UI -> A : pide legajo
+A --> UI : legajo
+UI -> C : ingresarLegajo(legajo)
+deactivate UI
+C -> PA ++ : esRegular(legajo)
+return verdadero
+C -> S ++ : getEstudiante(legajo)
+return e
+C -> E ++ : estaHabilitado()
+return verdadero
+C -> S ++ : getTiposPrestamo()
+return LTP
+C -> UI ++ : pedirEjemplares(LTP)
+UI -> A : pide tipo y ejemplares
+A --> UI : tipo y códigos
+UI -> C : ingresarEjemplares(tp, LC)
+deactivate UI
+loop por cada código en LC
+  C -> S ++ : getEjemplar(codigo)
+  return ej
+  C -> EJ ++ : estaDisponible()
+  return verdadero
+end
+C -> E ++ : puedeLlevar(cantidad)
+return verdadero
+C -> UI ++ : mostrarResumen(resumen)
+UI -> A : resumen
+A --> UI : confirma
+UI -> C : confirmar()
+deactivate UI
+ref over C, EJ : Registrar préstamo\n(devuelve p)
+C -> UI ++ : mostrarConfirmacion(p)
+UI -> A : número y fechas límite
+deactivate UI
+C -> UI : destroy()
+destroy UI
+destroy C
+@enduml

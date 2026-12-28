@@ -1,0 +1,18 @@
+@startuml
+!include _estilo.iuml
+skinparam roundCorner 22
+hide empty description
+left to right direction
+state "Pendiente" as P
+state "En análisis" as A
+state "Aprobada" as OK
+state "Rechazada" as R
+[*] --> P : registrar
+P --> OK : evaluar [apto]
+P --> R : evaluar [no apto]
+P --> A : pedir información\n/ programar videollamada
+A --> OK : evaluar [apto]
+A --> R : evaluar [no apto]
+OK --> [*] : confirmar pago\n/ crear suscripción
+R --> [*]
+@enduml

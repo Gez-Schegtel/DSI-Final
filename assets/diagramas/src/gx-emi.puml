@@ -1,0 +1,43 @@
+@startsalt
+skinparam defaultFontName "Liberation Sans"
+skinparam defaultFontSize 14
+{
+  {+
+    { <b>Estacionamiento medido</b> }
+    ==
+    { Legajo }
+    { "                         " }
+    { Contraseña }
+    { "                         " }
+    { [      Ingresar      ] }
+  } | {+
+    { <b>Zona A · Posta 12</b> | . | <u>Salir</u> }
+    ==
+    { Patente }
+    { "AB 123 CD          " | [Buscar] }
+    ==
+    { <b>Crédito: $ 4,50</b> }
+    { No está estacionado }
+    { [ Iniciar estacionamiento ] }
+    { [ Cargar crédito ] }
+  } | {+
+    { <u>Volver</u> | . | <b>AB 123 CD</b> }
+    ==
+    { <b>Estacionado</b> }
+    { Zona A · Posta 12 }
+    { Desde las 9:10 }
+    { Lleva 1 h 5 min }
+    { Se le descuentan $ 4,50 }
+    { [ Finalizar estacionamiento ] }
+  } | {+
+    { <u>Volver</u> | . | <b>Cargar crédito</b> }
+    ==
+    { Patente AB 123 CD }
+    { Crédito actual $ 4,50 }
+    { Importe * }
+    { "$ 6,00              " }
+    { Mínimo $ 3 }
+    { [ Cargar $ 6,00 ] }
+  }
+}
+@endsalt

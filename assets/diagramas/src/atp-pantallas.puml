@@ -1,0 +1,33 @@
+@startsalt
+skinparam defaultFontName "Liberation Sans"
+skinparam defaultFontSize 14
+{
+  {+
+    { <b>ATP</b> Inteligencia Fiscal | . | Agente: L. Sosa | <u>Salir</u> }
+    ==
+    { <b>Contribuyentes con inconsistencias</b> }
+    { CUIT o razón social | "                    " | [Buscar] }
+    {#
+      CUIT | Razón social | Actividades | DDJJ con diferencias | .
+      30-71234567-8 | Aserradero Ñandú | 2 | 3 | [Ver]
+      27-28111222-4 | Paz, Rocío | 1 | 1 | [Ver]
+    }
+  } | {+
+    { <b>ATP</b> Inteligencia Fiscal | . | Agente: L. Sosa | <u>Salir</u> }
+    ==
+    { <u>Contribuyentes</u> / <b>Aserradero Ñandú</b> · 30-71234567-8 }
+    {#
+      Período | Actividad | Monto imponible | Impuesto declarado | Impuesto calculado
+      03-2023 | Aserradero | $ 900.000 | $ 18.000 | <b>$ 31.500</b>
+      04-2023 | Transporte | $ 400.000 | $ 10.000 | $ 10.000
+    }
+    {^"Nuevo caso"
+      { Período desde * | ^03-2023^ | hasta * | ^06-2023^ }
+      { Responsable | L. Sosa (vos) }
+      { ¿Tiene interés fiscal? * | (X) Sí | () No | () Todavía no lo sé }
+      { Motivo * | "Alícuota menor a la que corresponde      " }
+    }
+    { [Volver] | [Crear caso y enviarlo a Fiscalización] }
+  }
+}
+@endsalt

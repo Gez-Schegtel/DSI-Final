@@ -1,0 +1,44 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+actor "alumno: Alumno" as A
+participant ":UIEvDoc" as UI
+participant ":CTRLEvDoc" as C
+participant ":Sistema" as S
+participant "evalGenerica:\nEvaluación" as E
+participant "LP:\nPregunta" as LP
+participant "LP(i):\nPregunta" as P
+participant "LRP:\nRespuesta" as LR
+participant "LRP(j):\nRespuesta" as R
+participant "nuevaEval:\nEvaluaciónRealizada" as NE
+activate C
+C -> S ++ : GetEvaluacion(año)
+return evalGenerica
+C -> UI ++ : MostrarEvaluacionConPyR(\nevalGenerica)
+UI -> E ++ : GetPreguntas()
+return LP
+loop 1, *
+  UI -> LP ++ : Get(i)
+  return
+  UI -> P ++ : GetDescripcion()
+  return
+  UI -> P ++ : GetRespuestasPosibles()
+  return LRP
+  loop 1, *
+    UI -> LR ++ : Get(j)
+    return
+    UI -> R ++ : GetDescripcion()
+    return
+  end
+end
+UI -> A : Preguntas y respuestas posibles
+loop 1, *
+  A -> UI : seleccionarRta
+  UI -> C ++ : RtaSeleccionada(unaRespuesta)
+  C -> NE : NuevaRta(unaRespuesta)
+  deactivate C
+end
+UI --> C
+deactivate UI
+@enduml

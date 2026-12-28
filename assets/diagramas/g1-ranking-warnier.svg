@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="585" height="268" viewBox="-14.0 -11.5 584.8 268.4" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Warnier-Orr del listado de artefactos con más reclamos</title><rect x="-14.0" y="-11.5" width="584.8" height="268.4" fill="#ffffff"/><text x="0.0" y="119.3" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Artefactos con</text>
+<text x="0.0" y="134.3" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">más reclamos</text>
+<path d="M104.01125 3 H99.01125 V242.7 H104.01125 M99.01125 122.85 H93.01125" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="110.0" y="28.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cabecera</text>
+<text x="110.0" y="43.0" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M184.043125 3 H179.043125 V60 H184.043125 M179.043125 31.5 H173.043125" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="190.0" y="14.5" font-size="12" text-anchor="start" fill="#1f2933">Mes (1 vez)</text>
+<text x="190.0" y="35.5" font-size="12" text-anchor="start" fill="#1f2933">Año (1 vez)</text>
+<text x="190.0" y="56.5" font-size="12" text-anchor="start" fill="#1f2933">Fecha de emisión (1 vez)</text>
+<text x="110.0" y="133.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cuerpo</text>
+<text x="110.0" y="148.0" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M172.009375 66 H167.009375 V207 H172.009375 M167.009375 136.5 H161.009375" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="178.0" y="133.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Página</text>
+<text x="178.0" y="148.0" font-size="12" text-anchor="start" fill="#1f2933">(n veces)</text>
+<path d="M247.35375 66 H242.35375 V207 H247.35375 M242.35375 136.5 H236.35375" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="253.4" y="80.5" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cabecera</text>
+<text x="253.4" y="95.5" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M327.385625 66 H322.385625 V102 H327.385625 M322.385625 84.0 H316.385625" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="333.4" y="77.5" font-size="12" text-anchor="start" fill="#1f2933">Nro. de página (1 vez)</text>
+<text x="333.4" y="98.5" font-size="12" text-anchor="start" fill="#1f2933">Total de páginas (1 vez)</text>
+<text x="253.4" y="154.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cuerpo</text>
+<text x="253.4" y="169.0" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M315.351875 108 H310.351875 V207 H315.351875 M310.351875 157.5 H304.351875" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="321.4" y="154.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Artefacto</text>
+<text x="321.4" y="169.0" font-size="12" text-anchor="start" fill="#1f2933">(a veces)</text>
+<path d="M394.024375 108 H389.024375 V207 H394.024375 M389.024375 157.5 H383.024375" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="400.0" y="119.5" font-size="12" text-anchor="start" fill="#1f2933">Puesto (1 vez)</text>
+<text x="400.0" y="140.5" font-size="12" text-anchor="start" fill="#1f2933">Descripción (1 vez)</text>
+<text x="400.0" y="161.5" font-size="12" text-anchor="start" fill="#1f2933">Tipo (1 vez)</text>
+<text x="400.0" y="182.5" font-size="12" text-anchor="start" fill="#1f2933">Cantidad de reclamos (1 vez)</text>
+<text x="400.0" y="203.5" font-size="12" text-anchor="start" fill="#1f2933">Porcentaje (1 vez)</text>
+<text x="110.0" y="224.3" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Pie</text>
+<text x="110.0" y="239.3" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M166.6825 213 H161.6825 V242.7 H166.6825 M161.6825 227.85 H155.6825" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="172.7" y="224.5" font-size="12" text-anchor="start" fill="#1f2933">Total de reclamos (1 vez)</text></svg>

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="588" height="794" viewBox="-14.0 -14.0 588.0 794.0" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Distribuidora de pinturas: tarjetas CRC de Pedido, ItemPedido, Pintura y Pintureria</title><rect x="-14.0" y="-14.0" width="588.0" height="794.0" fill="#ffffff"/><rect x="0.0" y="0.0" width="560.0" height="217.0" rx="5" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="0.0" y="0.0" width="560.0" height="55.0" rx="5" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="12.0" y="23.0" font-size="15" text-anchor="start" fill="#1f2933" font-weight="bold">Pedido</text>
+<text x="12.0" y="41.0" font-size="12" text-anchor="start" fill="#1f2933">Propósito: reunir lo que pide una pinturería y seguirlo hasta la entrega.</text>
+<path d="M0.0 55.0 L560.0 55.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="73.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Responsabilidades</text>
+<text x="402.0" y="73.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Colaboraciones</text>
+<path d="M0.0 81.0 L560.0 81.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M390.0 55.0 L390.0 217.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="99.0" font-size="13" text-anchor="start" fill="#1f2933">Conocer su número, su fecha y su estado</text>
+<text x="402.0" y="99.0" font-size="13" text-anchor="start" fill="#1f2933">—</text>
+<path d="M0.0 107.0 L560.0 107.0" fill="none" stroke="#c9d2da" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="125.0" font-size="13" text-anchor="start" fill="#1f2933">Agregar un ítem</text>
+<text x="402.0" y="125.0" font-size="13" text-anchor="start" fill="#1f2933">ItemPedido</text>
+<path d="M0.0 133.0 L560.0 133.0" fill="none" stroke="#c9d2da" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="151.0" font-size="13" text-anchor="start" fill="#1f2933">Calcular el total</text>
+<text x="402.0" y="151.0" font-size="13" text-anchor="start" fill="#1f2933">ItemPedido</text>
+<path d="M0.0 159.0 L560.0 159.0" fill="none" stroke="#c9d2da" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="177.0" font-size="13" text-anchor="start" fill="#1f2933">Conocer la forma de pago</text>
+<text x="402.0" y="177.0" font-size="13" text-anchor="start" fill="#1f2933">FormaPago</text>
+<path d="M0.0 185.0 L560.0 185.0" fill="none" stroke="#c9d2da" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="203.0" font-size="13" text-anchor="start" fill="#1f2933">Conocer quién lo hizo</text>
+<text x="402.0" y="203.0" font-size="13" text-anchor="start" fill="#1f2933">Pintureria</text>
+<rect x="0.0" y="235.0" width="560.0" height="165.0" rx="5" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="0.0" y="235.0" width="560.0" height="55.0" rx="5" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="12.0" y="258.0" font-size="15" text-anchor="start" fill="#1f2933" font-weight="bold">ItemPedido</text>
+<text x="12.0" y="276.0" font-size="12" text-anchor="start" fill="#1f2933">Propósito: decir cuánto se pide de una pintura y con qué urgencia.</text>
+<path d="M0.0 290.0 L560.0 290.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="308.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Responsabilidades</text>
+<text x="402.0" y="308.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Colaboraciones</text>
+<path d="M0.0 316.0 L560.0 316.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M390.0 290.0 L390.0 400.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="334.0" font-size="13" text-anchor="start" fill="#1f2933">Conocer la cantidad de latas</text>
+<text x="402.0" y="334.0" font-size="13" text-anchor="start" fill="#1f2933">—</text>
+<path d="M0.0 342.0 L560.0 342.0" fill="none" stroke="#c9d2da" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="360.0" font-size="13" text-anchor="start" fill="#1f2933">Conocer la pintura pedida y la prioridad</text>
+<text x="402.0" y="360.0" font-size="13" text-anchor="start" fill="#1f2933">Pintura, Prioridad</text>
+<path d="M0.0 368.0 L560.0 368.0" fill="none" stroke="#c9d2da" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="386.0" font-size="13" text-anchor="start" fill="#1f2933">Calcular el subtotal</text>
+<text x="402.0" y="386.0" font-size="13" text-anchor="start" fill="#1f2933">Pintura</text>
+<rect x="0.0" y="418.0" width="560.0" height="165.0" rx="5" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="0.0" y="418.0" width="560.0" height="55.0" rx="5" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="12.0" y="441.0" font-size="15" text-anchor="start" fill="#1f2933" font-weight="bold">Pintura</text>
+<text x="12.0" y="459.0" font-size="12" text-anchor="start" fill="#1f2933">Propósito: describir un producto que vende la distribuidora.</text>
+<path d="M0.0 473.0 L560.0 473.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="491.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Responsabilidades</text>
+<text x="402.0" y="491.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Colaboraciones</text>
+<path d="M0.0 499.0 L560.0 499.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M390.0 473.0 L390.0 583.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="517.0" font-size="13" text-anchor="start" fill="#1f2933">Conocer su marca, su color, su calidad y su precio</text>
+<text x="402.0" y="517.0" font-size="13" text-anchor="start" fill="#1f2933">—</text>
+<path d="M0.0 525.0 L560.0 525.0" fill="none" stroke="#c9d2da" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="543.0" font-size="13" text-anchor="start" fill="#1f2933">Conocer su stock</text>
+<text x="402.0" y="543.0" font-size="13" text-anchor="start" fill="#1f2933">—</text>
+<path d="M0.0 551.0 L560.0 551.0" fill="none" stroke="#c9d2da" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="569.0" font-size="13" text-anchor="start" fill="#1f2933">Determinar si alcanza para una cantidad</text>
+<text x="402.0" y="569.0" font-size="13" text-anchor="start" fill="#1f2933">—</text>
+<rect x="0.0" y="601.0" width="560.0" height="165.0" rx="5" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="0.0" y="601.0" width="560.0" height="55.0" rx="5" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="12.0" y="624.0" font-size="15" text-anchor="start" fill="#1f2933" font-weight="bold">Pintureria</text>
+<text x="12.0" y="642.0" font-size="12" text-anchor="start" fill="#1f2933">Propósito: representar al comercio que compra.</text>
+<path d="M0.0 656.0 L560.0 656.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="674.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Responsabilidades</text>
+<text x="402.0" y="674.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Colaboraciones</text>
+<path d="M0.0 682.0 L560.0 682.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M390.0 656.0 L390.0 766.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="700.0" font-size="13" text-anchor="start" fill="#1f2933">Conocer su nombre, su dirección y su referente</text>
+<text x="402.0" y="700.0" font-size="13" text-anchor="start" fill="#1f2933">—</text>
+<path d="M0.0 708.0 L560.0 708.0" fill="none" stroke="#c9d2da" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="726.0" font-size="13" text-anchor="start" fill="#1f2933">Saber si tiene cuenta corriente</text>
+<text x="402.0" y="726.0" font-size="13" text-anchor="start" fill="#1f2933">CuentaCorriente</text>
+<path d="M0.0 734.0 L560.0 734.0" fill="none" stroke="#c9d2da" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="752.0" font-size="13" text-anchor="start" fill="#1f2933">Conocer sus pedidos</text>
+<text x="402.0" y="752.0" font-size="13" text-anchor="start" fill="#1f2933">Pedido</text></svg>

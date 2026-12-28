@@ -1,0 +1,75 @@
+@startuml
+!include _estilo.iuml
+skinparam nodesep 95
+skinparam ranksep 55
+' Vuelto a dibujar de las diapositivas «Realización de CU» (cátedra, 2026).
+class UIAgregarAnalisis {
+  + create()
+  + mostrarOpciones(opciones)
+  + solicitarDNI()
+  + solicitarMatricula()
+  + ElegirTipoAnalisis()
+}
+class CTRLAgregarAnalisis {
+  + create()
+  + nuevoAnalisis()
+  + BuscarPaciente(DNI)
+  + BuscarMatricula(matricula)
+  + MostrarTipoAnalisis(tipoAnalisis)
+}
+class CliLab {
+  - direccion: string
+  - telefono: integer
+  - director: string
+  + AgregarAnalisis(p, m, tA)
+}
+class Medico {
+  - nom_y_ap: string
+  - matricula: integer
+  + addMedico()
+}
+class Especialidad {
+  - tipo: string
+  + addEspecialidad()
+}
+class Analisis {
+  - fecha_solicitud: date
+  - fecha_entrega: date
+  - diagnostico_presuntivo: string
+  + create()
+  + obtenerLinea_analisis()
+  + setFechaSolicitud(fecha)
+  + setMedico(m)
+  + setPaciente(p)
+}
+class Paciente {
+  - nom_y_ap: string
+  - DNI: integer
+  - calle: string
+  - número: integer
+  - barrio: string
+  - localidad: string
+  - provincia: string
+  + addPaciente()
+}
+class Linea_analisis {
+  - descripcion: string
+  - rangos_normales: decimal
+  - valores_obtenidos: decimal
+  + addLinea_analisis()
+}
+class Tipo_analisis {
+  - tipo: string
+  + addTipo_analisis()
+}
+UIAgregarAnalisis "1" -right- "1" CTRLAgregarAnalisis
+CTRLAgregarAnalisis "1" -- "1" CliLab
+CliLab "1..1" *-- "1..*" Medico : trabaja con
+CliLab "1..1" *-- "1..*" Analisis : realiza
+CliLab "1..1" *-- "1..*" Paciente : atiende
+Medico "1..1" -left- "1..*" Especialidad : tiene
+Medico "1..1" -right- "1..*" Analisis : solicita
+Paciente "1..1" -left- "1..*" Analisis : se realiza
+Analisis "1..1" *-- "1..*" Linea_analisis : tiene
+Linea_analisis "1..*" -left- "1..1" Tipo_analisis
+@enduml

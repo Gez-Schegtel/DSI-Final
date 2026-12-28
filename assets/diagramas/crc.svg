@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="488" height="236" viewBox="-14.0 -14.0 488.0 236.0" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Tarjeta CRC de la clase Préstamo, con su propósito, cuatro responsabilidades y las clases con las que colabora</title><rect x="-14.0" y="-14.0" width="488.0" height="236.0" fill="#ffffff"/><rect x="0.0" y="0.0" width="460.0" height="208.0" rx="5" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="0.0" y="0.0" width="460.0" height="55.0" rx="5" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="12.0" y="23.0" font-size="15" text-anchor="start" fill="#1f2933" font-weight="bold">Préstamo</text>
+<text x="448.0" y="23.0" font-size="12" text-anchor="end" fill="#1f2933" font-style="italic">information holder</text>
+<text x="12.0" y="41.0" font-size="12" text-anchor="start" fill="#1f2933">Propósito: representa el retiro de un ejemplar por parte de un estudiante</text>
+<path d="M0.0 55.0 L460.0 55.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="73.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Responsabilidades</text>
+<text x="292.0" y="73.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Colaboraciones</text>
+<path d="M0.0 81.0 L460.0 81.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M280.0 55.0 L280.0 208.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="99.0" font-size="13" text-anchor="start" fill="#1f2933">Conocer la fecha en que se retiró y la fecha</text>
+<text x="12.0" y="116.0" font-size="13" text-anchor="start" fill="#1f2933">en que vence</text>
+<text x="292.0" y="99.0" font-size="13" text-anchor="start" fill="#1f2933">—</text>
+<path d="M0.0 124.0 L460.0 124.0" fill="none" stroke="#c9d2da" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="142.0" font-size="13" text-anchor="start" fill="#1f2933">Calcular la fecha de vencimiento</text>
+<text x="292.0" y="142.0" font-size="13" text-anchor="start" fill="#1f2933">Ejemplar</text>
+<path d="M0.0 150.0 L460.0 150.0" fill="none" stroke="#c9d2da" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="168.0" font-size="13" text-anchor="start" fill="#1f2933">Saber si está vencido</text>
+<text x="292.0" y="168.0" font-size="13" text-anchor="start" fill="#1f2933">—</text>
+<path d="M0.0 176.0 L460.0 176.0" fill="none" stroke="#c9d2da" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="194.0" font-size="13" text-anchor="start" fill="#1f2933">Registrar cada renovación</text>
+<text x="292.0" y="194.0" font-size="13" text-anchor="start" fill="#1f2933">Renovación</text></svg>

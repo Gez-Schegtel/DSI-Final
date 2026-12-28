@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="888" height="434" viewBox="-14.0 -14.0 888.0 434.0" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Mapa de relaciones entre los temas: casos de uso, PUDS, arquitectura, calidad, usabilidad, máquina de estados, vista estática, patrones GoF, GRASP, SOLID, principios de objetos, cohesión y acoplamiento, y XP</title><rect x="-14.0" y="-14.0" width="888.0" height="434.0" fill="#ffffff"/><rect x="0.0" y="0.0" width="150.0" height="40.0" rx="4" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="75.0" y="24.7" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Casos de uso</text>
+<rect x="236.0" y="0.0" width="150.0" height="40.0" rx="4" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="311.0" y="24.7" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">PUDS</text>
+<rect x="472.0" y="0.0" width="150.0" height="40.0" rx="4" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="547.0" y="24.7" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Arquitectura</text>
+<rect x="708.0" y="0.0" width="150.0" height="40.0" rx="4" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="783.0" y="24.7" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Calidad</text>
+<rect x="0.0" y="122.0" width="150.0" height="40.0" rx="4" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="75.0" y="146.7" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Máquina de estados</text>
+<rect x="236.0" y="122.0" width="150.0" height="40.0" rx="4" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="311.0" y="146.7" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Agilidad y XP</text>
+<rect x="708.0" y="122.0" width="150.0" height="40.0" rx="4" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="783.0" y="146.7" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Usabilidad</text>
+<rect x="0.0" y="244.0" width="150.0" height="40.0" rx="4" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="75.0" y="268.7" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Vista estática</text>
+<rect x="236.0" y="244.0" width="150.0" height="40.0" rx="4" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="311.0" y="268.7" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Patrones GoF</text>
+<rect x="472.0" y="244.0" width="150.0" height="40.0" rx="4" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="547.0" y="268.7" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">GRASP</text>
+<rect x="708.0" y="244.0" width="150.0" height="40.0" rx="4" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="783.0" y="260.7" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Cohesión y</text>
+<text x="783.0" y="276.7" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">acoplamiento</text>
+<rect x="236.0" y="366.0" width="150.0" height="40.0" rx="4" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="311.0" y="390.7" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Principios de POO</text>
+<rect x="472.0" y="366.0" width="150.0" height="40.0" rx="4" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="547.0" y="390.7" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">SOLID</text>
+<path d="M150.0 20.0 L236.0 20.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M225.0 14.0 L236.0 20.0 L225.0 26.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="193.0" y="12.0" font-size="12" text-anchor="middle" fill="#1f2933">lo dirigen</text>
+<path d="M386.0 20.0 L472.0 20.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M461.0 14.0 L472.0 20.0 L461.0 26.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="429.0" y="12.0" font-size="12" text-anchor="middle" fill="#1f2933">se centra</text>
+<text x="429.0" y="37.0" font-size="12" text-anchor="middle" fill="#1f2933">en ella</text>
+<path d="M622.0 20.0 L708.0 20.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M697.0 14.0 L708.0 20.0 L697.0 26.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="665.0" y="12.0" font-size="12" text-anchor="middle" fill="#1f2933">la hace</text>
+<text x="665.0" y="37.0" font-size="12" text-anchor="middle" fill="#1f2933">posible</text>
+<path d="M783.0 122.0 L783.0 40.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M777.0 51.0 L783.0 40.0 L789.0 51.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="792.0" y="77.5" font-size="12" text-anchor="start" fill="#1f2933">es uno de</text>
+<text x="792.0" y="92.5" font-size="12" text-anchor="start" fill="#1f2933">sus atributos</text>
+<path d="M311.0 122.0 L311.0 40.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M305.0 51.0 L311.0 40.0 L317.0 51.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="320.0" y="77.5" font-size="12" text-anchor="start" fill="#1f2933">otra forma</text>
+<text x="320.0" y="92.5" font-size="12" text-anchor="start" fill="#1f2933">de proceso</text>
+<path d="M311.0 162.0 L311.0 244.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M317.0 233.0 L311.0 244.0 L305.0 233.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="320.0" y="199.5" font-size="12" text-anchor="start" fill="#1f2933">refactoriza</text>
+<text x="320.0" y="214.5" font-size="12" text-anchor="start" fill="#1f2933">hacia patrones</text>
+<path d="M150.0 152.0 L262.0 244.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M257.3 232.4 L262.0 244.0 L249.7 241.7" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="168.0" y="206.0" font-size="12" text-anchor="end" fill="#1f2933">se implementa</text>
+<text x="168.0" y="221.0" font-size="12" text-anchor="end" fill="#1f2933">con State</text>
+<path d="M150.0 264.0 L236.0 264.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M225.0 258.0 L236.0 264.0 L225.0 270.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="193.0" y="256.0" font-size="12" text-anchor="middle" fill="#1f2933">los dibuja</text>
+<path d="M472.0 264.0 L386.0 264.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M397.0 270.0 L386.0 264.0 L397.0 258.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="429.0" y="256.0" font-size="12" text-anchor="middle" fill="#1f2933">dicen por qué</text>
+<text x="429.0" y="281.0" font-size="12" text-anchor="middle" fill="#1f2933">funcionan</text>
+<path d="M622.0 264.0 L708.0 264.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M697.0 258.0 L708.0 264.0 L697.0 270.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="665.0" y="256.0" font-size="12" text-anchor="middle" fill="#1f2933">buscan</text>
+<text x="665.0" y="281.0" font-size="12" text-anchor="middle" fill="#1f2933">su equilibrio</text>
+<path d="M547.0 366.0 L547.0 284.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M541.0 295.0 L547.0 284.0 L553.0 295.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="556.0" y="321.5" font-size="12" text-anchor="start" fill="#1f2933">misma idea,</text>
+<text x="556.0" y="336.5" font-size="12" text-anchor="start" fill="#1f2933">otro nivel</text>
+<path d="M386.0 386.0 L472.0 386.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M461.0 380.0 L472.0 386.0 L461.0 392.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="429.0" y="378.0" font-size="12" text-anchor="middle" fill="#1f2933">son la base</text>
+<path d="M311.0 366.0 L311.0 284.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M305.0 295.0 L311.0 284.0 L317.0 295.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="320.0" y="321.5" font-size="12" text-anchor="start" fill="#1f2933">herencia,</text>
+<text x="320.0" y="336.5" font-size="12" text-anchor="start" fill="#1f2933">polimorfismo</text></svg>

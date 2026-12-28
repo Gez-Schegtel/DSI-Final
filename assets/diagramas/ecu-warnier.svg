@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="696" height="325" viewBox="-14.0 -11.5 696.1 325.2" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Warnier del informe de inscriptos</title><rect x="-14.0" y="-11.5" width="696.1" height="325.2" fill="#ffffff"/><text x="0.0" y="147.7" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Inscriptos</text>
+<text x="0.0" y="162.7" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">a cursos</text>
+<path d="M77.34125 3 H72.34125 V299.4 H77.34125 M72.34125 151.2 H66.34125" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="83.3" y="28.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cabecera</text>
+<text x="83.3" y="43.0" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M157.37312500000002 3 H152.37312500000002 V60 H157.37312500000002 M152.37312500000002 31.5 H146.37312500000002" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="163.4" y="14.5" font-size="12" text-anchor="start" fill="#1f2933">Mes (1 vez)</text>
+<text x="163.4" y="35.5" font-size="12" text-anchor="start" fill="#1f2933">Año (1 vez)</text>
+<text x="163.4" y="56.5" font-size="12" text-anchor="start" fill="#1f2933">Fecha de emisión (1 vez)</text>
+<text x="83.3" y="161.3" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cuerpo</text>
+<text x="83.3" y="176.3" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M145.33937500000002 66 H140.33937500000002 V263.7 H145.33937500000002 M140.33937500000002 164.85 H134.33937500000002" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="151.3" y="161.3" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Página</text>
+<text x="151.3" y="176.3" font-size="12" text-anchor="start" fill="#1f2933">(n veces)</text>
+<path d="M220.68375000000003 66 H215.68375000000003 V263.7 H220.68375000000003 M215.68375000000003 164.85 H209.68375000000003" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="226.7" y="80.5" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cabecera</text>
+<text x="226.7" y="95.5" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M300.71562500000005 66 H295.71562500000005 V102 H300.71562500000005 M295.71562500000005 84.0 H289.71562500000005" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="306.7" y="77.5" font-size="12" text-anchor="start" fill="#1f2933">N.º de página (1 vez)</text>
+<text x="306.7" y="98.5" font-size="12" text-anchor="start" fill="#1f2933">Total de páginas (1 vez)</text>
+<text x="226.7" y="182.4" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cuerpo</text>
+<text x="226.7" y="197.4" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M288.68187500000005 108 H283.68187500000005 V263.70000000000005 H288.68187500000005 M283.68187500000005 185.85000000000002 H277.68187500000005" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="294.7" y="182.4" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Curso</text>
+<text x="294.7" y="197.4" font-size="12" text-anchor="start" fill="#1f2933">(m veces)</text>
+<path d="M367.34875000000005 108 H362.34875000000005 V263.70000000000005 H367.34875000000005 M362.34875000000005 185.85000000000002 H356.34875000000005" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="373.3" y="133.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cabecera</text>
+<text x="373.3" y="148.0" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M447.38062500000007 108 H442.38062500000007 V165 H447.38062500000007 M442.38062500000007 136.5 H436.38062500000007" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="453.4" y="119.5" font-size="12" text-anchor="start" fill="#1f2933">Nombre (1 vez)</text>
+<text x="453.4" y="140.5" font-size="12" text-anchor="start" fill="#1f2933">Cupo (1 vez)</text>
+<text x="453.4" y="161.5" font-size="12" text-anchor="start" fill="#1f2933">Instructor (1 vez)</text>
+<text x="373.3" y="196.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cuerpo</text>
+<text x="373.3" y="211.0" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M435.34687500000007 171 H430.34687500000007 V228 H435.34687500000007 M430.34687500000007 199.5 H424.34687500000007" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="441.3" y="196.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Inscripto</text>
+<text x="441.3" y="211.0" font-size="12" text-anchor="start" fill="#1f2933">(k veces)</text>
+<path d="M512.0150000000001 171 H507.0150000000001 V228 H512.0150000000001 M507.0150000000001 199.5 H501.0150000000001" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="518.0" y="182.5" font-size="12" text-anchor="start" fill="#1f2933">DNI (1 vez)</text>
+<text x="518.0" y="203.5" font-size="12" text-anchor="start" fill="#1f2933">Apellido y nombre (1 vez)</text>
+<text x="518.0" y="224.5" font-size="12" text-anchor="start" fill="#1f2933">Fecha de inscripción (1 vez)</text>
+<text x="373.3" y="245.3" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Pie</text>
+<text x="373.3" y="260.4" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M430.02000000000004 234 H425.02000000000004 V263.7 H430.02000000000004 M425.02000000000004 248.85 H419.02000000000004" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="436.0" y="245.5" font-size="12" text-anchor="start" fill="#1f2933">Inscriptos en el curso (1 vez)</text>
+<text x="83.3" y="281.1" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Pie</text>
+<text x="83.3" y="296.1" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M140.0125 269.7 H135.0125 V299.4 H140.0125 M135.0125 284.55 H129.0125" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="146.0" y="281.2" font-size="12" text-anchor="start" fill="#1f2933">Total de inscriptos (1 vez)</text></svg>

@@ -1,0 +1,66 @@
+@startuml
+!include _estilo.iuml
+class ElArriero {
+  - direccion: string
+  + generarListadoAContratar(mes)
+  + agregarDemo(g, ac)
+}
+class Grupo {
+  - nombre: string
+  - tipoMusica: string
+  - antiguedad: int
+  + getPromedio(mes)
+  + promover()
+}
+class Integrante {
+  - nombre: string
+  - instrumento: string
+}
+class Demo {
+  - fecha: Date
+  - aceptado: boolean
+  + cumpleCriterios(LC)
+}
+class Tema {
+  - titulo: string
+  - duracion: int
+}
+class Comprobante {
+  - numero: int
+  - fecha: Date
+}
+class Criterio {
+  - semana: Date
+  - descripcion: string
+}
+class Empleado {
+  - legajo: int
+  - nombre: string
+  - cargo: string
+  - disponible: boolean
+}
+class Audicion {
+  - fecha: Date
+  + esDelMes(mes)
+  + getPuntajePromedio()
+  + add(ca)
+}
+class Calificacion {
+  - puntaje: decimal
+  - leGusto: boolean
+  - aMejorar: string
+  + getPuntaje()
+}
+ElArriero "1" *--> "*" Grupo : evalúa
+ElArriero "1" *--> "*" Empleado : emplea
+ElArriero "1" *--> "*" Criterio : fija
+Grupo "1" *--> "1..*" Integrante : formado por
+Grupo "1" *--> "1..*" Demo : presenta
+Grupo "1" *--> "*" Audicion : hace
+Demo "1" *--> "1..*" Tema : incluye
+Demo "1" *--> "0..1" Comprobante : recibe
+Demo "*" --> "1" Empleado : lo escucha
+Audicion "1" *--> "*" Calificacion : recibe
+Calificacion "*" --> "1" Empleado : la pone
+Demo ..> Criterio : usa
+@enduml

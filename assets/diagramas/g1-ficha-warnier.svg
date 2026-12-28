@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="416" height="226" viewBox="-14.0 -11.7 416.1 226.4" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Warnier-Orr de la ficha de un cliente: no lleva página porque entra en una sola hoja</title><rect x="-14.0" y="-11.7" width="416.1" height="226.4" fill="#ffffff"/><text x="0.0" y="98.3" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Ficha del</text>
+<text x="0.0" y="113.3" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">cliente</text>
+<path d="M72.00874999999999 3 H67.00874999999999 V200.7 H72.00874999999999 M67.00874999999999 101.85 H61.00874999999999" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="78.0" y="14.3" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cabecera</text>
+<text x="78.0" y="29.3" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M152.04062499999998 3 H147.04062499999998 V32.699999999999996 H152.04062499999998 M147.04062499999998 17.849999999999998 H141.04062499999998" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="158.0" y="14.5" font-size="12" text-anchor="start" fill="#1f2933">Fecha de emisión (1 vez)</text>
+<text x="78.0" y="116.2" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cuerpo</text>
+<text x="78.0" y="131.2" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M140.00687499999998 38.699999999999996 H135.00687499999998 V200.7 H140.00687499999998 M135.00687499999998 119.69999999999999 H129.00687499999998" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="146.0" y="63.7" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cliente</text>
+<text x="146.0" y="78.7" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M206.01187499999997 38.699999999999996 H201.01187499999997 V95.69999999999999 H206.01187499999997 M201.01187499999997 67.19999999999999 H195.01187499999997" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="212.0" y="50.2" font-size="12" text-anchor="start" fill="#1f2933">Apellido y nombre (1 vez)</text>
+<text x="212.0" y="71.2" font-size="12" text-anchor="start" fill="#1f2933">DNI (1 vez)</text>
+<text x="212.0" y="92.2" font-size="12" text-anchor="start" fill="#1f2933">Teléfono de contacto (1 vez)</text>
+<text x="146.0" y="147.7" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Reclamo abierto</text>
+<text x="146.0" y="162.7" font-size="12" text-anchor="start" fill="#1f2933">(r veces)</text>
+<path d="M259.365 101.69999999999999 H254.36499999999998 V200.7 H259.365 M254.36499999999998 151.2 H248.36499999999998" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="265.4" y="113.2" font-size="12" text-anchor="start" fill="#1f2933">Número (1 vez)</text>
+<text x="265.4" y="134.2" font-size="12" text-anchor="start" fill="#1f2933">Fecha (1 vez)</text>
+<text x="265.4" y="155.2" font-size="12" text-anchor="start" fill="#1f2933">Artefacto (1 vez)</text>
+<text x="265.4" y="176.2" font-size="12" text-anchor="start" fill="#1f2933">Nro. de serie (1 vez)</text>
+<text x="265.4" y="197.2" font-size="12" text-anchor="start" fill="#1f2933">Falla informada (1 vez)</text></svg>

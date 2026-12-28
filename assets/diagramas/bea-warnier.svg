@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="655" height="298" viewBox="-14.0 -11.5 655.4 297.9" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Warnier del informe de turnos realizados</title><rect x="-14.0" y="-11.5" width="655.4" height="297.9" fill="#ffffff"/><text x="0.0" y="134.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Turnos</text>
+<text x="0.0" y="149.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">realizados</text>
+<path d="M78.689375 3 H73.689375 V272.09999999999997 H78.689375 M73.689375 137.54999999999998 H67.689375" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="84.7" y="28.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cabecera</text>
+<text x="84.7" y="43.0" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M158.72125 3 H153.72125 V60 H158.72125 M153.72125 31.5 H147.72125" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="164.7" y="14.5" font-size="12" text-anchor="start" fill="#1f2933">Mes (1 vez)</text>
+<text x="164.7" y="35.5" font-size="12" text-anchor="start" fill="#1f2933">Año (1 vez)</text>
+<text x="164.7" y="56.5" font-size="12" text-anchor="start" fill="#1f2933">Fecha de emisión (1 vez)</text>
+<text x="84.7" y="147.7" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cuerpo</text>
+<text x="84.7" y="162.7" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M146.6875 66 H141.6875 V236.4 H146.6875 M141.6875 151.2 H135.6875" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="152.7" y="147.7" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Página</text>
+<text x="152.7" y="162.7" font-size="12" text-anchor="start" fill="#1f2933">(n veces)</text>
+<path d="M222.031875 66 H217.031875 V236.4 H222.031875 M217.031875 151.2 H211.031875" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="228.0" y="80.5" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cabecera</text>
+<text x="228.0" y="95.5" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M302.06375 66 H297.06375 V102 H302.06375 M297.06375 84.0 H291.06375" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="308.1" y="77.5" font-size="12" text-anchor="start" fill="#1f2933">N.º de página (1 vez)</text>
+<text x="308.1" y="98.5" font-size="12" text-anchor="start" fill="#1f2933">Total de páginas (1 vez)</text>
+<text x="228.0" y="168.7" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cuerpo</text>
+<text x="228.0" y="183.7" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M290.03000000000003 108 H285.03000000000003 V236.4 H290.03000000000003 M285.03000000000003 172.2 H279.03000000000003" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="296.0" y="168.7" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Servicio</text>
+<text x="296.0" y="183.7" font-size="12" text-anchor="start" fill="#1f2933">(m veces)</text>
+<path d="M368.69687500000003 108 H363.69687500000003 V236.4 H368.69687500000003 M363.69687500000003 172.2 H357.69687500000003" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="374.7" y="119.3" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cabecera</text>
+<text x="374.7" y="134.3" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M448.72875000000005 108 H443.72875000000005 V137.7 H448.72875000000005 M443.72875000000005 122.85 H437.72875000000005" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="454.7" y="119.5" font-size="12" text-anchor="start" fill="#1f2933">Nombre del servicio (1 vez)</text>
+<text x="374.7" y="168.7" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cuerpo</text>
+<text x="374.7" y="183.7" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M436.69500000000005 143.7 H431.69500000000005 V200.7 H436.69500000000005 M431.69500000000005 172.2 H425.69500000000005" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="442.7" y="168.7" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Turno</text>
+<text x="442.7" y="183.7" font-size="12" text-anchor="start" fill="#1f2933">(k veces)</text>
+<path d="M511.36625000000004 143.7 H506.36625000000004 V200.7 H511.36625000000004 M506.36625000000004 172.2 H500.36625000000004" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="517.4" y="155.2" font-size="12" text-anchor="start" fill="#1f2933">Fecha y hora (1 vez)</text>
+<text x="517.4" y="176.2" font-size="12" text-anchor="start" fill="#1f2933">Cliente (1 vez)</text>
+<text x="517.4" y="197.2" font-size="12" text-anchor="start" fill="#1f2933">Especialista (1 vez)</text>
+<text x="374.7" y="218.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Pie</text>
+<text x="374.7" y="233.0" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M431.368125 206.7 H426.368125 V236.39999999999998 H431.368125 M426.368125 221.54999999999998 H420.368125" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="437.4" y="218.2" font-size="12" text-anchor="start" fill="#1f2933">Total del servicio (1 vez)</text>
+<text x="84.7" y="253.8" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Pie</text>
+<text x="84.7" y="268.8" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M141.360625 242.4 H136.360625 V272.1 H141.360625 M136.360625 257.25 H130.360625" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="147.4" y="253.9" font-size="12" text-anchor="start" fill="#1f2933">Total general (1 vez)</text></svg>

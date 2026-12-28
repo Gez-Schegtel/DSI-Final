@@ -1,0 +1,23 @@
+@startsalt
+skinparam defaultFontName "Liberation Sans"
+skinparam defaultFontSize 14
+{+
+  { <b>Agenda de profesionales</b> | . | <u>Profesionales</u> | <u>Informes</u> | <u>Ayuda</u> | <u>Salir</u> }
+  ==
+  { <b>Nuevo profesional</b> }
+  {^"Datos personales"
+    { Nombre * | "Laura           " | Apellido * | "Benítez         " }
+    { Matrícula * | "10452     " | Profesión * | ^Cardiología^ | <u>Agregar profesión</u> }
+  }
+  {^"Puntos de contacto (al menos uno)"
+    {#
+      Prioridad | Tipo | Dato | Acciones
+      ^Primario^ | Teléfono móvil | 362 455-1020 | <u>Editar</u>  <u>Quitar</u>
+      ^Secundario^ | Dirección postal | Sarmiento 123, Resistencia (3500) | <u>Editar</u>  <u>Quitar</u>
+      ^Secundario^ | E-mail | lbenitez@correo.com | <u>Editar</u>  <u>Quitar</u>
+    }
+    { Agregar: | [Teléfono] | [Dirección postal] | [E-mail] }
+  }
+  { [Guardar profesional] | [Cancelar] }
+}
+@endsalt

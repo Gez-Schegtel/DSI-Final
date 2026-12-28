@@ -1,0 +1,48 @@
+@startsalt
+skinparam defaultFontName "Liberation Sans"
+skinparam defaultFontSize 14
+{
+  {+
+    { <b>La Esquina</b> | . | <u>Salir</u> }
+    ==
+    { [  Escanear código QR  ] }
+    ==
+    { <b>Usos de hoy: 6</b> }
+    {#
+      Hora | Descuento | Monto
+      13:10 | 20 % | $ 1.800
+      12:42 | 20 % | $ 2.100
+    }
+    { <u>Ver historial completo</u> }
+  } | {+
+    { <u>Volver</u> | . | Revisá antes de aplicar }
+    ==
+    { <b>Descuento válido</b> }
+    { 20 % en menú del día }
+    { Asociada: Sosa, Ana · Mat. 5120 }
+    { Importe de la compra * | "$ 9.000 " }
+    { Descuento: $ 1.800 }
+    { <b>Cobrás $ 7.200</b> }
+    { [Aplicar descuento] | [Cancelar] }
+  } | {+
+    { <u>Volver</u> | . | No se puede aplicar }
+    ==
+    { <b>El descuento venció el 31/10/2026</b> }
+    { No cobres con descuento. }
+    { El asociado puede ver }
+    { otros vigentes en su aplicación. }
+    { [Escanear otro] }
+  } | {+
+    { <b>Historial</b> }
+    ==
+    { Desde | "01/11/2026" | Hasta | "30/11/2026" }
+    {#
+      Fecha | Asociado | Descuento | Monto
+      14/11 | Sosa, Ana | 20 % | $ 1.800
+      14/11 | Paz, Luis | 20 % | $ 2.100
+      13/11 | Ruiz, Eva | 20 % | $ 1.500
+    }
+    { <b>3 usos · $ 5.400</b> }
+  }
+}
+@endsalt

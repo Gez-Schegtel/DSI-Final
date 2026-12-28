@@ -1,0 +1,29 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+participant ":CTRLRegistrarDevolucion" as C
+participant ":BiblioUTN" as S
+participant "LSel(l): LineaPrestamo" as L
+participant "ej: Ejemplar" as EJ
+participant "sa: Sancion" as SA
+participant "e: Estudiante" as E
+participant "LS(*): Sancion" as LS
+C -> S ++ : registrarDevolucion(e, LSel)
+loop por cada línea l elegida
+  S -> L ++ : registrarDevolucion(hoy, sano)
+  L -> EJ : devolver(sano)
+  deactivate L
+  S -> L ++ : diasDeAtraso()
+  return d
+  opt d > 0
+    S -> E ++ : agregarSancion("Atraso", d)
+    create SA
+    E --> SA : create("Atraso", hoy, hoy + d)
+    E -> LS : add(sa)
+    deactivate E
+  end
+end
+S --> C
+deactivate S
+@enduml

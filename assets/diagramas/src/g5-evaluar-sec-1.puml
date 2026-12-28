@@ -1,0 +1,41 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+actor "Director de área" as A
+participant ":UIEvaluarEmpleado" as UI
+participant ":CTRLEvaluarEmpleado" as C
+participant ":CTRLSesion" as SE
+participant "d: Empleado" as D
+participant "ar: Area" as AR
+participant ":Empresa" as S
+participant "LE(i): Empleado" as L
+participant "LEP(*): Empleado" as R
+create C
+A --> C : create()
+activate C
+C -> SE ++ : getDirector()
+return d
+C -> D ++ : getAreaQueDirige()
+return ar
+C -> S ++ : getUltimaEvaluacion()
+return ev
+C -> AR ++ : getPendientes(ev)
+create R
+AR --> R : create()
+loop por cada empleado i de LE
+  AR -> L ++ : fueEvaluado(ev)
+  return ya
+  opt no ya
+    AR -> R : add(i)
+  end
+end
+return LEP
+create UI
+C --> UI : create()
+activate UI
+C -> UI : mostrarEmpleados(LEP)
+UI --> A : empleados pendientes
+A --> UI : elige un empleado
+UI --> C : e
+@enduml

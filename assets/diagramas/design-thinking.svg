@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="708" height="163" viewBox="-14.0 -9.0 708.0 162.6" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Las seis fases de Design Thinking según NN/g: empatizar y definir (entender), idear y prototipar (explorar), testear e implementar (materializar)</title><rect x="-14.0" y="-9.0" width="708.0" height="162.6" fill="#ffffff"/><rect x="0.0" y="40.0" width="100.0" height="42.0" rx="6" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="50.0" y="66.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Empatizar</text>
+<rect x="116.0" y="40.0" width="100.0" height="42.0" rx="6" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="166.0" y="66.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Definir</text>
+<path d="M100.0 61.0 L105.0 61.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="116.0,61.0 104.0,55.5 104.0,66.5" fill="#1f2933"/>
+<rect x="232.0" y="40.0" width="100.0" height="42.0" rx="6" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="282.0" y="66.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Idear</text>
+<path d="M216.0 61.0 L221.0 61.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="232.0,61.0 220.0,55.5 220.0,66.5" fill="#1f2933"/>
+<rect x="348.0" y="40.0" width="100.0" height="42.0" rx="6" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="398.0" y="66.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Prototipar</text>
+<path d="M332.0 61.0 L337.0 61.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="348.0,61.0 336.0,55.5 336.0,66.5" fill="#1f2933"/>
+<rect x="464.0" y="40.0" width="100.0" height="42.0" rx="6" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="514.0" y="66.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Testear</text>
+<path d="M448.0 61.0 L453.0 61.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="464.0,61.0 452.0,55.5 452.0,66.5" fill="#1f2933"/>
+<rect x="580.0" y="40.0" width="100.0" height="42.0" rx="6" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="630.0" y="66.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Implementar</text>
+<path d="M564.0 61.0 L569.0 61.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="580.0,61.0 568.0,55.5 568.0,66.5" fill="#1f2933"/>
+<path d="M0 32 V26 H216 V32" fill="none" stroke="#52606d" stroke-width="1.3"/>
+<text x="108.0" y="18.0" font-size="13" text-anchor="middle" fill="#52606d">Entender</text>
+<path d="M232 32 V26 H448 V32" fill="none" stroke="#52606d" stroke-width="1.3"/>
+<text x="340.0" y="18.0" font-size="13" text-anchor="middle" fill="#52606d">Explorar</text>
+<path d="M464 32 V26 H680 V32" fill="none" stroke="#52606d" stroke-width="1.3"/>
+<text x="572.0" y="18.0" font-size="13" text-anchor="middle" fill="#52606d">Materializar</text>
+<path d="M514.0 82.0 L514.0 118.0 L50.0 118.0 L50.0 82.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<path d="M44.0 93.0 L50.0 82.0 L56.0 93.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M282.0 118.0 L282.0 82.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<path d="M276.0 93.0 L282.0 82.0 L288.0 93.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="282.0" y="136.0" font-size="12" text-anchor="middle" fill="#52606d" font-style="italic">no es lineal: se vuelve atrás cuando hace falta</text></svg>

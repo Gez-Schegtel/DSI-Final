@@ -1,0 +1,23 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+participant ":CTRLProgramarPago" as C
+participant ":Clivixa" as S
+participant "pa: Pago" as P
+participant "r: Retencion" as R
+participant "emp: Empresa" as E
+C -> S ++ : agregarPago(emp, LFS, LR, mp, fecha)
+create P
+S --> P : create(mp, fecha)
+loop por cada factura f de LFS
+  S -> P : add(f)
+end
+loop por cada dato de LR
+  create R
+  S --> R : create(tr, importe)
+  S -> P : add(r)
+end
+S -> E : add(pa)
+return pa
+@enduml

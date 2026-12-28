@@ -1,0 +1,40 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+actor "Bibliotecario" as A
+participant ":UIRegistrarDevolucion" as UI
+participant ":CTRLRegistrarDevolucion" as C
+participant ":BiblioUTN" as S
+participant "LP(p): Prestamo" as P
+create C
+A --> C : create()
+activate C
+create UI
+C --> UI : create()
+C -> UI ++ : pedirEjemplar()
+UI -> A : pide el código
+A --> UI : código
+UI -> C : ingresarCodigo(codigo)
+deactivate UI
+C -> S ++ : getPrestamo(codigo)
+return p
+C -> P ++ : getEstudiante()
+return e
+C -> P ++ : getPendientes()
+return LPend
+C -> UI ++ : mostrarPendientes(e, LPend)
+UI -> A : estudiante, ejemplares\ny fechas límite
+A --> UI : cuáles vuelven\ny si están sanos
+UI -> C : confirmarDevolucion(LSel)
+deactivate UI
+ref over C, S : Registrar devolución
+C -> P ++ : getPendientes()
+return LPend
+C -> UI ++ : mostrarConfirmacion(LPend)
+UI -> A : lo que queda por devolver
+deactivate UI
+C -> UI : destroy()
+destroy UI
+destroy C
+@enduml

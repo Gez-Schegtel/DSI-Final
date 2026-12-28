@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="688" height="472" viewBox="-14.0 -14.0 688.0 472.0" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Layout de los reclamos de un mes: corte de control por tipo de artefacto, con subtotal por tipo y total del mes</title><rect x="-14.0" y="-14.0" width="688.0" height="472.0" fill="#ffffff"/><rect x="0" y="0" width="660" height="444" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="16.0" y="14.0" width="150.0" height="30.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="91.0" y="33.0" font-size="11" text-anchor="middle" fill="#1f2933">Logo de la empresa</text>
+<text x="518.0" y="28.0" font-size="11" text-anchor="start" fill="#1f2933">Página</text>
+<path d="M558 21 V30 H588 V21" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="594.0" y="28.0" font-size="11" text-anchor="start" fill="#1f2933">de</text>
+<path d="M612 21 V30 H642 V21" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="518.0" y="50.0" font-size="11" text-anchor="start" fill="#1f2933">Emitido el</text>
+<path d="M576 43 V52 H642 V43" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="210.3" y="80.0" font-size="13" text-anchor="start" fill="#1f2933" font-weight="bold">Reclamos de</text>
+<path d="M298.51421875 73 V82 H368.51421875 V73" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="333.5" y="79.0" font-size="11" text-anchor="middle" fill="#1f2933">mes</text>
+<text x="376.5" y="80.0" font-size="13" text-anchor="start" fill="#1f2933" font-weight="bold">de</text>
+<path d="M399.68359375 73 V82 H449.68359375 V73" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="424.7" y="79.0" font-size="11" text-anchor="middle" fill="#1f2933">año</text>
+<path d="M12.0 96.0 L648.0 96.0" fill="none" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+<text x="16.0" y="118.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Tipo de artefacto:</text>
+<path d="M130 111 V120 H280 V111" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="41.0" y="140.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Número</text>
+<text x="107.0" y="140.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Fecha</text>
+<text x="213.0" y="140.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Cliente</text>
+<text x="328.0" y="140.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Teléfono</text>
+<text x="428.0" y="140.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Artefacto</text>
+<text x="566.0" y="140.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Falla informada</text>
+<path d="M16 155 V164 H66 V155" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M76 155 V164 H138 V155" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M148 155 V164 H278 V155" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M288 155 V164 H368 V155" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M378 155 V164 H478 V155" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M488 155 V164 H644 V155" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="41.0" y="184.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="107.0" y="184.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="213.0" y="184.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="328.0" y="184.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="428.0" y="184.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="566.0" y="184.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<path d="M16 199 V208 H66 V199" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M76 199 V208 H138 V199" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M148 199 V208 H278 V199" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M288 199 V208 H368 V199" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M378 199 V208 H478 V199" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M488 199 V208 H644 V199" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="480.0" y="228.0" font-size="12" text-anchor="end" fill="#1f2933">Reclamos del tipo</text>
+<path d="M488 221 V230 H548 V221" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M12.0 250.0 L648.0 250.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<text x="16.0" y="272.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Tipo de artefacto:</text>
+<path d="M130 265 V274 H280 V265" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="41.0" y="294.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Número</text>
+<text x="107.0" y="294.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Fecha</text>
+<text x="213.0" y="294.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Cliente</text>
+<text x="328.0" y="294.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Teléfono</text>
+<text x="428.0" y="294.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Artefacto</text>
+<text x="566.0" y="294.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Falla informada</text>
+<path d="M16 309 V318 H66 V309" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M76 309 V318 H138 V309" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M148 309 V318 H278 V309" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M288 309 V318 H368 V309" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M378 309 V318 H478 V309" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M488 309 V318 H644 V309" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="41.0" y="338.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="107.0" y="338.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="213.0" y="338.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="328.0" y="338.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="428.0" y="338.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="566.0" y="338.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<path d="M16 353 V362 H66 V353" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M76 353 V362 H138 V353" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M148 353 V362 H278 V353" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M288 353 V362 H368 V353" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M378 353 V362 H478 V353" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M488 353 V362 H644 V353" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="480.0" y="382.0" font-size="12" text-anchor="end" fill="#1f2933">Reclamos del tipo</text>
+<path d="M488 375 V384 H548 V375" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M12.0 404.0 L648.0 404.0" fill="none" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+<text x="480.0" y="426.0" font-size="12" text-anchor="end" fill="#1f2933" font-weight="bold">Total de reclamos del mes</text>
+<path d="M488 419 V428 H548 V419" fill="none" stroke="#1f2933" stroke-width="1.2"/></svg>

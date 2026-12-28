@@ -1,0 +1,51 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+actor "Jefe de taller" as A
+participant ":UIArmarHoja" as UI
+participant ":CTRLArmarHoja" as C
+participant "h: Hoja\nDeRuta" as H
+participant "LT(k):\nTarea" as T
+participant "sec:\nSeccion" as SE
+participant "LO(o):\nOperario" as O
+participant ":Fabrica" as S
+participant "LTH(*):\nHojaDeRuta" as L
+activate UI
+activate C
+loop mientras el jefe de taller haga cambios
+  A --> UI : tarea nueva\no baja
+  UI --> C : cambio
+  C -> H : agregarTarea(…) /\nquitarTarea(…)
+end
+loop por cada tarea k de la hoja
+  C -> T ++ : getSeccion()
+  return sec
+  C -> SE ++ : getDisponibles(f)
+  ref over SE, O : Filtrar los que\nestán disponibles
+  return LOD
+  C -> UI : mostrarOperarios(k, LOD)
+  UI --> A : operarios disponibles
+  A --> UI : elige uno o más
+  UI --> C : LOE
+  C -> T : asignar(LOE)
+end
+C -> H ++ : getTiempoTotal()
+loop por cada tarea k de la hoja
+  H -> T ++ : getDuracion()
+  return
+end
+return horas
+C -> UI : mostrarHoja(h, horas)
+UI --> A : hoja y tiempo total
+A --> UI : confirma
+UI --> C : ok
+C -> S ++ : agregarHoja(h)
+S -> L : add(h)
+return
+C -> UI : imprimir(h)
+UI --> A : copias impresas
+C -> UI : destroy()
+destroy UI
+destroy C
+@enduml

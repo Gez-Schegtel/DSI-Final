@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="588" height="559" viewBox="-14.0 -14.0 588.0 559.0" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Meteoritos: tarjetas CRC de Meteorito, Clasificacion y Persona</title><rect x="-14.0" y="-14.0" width="588.0" height="559.0" fill="#ffffff"/><rect x="0.0" y="0.0" width="560.0" height="217.0" rx="5" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="0.0" y="0.0" width="560.0" height="55.0" rx="5" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="12.0" y="23.0" font-size="15" text-anchor="start" fill="#1f2933" font-weight="bold">Meteorito</text>
+<text x="12.0" y="41.0" font-size="12" text-anchor="start" fill="#1f2933">Propósito: representar un hallazgo y en qué etapa del estudio está.</text>
+<path d="M0.0 55.0 L560.0 55.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="73.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Responsabilidades</text>
+<text x="402.0" y="73.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Colaboraciones</text>
+<path d="M0.0 81.0 L560.0 81.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M390.0 55.0 L390.0 217.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="99.0" font-size="13" text-anchor="start" fill="#1f2933">Conocer su número, fecha, coordenadas, foto, tamaño y peso</text>
+<text x="402.0" y="99.0" font-size="13" text-anchor="start" fill="#1f2933">—</text>
+<path d="M0.0 107.0 L560.0 107.0" fill="none" stroke="#c9d2da" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="125.0" font-size="13" text-anchor="start" fill="#1f2933">Conocer su clasificación</text>
+<text x="402.0" y="125.0" font-size="13" text-anchor="start" fill="#1f2933">Clasificacion</text>
+<path d="M0.0 133.0 L560.0 133.0" fill="none" stroke="#c9d2da" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="151.0" font-size="13" text-anchor="start" fill="#1f2933">Conocer quién lo reportó y cuándo contactarlo</text>
+<text x="402.0" y="151.0" font-size="13" text-anchor="start" fill="#1f2933">Persona</text>
+<path d="M0.0 159.0 L560.0 159.0" fill="none" stroke="#c9d2da" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="177.0" font-size="13" text-anchor="start" fill="#1f2933">Agregar un análisis</text>
+<text x="402.0" y="177.0" font-size="13" text-anchor="start" fill="#1f2933">Analisis</text>
+<path d="M0.0 185.0 L560.0 185.0" fill="none" stroke="#c9d2da" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="203.0" font-size="13" text-anchor="start" fill="#1f2933">Conocer su estado</text>
+<text x="402.0" y="203.0" font-size="13" text-anchor="start" fill="#1f2933">—</text>
+<rect x="0.0" y="235.0" width="560.0" height="139.0" rx="5" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="0.0" y="235.0" width="560.0" height="55.0" rx="5" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="12.0" y="258.0" font-size="15" text-anchor="start" fill="#1f2933" font-weight="bold">Clasificacion</text>
+<text x="12.0" y="276.0" font-size="12" text-anchor="start" fill="#1f2933">Propósito: ordenar los meteoritos en niveles.</text>
+<path d="M0.0 290.0 L560.0 290.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="308.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Responsabilidades</text>
+<text x="402.0" y="308.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Colaboraciones</text>
+<path d="M0.0 316.0 L560.0 316.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M390.0 290.0 L390.0 374.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="334.0" font-size="13" text-anchor="start" fill="#1f2933">Conocer su nombre y su nivel</text>
+<text x="402.0" y="334.0" font-size="13" text-anchor="start" fill="#1f2933">—</text>
+<path d="M0.0 342.0 L560.0 342.0" fill="none" stroke="#c9d2da" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="360.0" font-size="13" text-anchor="start" fill="#1f2933">Conocer sus subniveles</text>
+<text x="402.0" y="360.0" font-size="13" text-anchor="start" fill="#1f2933">Clasificacion</text>
+<rect x="0.0" y="392.0" width="560.0" height="139.0" rx="5" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="0.0" y="392.0" width="560.0" height="55.0" rx="5" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="12.0" y="415.0" font-size="15" text-anchor="start" fill="#1f2933" font-weight="bold">Persona</text>
+<text x="12.0" y="433.0" font-size="12" text-anchor="start" fill="#1f2933">Propósito: representar a quien reporta o analiza un hallazgo.</text>
+<path d="M0.0 447.0 L560.0 447.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="465.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Responsabilidades</text>
+<text x="402.0" y="465.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Colaboraciones</text>
+<path d="M0.0 473.0 L560.0 473.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M390.0 447.0 L390.0 531.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="491.0" font-size="13" text-anchor="start" fill="#1f2933">Conocer su DNI, su nombre y su contacto</text>
+<text x="402.0" y="491.0" font-size="13" text-anchor="start" fill="#1f2933">—</text>
+<path d="M0.0 499.0 L560.0 499.0" fill="none" stroke="#c9d2da" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="517.0" font-size="13" text-anchor="start" fill="#1f2933">Conocer los meteoritos que reportó</text>
+<text x="402.0" y="517.0" font-size="13" text-anchor="start" fill="#1f2933">Meteorito</text></svg>

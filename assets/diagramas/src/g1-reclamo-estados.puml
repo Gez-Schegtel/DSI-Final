@@ -1,0 +1,22 @@
+@startuml
+!include _estilo.iuml
+skinparam roundCorner 22
+hide empty description
+state "Pendiente de contacto" as P
+state "En servicio técnico" as S
+state "En taller" as T
+state "En espera de repuesto" as E
+state "Finalizado" as F
+state "Cambio y finalizado" as C
+[*] --> P : registrar [en garantía]
+P --> F : contactar [solucionado]
+P --> S : contactar [no solucionado]
+S --> F : reparar en el domicilio
+S --> T : trasladar
+T --> F : reparar
+T --> E : pedir repuesto
+E --> T : llega el repuesto
+T --> C : reemplazar
+F --> [*]
+C --> [*]
+@enduml

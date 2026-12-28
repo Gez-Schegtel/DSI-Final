@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="822" height="232" viewBox="-14.0 -28.0 822.0 232.0" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Tres paneles con el mismo sistema de una biblioteca. Corte horizontal: tres capas apiladas, presentación, lógica y datos, y cada una usa a la de abajo. Corte vertical: tres particiones, préstamos, catálogo y compras, y cada una atraviesa las capas. Los dos cortes juntos: una grilla de nueve celdas, donde está marcada la lógica de préstamos</title><rect x="-14.0" y="-28.0" width="822.0" height="232.0" fill="#ffffff"/><text x="106.0" y="0.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Horizontal: capas</text>
+<text x="106.0" y="18.0" font-size="12" text-anchor="middle" fill="#52606d" font-style="italic">cada una usa a la de abajo</text>
+<rect x="0.0" y="34.0" width="212.0" height="40.0" rx="4" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="106.0" y="58.7" font-size="13" text-anchor="middle" fill="#1f2933">Presentación</text>
+<rect x="0.0" y="92.0" width="212.0" height="40.0" rx="4" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="106.0" y="116.7" font-size="13" text-anchor="middle" fill="#1f2933">Lógica</text>
+<rect x="0.0" y="150.0" width="212.0" height="40.0" rx="4" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="106.0" y="174.7" font-size="13" text-anchor="middle" fill="#1f2933">Datos</text>
+<path d="M106.0 74.0 L106.0 92.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<path d="M112.0 81.0 L106.0 92.0 L100.0 81.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M106.0 132.0 L106.0 150.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<path d="M112.0 139.0 L106.0 150.0 L100.0 139.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="358.0" y="0.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Vertical: particiones</text>
+<text x="358.0" y="18.0" font-size="12" text-anchor="middle" fill="#52606d" font-style="italic">cada una atraviesa las capas</text>
+<rect x="252.0" y="34.0" width="64.7" height="156.0" rx="4" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="284.3" y="116.0" font-size="11" text-anchor="middle" fill="#1f2933">Préstamos</text>
+<rect x="325.7" y="34.0" width="64.7" height="156.0" rx="4" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="358.0" y="116.0" font-size="11" text-anchor="middle" fill="#1f2933">Catálogo</text>
+<rect x="399.3" y="34.0" width="64.7" height="156.0" rx="4" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="431.7" y="116.0" font-size="11" text-anchor="middle" fill="#1f2933">Compras</text>
+<path d="M252.0 86.0 L464.0 86.0" fill="none" stroke="#8896a3" stroke-width="1" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<path d="M252.0 138.0 L464.0 138.0" fill="none" stroke="#8896a3" stroke-width="1" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<text x="688.0" y="0.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Los dos juntos</text>
+<text x="617.3" y="26.0" font-size="11" text-anchor="middle" fill="#1f2933">Préstamos</text>
+<text x="688.0" y="26.0" font-size="11" text-anchor="middle" fill="#1f2933">Catálogo</text>
+<text x="758.7" y="26.0" font-size="11" text-anchor="middle" fill="#1f2933">Compras</text>
+<text x="574.0" y="64.0" font-size="11" text-anchor="end" fill="#1f2933">Presentación</text>
+<rect x="582.0" y="34.0" width="70.7" height="52.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="652.7" y="34.0" width="70.7" height="52.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="723.3" y="34.0" width="70.7" height="52.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="574.0" y="116.0" font-size="11" text-anchor="end" fill="#1f2933">Lógica</text>
+<rect x="582.0" y="86.0" width="70.7" height="52.0" rx="0" fill="#c9dcef" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="652.7" y="86.0" width="70.7" height="52.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="723.3" y="86.0" width="70.7" height="52.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="574.0" y="168.0" font-size="11" text-anchor="end" fill="#1f2933">Datos</text>
+<rect x="582.0" y="138.0" width="70.7" height="52.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="652.7" y="138.0" width="70.7" height="52.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="723.3" y="138.0" width="70.7" height="52.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="617.3" y="110.0" font-size="10.5" text-anchor="middle" fill="#1f2933">lógica de</text>
+<text x="617.3" y="123.0" font-size="10.5" text-anchor="middle" fill="#1f2933">préstamos</text></svg>

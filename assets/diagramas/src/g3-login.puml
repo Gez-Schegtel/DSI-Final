@@ -1,0 +1,37 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+actor "Cliente" as A
+participant ":UIIngresar" as UI
+participant ":CTRLIngresar" as C
+participant ":Banco" as B
+participant "LTC(*): Cliente" as L
+participant "c: Cliente" as CL
+participant ":CTRLSesion" as SE
+create C
+A --> C : create()
+activate C
+create UI
+C --> UI : create()
+activate UI
+A -> UI : usuario y clave
+UI --> C : usuario, clave
+C -> B ++ : autenticar(usuario, clave)
+B -> L ++ : get(usuario)
+return c
+opt c != null
+  B -> CL ++ : verificarClave(clave)
+  return ok
+end
+return c si ok; si no, null
+alt c != null
+  create SE
+  C --> SE : create(c)
+  C -> UI : mostrarInicio()
+  UI --> A : pantalla de inicio
+else else
+  C -> UI : mostrarError()
+  UI --> A : usuario o clave incorrectos
+end
+@enduml

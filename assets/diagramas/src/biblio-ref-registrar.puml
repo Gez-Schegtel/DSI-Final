@@ -1,0 +1,30 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+participant ":CTRLRegistrarPrestamo" as C
+participant ":BiblioUTN" as S
+participant "p: Prestamo" as P
+participant "tp: TipoPrestamo" as TP
+participant "l: LineaPrestamo" as L
+participant "LL(*):\nLineaPrestamo" as LL
+participant "ej: Ejemplar" as EJ
+participant "e: Estudiante" as E
+participant "LP(*): Prestamo" as LP
+C -> S ++ : agregarPrestamo(\ne, tp, LSel)
+create P
+S --> P : create(e, tp, hoy)
+loop por cada ejemplar ej en LSel
+  S -> P ++ : agregarLinea(ej)
+  P -> TP ++ : calcularFechaLimite(hoy)
+  return f
+  create L
+  P --> L : create(ej, f)
+  P -> LL : add(l)
+  P -> EJ : prestar()
+  deactivate P
+end
+S -> LP : add(p)
+S -> E : agregarPrestamo(p)
+return p
+@enduml

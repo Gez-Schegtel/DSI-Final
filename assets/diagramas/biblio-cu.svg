@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="611" height="462" viewBox="-174.8 -14.0 611.3 462.0" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>BiblioUTN: diagrama de casos de uso</title><rect x="-174.8" y="-14.0" width="611.3" height="462.0" fill="#ffffff"/><rect x="0.0" y="0.0" width="270.0" height="434.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="135.0" y="20.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">BiblioUTN</text>
+<path d="M-102.0 145.0 L37.7 54.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M-102.0 145.0 L37.7 194.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M-102.0 145.0 L37.7 244.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<g fill="none" stroke="#1f2933" stroke-width="1.6"><circle cx="-120" cy="127.0" r="8" fill="#ffffff"/><path d="M-120 135.0 V159.0 M-134 143.0 H-106 M-120 159.0 L-132 177.0 M-120 159.0 L-108 177.0"/></g>
+<text x="-120.0" y="194.0" font-size="13" text-anchor="middle" fill="#1f2933">Bibliotecario</text>
+<path d="M-102.0 345.0 L37.7 294.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M-102.0 345.0 L37.7 344.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M-102.0 345.0 L37.7 394.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<g fill="none" stroke="#1f2933" stroke-width="1.6"><circle cx="-120" cy="327.0" r="8" fill="#ffffff"/><path d="M-120 335.0 V359.0 M-134 343.0 H-106 M-120 359.0 L-132 377.0 M-120 359.0 L-108 377.0"/></g>
+<text x="-120.0" y="394.0" font-size="13" text-anchor="middle" fill="#1f2933">Administrativo</text>
+<path d="M372.0 117.5 L232.3 124.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<g fill="none" stroke="#1f2933" stroke-width="1.6"><circle cx="390" cy="99.5" r="8" fill="#ffffff"/><path d="M390 107.5 V131.5 M376 115.5 H404 M390 131.5 L378 149.5 M390 131.5 L402 149.5"/></g>
+<text x="390.0" y="166.5" font-size="13" text-anchor="middle" fill="#1f2933">Sistema de</text>
+<text x="390.0" y="181.5" font-size="13" text-anchor="middle" fill="#1f2933">Alumnado</text>
+<ellipse cx="135.0" cy="54" rx="97.3" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="135.0" y="58.5" font-size="13" text-anchor="middle" fill="#1f2933">Registrar préstamo</text>
+<ellipse cx="135.0" cy="124" rx="97.3" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="135.0" y="128.5" font-size="13" text-anchor="middle" fill="#1f2933">Verificar estudiante regular</text>
+<ellipse cx="135.0" cy="194" rx="97.3" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="135.0" y="198.5" font-size="13" text-anchor="middle" fill="#1f2933">Renovar préstamo</text>
+<ellipse cx="135.0" cy="244" rx="97.3" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="135.0" y="248.5" font-size="13" text-anchor="middle" fill="#1f2933">Registrar devolución</text>
+<ellipse cx="135.0" cy="294" rx="97.3" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="135.0" y="298.5" font-size="13" text-anchor="middle" fill="#1f2933">Administrar catálogo</text>
+<ellipse cx="135.0" cy="344" rx="97.3" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="135.0" y="348.5" font-size="13" text-anchor="middle" fill="#1f2933">Administrar ejemplares</text>
+<ellipse cx="135.0" cy="394" rx="97.3" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="135.0" y="398.5" font-size="13" text-anchor="middle" fill="#1f2933">Administrar bibliotecarios</text>
+<path d="M135.0 73.0 L135.0 105.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<path d="M141.0 94.0 L135.0 105.0 L129.0 94.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="144.0" y="93.0" font-size="12" text-anchor="start" fill="#1f2933">«include»</text>
+<path d="M135.0 175.0 L135.0 143.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<path d="M129.0 154.0 L135.0 143.0 L141.0 154.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="144.0" y="163.0" font-size="12" text-anchor="start" fill="#1f2933">«include»</text></svg>

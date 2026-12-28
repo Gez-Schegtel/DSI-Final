@@ -1,0 +1,54 @@
+@startsalt
+skinparam defaultFontName "Liberation Sans"
+skinparam defaultFontSize 14
+{
+  {+
+    { <b>Mis entregas</b> | . | <u>Salir</u> }
+    { Martes 6 · quedan 3 de 5 }
+    ==
+    { <b>2. Pinturería Rex</b> }
+    { Alberdi 340 · <b>Alta</b> }
+    { <u>Ver entrega</u> }
+    ==
+    { <b>3. Gómez, Ana</b> }
+    { Ayacucho 1220 · Moderada }
+    { <u>Ver entrega</u> }
+    ==
+    { [ Ver recorrido en el mapa ] }
+    { <u>Entregadas (2)</u> }
+  } | {+
+    { <u>Volver</u> | . | <b>Pinturería Rex</b> }
+    ==
+    { Alberdi 340, Resistencia }
+    { [ Cómo llegar ] | [ Llamar ] }
+    ==
+    { <b>Pedido 1058</b> }
+    { 4 | Látex interior blanco, 20 l }
+    { 6 | Aerosol negro mate, 400 ml }
+    ==
+    { [ Confirmar entrega      ] }
+    { [ No se pudo entregar ] }
+  } | {+
+    { <u>Volver</u> | . | <b>Confirmar entrega</b> }
+    ==
+    { Pedido 1058 · 10 bultos }
+    { Recibió * }
+    { "Rex, Mario                 " }
+    { DNI * }
+    { "28.450.112               " }
+    { [ Confirmar entrega ] }
+  } | {+
+    { <u>Volver</u> | . | <b>No se pudo entregar</b> }
+    ==
+    { Pedido 1058 }
+    { <b>Motivo *</b> }
+    { (X) No había nadie }
+    { ( ) La dirección no existe }
+    { ( ) Rechazó el pedido }
+    { Comentario }
+    { "Timbre 14:20 y 14:35 " }
+    { El pedido queda para reprogramar }
+    { [ Registrar incidencia ] }
+  }
+}
+@endsalt

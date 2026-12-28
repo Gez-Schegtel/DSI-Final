@@ -1,0 +1,35 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+actor "Recepcionista" as A
+participant ":UINuevoAnalisis" as UI
+participant ":CTRLNuevoAnalisis" as C
+participant ":CliLab" as S
+participant "a: Analisis" as N
+participant "LTA(*): Analisis" as L
+create C
+A --> C : create()
+activate C
+C -> S ++ : getTiposAnalisis()
+return LTT
+create UI
+C --> UI : create()
+activate UI
+C -> UI : mostrarFormulario(LTT)
+UI --> A : tipos de análisis
+ref over A, S : Buscar paciente por apellido
+ref over A, S : Buscar médico por matrícula
+A --> UI : tipo, diagnóstico y fechas
+UI --> C : tipo, diag, fReal, fEnt
+C -> S ++ : registrarAnalisis(p, m, tipo, diag, fReal, fEnt)
+create N
+S --> N : create(p, m, tipo, diag, fReal, fEnt)
+S -> L : add(a)
+return a
+C -> UI : mostrarConfirmacion(a)
+UI --> A : análisis registrado
+C -> UI : destroy()
+destroy UI
+destroy C
+@enduml

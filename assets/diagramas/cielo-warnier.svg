@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="387" height="388" viewBox="-14.0 -11.5 387.4 388.2" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Warnier del boarding pass</title><rect x="-14.0" y="-11.5" width="387.4" height="388.2" fill="#ffffff"/><text x="0.0" y="179.2" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Boarding</text>
+<text x="0.0" y="194.2" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">pass</text>
+<path d="M72.66125 3 H67.66125 V362.4 H72.66125 M67.66125 182.7 H61.661249999999995" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="78.7" y="17.5" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cabecera</text>
+<text x="78.7" y="32.5" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M152.693125 3 H147.693125 V39 H152.693125 M147.693125 21.0 H141.693125" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="158.7" y="14.5" font-size="12" text-anchor="start" fill="#1f2933">Nombre de la aerolínea (1 vez)</text>
+<text x="158.7" y="35.5" font-size="12" text-anchor="start" fill="#1f2933">Título (1 vez)</text>
+<text x="78.7" y="182.3" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cuerpo</text>
+<text x="78.7" y="197.3" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M140.659375 45 H135.659375 V326.7 H140.659375 M135.659375 185.85 H129.659375" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="146.7" y="70.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Pasajero</text>
+<text x="146.7" y="85.0" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M216.69 45 H211.69 V102 H216.69 M211.69 73.5 H205.69" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="222.7" y="56.5" font-size="12" text-anchor="start" fill="#1f2933">Nombre y apellido (1 vez)</text>
+<text x="222.7" y="77.5" font-size="12" text-anchor="start" fill="#1f2933">Pasaporte (1 vez)</text>
+<text x="222.7" y="98.5" font-size="12" text-anchor="start" fill="#1f2933">Edad (1 vez)</text>
+<text x="146.7" y="119.3" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Reserva</text>
+<text x="146.7" y="134.3" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M213.361875 108 H208.361875 V137.7 H213.361875 M208.361875 122.85 H202.361875" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="219.4" y="119.5" font-size="12" text-anchor="start" fill="#1f2933">Código (1 vez)</text>
+<text x="146.7" y="200.2" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Vuelo</text>
+<text x="146.7" y="215.2" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M203.330625 143.7 H198.330625 V263.7 H203.330625 M198.330625 203.7 H192.330625" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="209.3" y="155.2" font-size="12" text-anchor="start" fill="#1f2933">Número (1 vez)</text>
+<text x="209.3" y="176.2" font-size="12" text-anchor="start" fill="#1f2933">Origen (1 vez)</text>
+<text x="209.3" y="197.2" font-size="12" text-anchor="start" fill="#1f2933">Destino (1 vez)</text>
+<text x="209.3" y="218.2" font-size="12" text-anchor="start" fill="#1f2933">Fecha (1 vez)</text>
+<text x="209.3" y="239.2" font-size="12" text-anchor="start" fill="#1f2933">Hora (1 vez)</text>
+<text x="209.3" y="260.2" font-size="12" text-anchor="start" fill="#1f2933">Puerta (1 vez)</text>
+<text x="146.7" y="294.7" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Asiento</text>
+<text x="146.7" y="309.7" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M210.66000000000003 269.7 H205.66000000000003 V326.7 H210.66000000000003 M205.66000000000003 298.2 H199.66000000000003" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="216.7" y="281.2" font-size="12" text-anchor="start" fill="#1f2933">Número (1 vez)</text>
+<text x="216.7" y="302.2" font-size="12" text-anchor="start" fill="#1f2933">Ubicación (1 vez)</text>
+<text x="216.7" y="323.2" font-size="12" text-anchor="start" fill="#1f2933">Fila de emergencia (1 vez)</text>
+<text x="78.7" y="344.1" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Pie</text>
+<text x="78.7" y="359.1" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M135.33249999999998 332.7 H130.33249999999998 V362.4 H135.33249999999998 M130.33249999999998 347.55 H124.3325" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="141.3" y="344.2" font-size="12" text-anchor="start" fill="#1f2933">Código QR (1 vez)</text></svg>

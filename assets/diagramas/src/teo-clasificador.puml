@@ -1,0 +1,10 @@
+@startuml
+!include _estilo.iuml
+abstract class Classifier
+class DataType
+class PrimitiveType
+class Enumeration
+Classifier <|-- DataType
+DataType <|-- PrimitiveType
+DataType <|-- Enumeration
+@enduml

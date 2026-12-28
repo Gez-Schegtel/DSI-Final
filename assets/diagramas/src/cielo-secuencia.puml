@@ -1,0 +1,57 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+participant ":Cielo" as S
+participant "LR(*): Reserva" as LR
+participant "r: Reserva" as R
+participant "LV(i): Vuelo" as V
+participant "a: Asiento" as A
+participant "bp: BoardingPass" as B
+participant "LBP(*): BoardingPass" as LB
+participant ":PasarelaCorreo" as M
+[-> S ++ : buscarVuelo(codigo, apellido)
+S -> LR ++ : get(codigo)
+return r
+break r = nada
+  [<-- S : "La reserva no existe"
+end
+S -> R ++ : esValida(apellido)
+return valida
+break valida = falso
+  [<-- S : "El apellido no coincide"
+end
+S -> R ++ : getVueloDisponible(ahora)
+loop por cada vuelo i
+  R -> V ++ : estaEnVentana(ahora)
+  return b
+  break b = verdadero
+    R --> S : v
+  end
+end
+return nada
+break v = nada
+  [<-- S : "Ningún vuelo sale\nen las próximas 48 h"
+end
+S -> V ++ : getAsientos()
+return LA
+[<-- S : v, LA
+deactivate S
+[-> S ++ : seleccionarAsiento(r, v, nro)
+S -> V ++ : getAsiento(nro)
+return a
+S -> A ++ : estaLibre()
+return libre
+alt libre = verdadero
+  S -> A : ocupar()
+  create B
+  S --> B : create(r, v, a, hoy)
+  S -> LB : add(bp)
+  S -> M ++ : enviar(email, bp)
+  return
+  [<-- S : bp
+else
+  [<-- S : "El asiento se ocupó recién"
+end
+deactivate S
+@enduml

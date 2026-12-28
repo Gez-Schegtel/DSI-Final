@@ -1,0 +1,72 @@
+@startuml
+!include _estilo.iuml
+class UIAgregarPaisaje {
+  + create()
+  + mostrarCursos(LC)
+  + mostrarMatriz(LN, LI)
+  + pedirActividad(LTA)
+  + mostrarResumen(nombre, LD)
+  + mostrarConfirmacion(p)
+}
+class CTRLAgregarPaisaje {
+  + create()
+  + elegirCurso(cur, nombre)
+  + elegirCruce(n, i)
+  + ingresarActividad(descripcion, ta)
+  + terminar()
+  + confirmar()
+}
+class NewEducation {
+  - nombre: string
+  - url: string
+  + getNiveles()
+  + getInteligencias()
+  + getTiposActividad()
+  + agregarPaisaje(cur, nombre, LD)
+}
+class Docente {
+  - legajo: int
+  - nombreApellido: string
+  - email: string
+  + getCursos()
+}
+class Curso {
+  - codigo: string
+  - nombre: string
+  + tienePaisaje()
+  + setPaisaje(p)
+}
+class PaisajeAprendizaje {
+  - nombre: string
+  - fechaCreacion: Date
+  + create(nombre)
+  + add(a)
+}
+class Actividad {
+  - descripcion: string
+  + create(descripcion, ta, n, i)
+}
+class NivelBloom {
+  - orden: int
+  - nombre: string
+}
+class Inteligencia {
+  - nombre: string
+}
+class TipoActividad {
+  - nombre: string
+}
+UIAgregarPaisaje "1" - "1" CTRLAgregarPaisaje
+CTRLAgregarPaisaje "1" -> "1" NewEducation
+NewEducation "1" *--> "*" Docente : tiene
+NewEducation "1" *--> "*" Curso : ofrece
+Docente "1" -> "*" Curso : dicta
+Curso "1" *--> "0..1" PaisajeAprendizaje : tiene
+PaisajeAprendizaje "1" *--> "1..*" Actividad : se compone de
+Actividad "*" --> "1" NivelBloom : ejercita
+Actividad "*" --> "1" Inteligencia : estimula
+Actividad "*" --> "1" TipoActividad : es
+NewEducation "1" *--> "6" NivelBloom
+NewEducation "1" *--> "8" Inteligencia
+NewEducation "1" *--> "3" TipoActividad
+@enduml

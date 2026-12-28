@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="588" height="820" viewBox="-14.0 -14.0 588.0 820.0" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>El Arriero: tarjetas CRC de Grupo, Audicion, Calificacion y Demo</title><rect x="-14.0" y="-14.0" width="588.0" height="820.0" fill="#ffffff"/><rect x="0.0" y="0.0" width="560.0" height="191.0" rx="5" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="0.0" y="0.0" width="560.0" height="55.0" rx="5" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="12.0" y="23.0" font-size="15" text-anchor="start" fill="#1f2933" font-weight="bold">Grupo</text>
+<text x="12.0" y="41.0" font-size="12" text-anchor="start" fill="#1f2933">Propósito: representar a una banda que quiere grabar con la discográfica.</text>
+<path d="M0.0 55.0 L560.0 55.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="73.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Responsabilidades</text>
+<text x="402.0" y="73.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Colaboraciones</text>
+<path d="M0.0 81.0 L560.0 81.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M390.0 55.0 L390.0 191.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="99.0" font-size="13" text-anchor="start" fill="#1f2933">Conocer su nombre, su tipo de música y su antigüedad</text>
+<text x="402.0" y="99.0" font-size="13" text-anchor="start" fill="#1f2933">—</text>
+<path d="M0.0 107.0 L560.0 107.0" fill="none" stroke="#c9d2da" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="125.0" font-size="13" text-anchor="start" fill="#1f2933">Conocer a sus integrantes</text>
+<text x="402.0" y="125.0" font-size="13" text-anchor="start" fill="#1f2933">Integrante</text>
+<path d="M0.0 133.0 L560.0 133.0" fill="none" stroke="#c9d2da" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="151.0" font-size="13" text-anchor="start" fill="#1f2933">Conocer los demos que presentó</text>
+<text x="402.0" y="151.0" font-size="13" text-anchor="start" fill="#1f2933">Demo</text>
+<path d="M0.0 159.0 L560.0 159.0" fill="none" stroke="#c9d2da" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="177.0" font-size="13" text-anchor="start" fill="#1f2933">Calcular su promedio en las audiciones</text>
+<text x="402.0" y="177.0" font-size="13" text-anchor="start" fill="#1f2933">Audicion</text>
+<rect x="0.0" y="209.0" width="560.0" height="165.0" rx="5" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="0.0" y="209.0" width="560.0" height="55.0" rx="5" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="12.0" y="232.0" font-size="15" text-anchor="start" fill="#1f2933" font-weight="bold">Audicion</text>
+<text x="12.0" y="250.0" font-size="12" text-anchor="start" fill="#1f2933">Propósito: representar el show que una banda hace ante la empresa.</text>
+<path d="M0.0 264.0 L560.0 264.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="282.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Responsabilidades</text>
+<text x="402.0" y="282.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Colaboraciones</text>
+<path d="M0.0 290.0 L560.0 290.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M390.0 264.0 L390.0 374.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="308.0" font-size="13" text-anchor="start" fill="#1f2933">Conocer su fecha</text>
+<text x="402.0" y="308.0" font-size="13" text-anchor="start" fill="#1f2933">—</text>
+<path d="M0.0 316.0 L560.0 316.0" fill="none" stroke="#c9d2da" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="334.0" font-size="13" text-anchor="start" fill="#1f2933">Recibir la calificación de un empleado</text>
+<text x="402.0" y="334.0" font-size="13" text-anchor="start" fill="#1f2933">Calificacion</text>
+<path d="M0.0 342.0 L560.0 342.0" fill="none" stroke="#c9d2da" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="360.0" font-size="13" text-anchor="start" fill="#1f2933">Calcular el puntaje promedio</text>
+<text x="402.0" y="360.0" font-size="13" text-anchor="start" fill="#1f2933">Calificacion</text>
+<rect x="0.0" y="392.0" width="560.0" height="165.0" rx="5" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="0.0" y="392.0" width="560.0" height="55.0" rx="5" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="12.0" y="415.0" font-size="15" text-anchor="start" fill="#1f2933" font-weight="bold">Calificacion</text>
+<text x="12.0" y="433.0" font-size="12" text-anchor="start" fill="#1f2933">Propósito: guardar la opinión de una persona sobre una audición.</text>
+<path d="M0.0 447.0 L560.0 447.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="465.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Responsabilidades</text>
+<text x="402.0" y="465.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Colaboraciones</text>
+<path d="M0.0 473.0 L560.0 473.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M390.0 447.0 L390.0 557.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="491.0" font-size="13" text-anchor="start" fill="#1f2933">Conocer el puntaje</text>
+<text x="402.0" y="491.0" font-size="13" text-anchor="start" fill="#1f2933">—</text>
+<path d="M0.0 499.0 L560.0 499.0" fill="none" stroke="#c9d2da" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="517.0" font-size="13" text-anchor="start" fill="#1f2933">Conocer si le gustó y qué mejoraría</text>
+<text x="402.0" y="517.0" font-size="13" text-anchor="start" fill="#1f2933">—</text>
+<path d="M0.0 525.0 L560.0 525.0" fill="none" stroke="#c9d2da" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="543.0" font-size="13" text-anchor="start" fill="#1f2933">Conocer quién la puso</text>
+<text x="402.0" y="543.0" font-size="13" text-anchor="start" fill="#1f2933">Empleado</text>
+<rect x="0.0" y="575.0" width="560.0" height="217.0" rx="5" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="0.0" y="575.0" width="560.0" height="55.0" rx="5" fill="#e8edf2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="12.0" y="598.0" font-size="15" text-anchor="start" fill="#1f2933" font-weight="bold">Demo</text>
+<text x="12.0" y="616.0" font-size="12" text-anchor="start" fill="#1f2933">Propósito: ser la muestra con la que se decide si la banda sigue.</text>
+<path d="M0.0 630.0 L560.0 630.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="648.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Responsabilidades</text>
+<text x="402.0" y="648.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Colaboraciones</text>
+<path d="M0.0 656.0 L560.0 656.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M390.0 630.0 L390.0 792.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="674.0" font-size="13" text-anchor="start" fill="#1f2933">Conocer su fecha</text>
+<text x="402.0" y="674.0" font-size="13" text-anchor="start" fill="#1f2933">—</text>
+<path d="M0.0 682.0 L560.0 682.0" fill="none" stroke="#c9d2da" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="700.0" font-size="13" text-anchor="start" fill="#1f2933">Conocer los temas incluidos</text>
+<text x="402.0" y="700.0" font-size="13" text-anchor="start" fill="#1f2933">Tema</text>
+<path d="M0.0 708.0 L560.0 708.0" fill="none" stroke="#c9d2da" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="726.0" font-size="13" text-anchor="start" fill="#1f2933">Determinar si cumple los criterios de la semana</text>
+<text x="402.0" y="726.0" font-size="13" text-anchor="start" fill="#1f2933">Criterio</text>
+<path d="M0.0 734.0 L560.0 734.0" fill="none" stroke="#c9d2da" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="752.0" font-size="13" text-anchor="start" fill="#1f2933">Conocer quién lo escuchó</text>
+<text x="402.0" y="752.0" font-size="13" text-anchor="start" fill="#1f2933">Empleado</text>
+<path d="M0.0 760.0 L560.0 760.0" fill="none" stroke="#c9d2da" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="12.0" y="778.0" font-size="13" text-anchor="start" fill="#1f2933">Conocer su comprobante, si fue aceptado</text>
+<text x="402.0" y="778.0" font-size="13" text-anchor="start" fill="#1f2933">Comprobante</text></svg>

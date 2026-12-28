@@ -1,0 +1,43 @@
+@startsalt
+skinparam defaultFontName "Liberation Sans"
+skinparam defaultFontSize 14
+{
+  {+
+    { <u>Propiedades</u> | . | <b>Nueva propiedad</b> }
+    ==
+    { Comunidad * | ^Torres del Sol^ }
+    { Edificio * | "1  " | Planta * | "3  " | Letra * | "B  " }
+    { Participación en los gastos * | "4,50 " | % }
+    ==
+    { <b>Tipo de propiedad *</b> }
+    { () Vivienda | (X) Local comercial | () Oficina }
+    { Tipo de comercio * | "Librería          " }
+    { [X] En uso | Horario | "9 a 13 y 17 a 21" }
+    ==
+    { <b>Propietario</b> }
+    { Nombre * | "                " | Apellidos * | "                " }
+    { Dirección * | "                                      " }
+    { [ ] Es la misma que la de la propiedad }
+    { Teléfono * | "              " | Cuenta bancaria * | "                " }
+    { [Guardar propiedad] | [Cancelar] }
+  } | {+
+    { <b>Propiedades por abogado y tipo</b> }
+    ==
+    { Comunidad | ^Todas^ }
+    {#
+      Abogado | Viviendas | Locales | Oficinas | <b>Total</b>
+      Díaz, Laura | <u>48</u> | <u>6</u> | <u>4</u> | <b>58</b>
+      Sosa, Iván | <u>30</u> | <u>12</u> | <u>9</u> | <b>51</b>
+      <b>Total</b> | <b>78</b> | <b>18</b> | <b>13</b> | <b>109</b>
+    }
+    ==
+    { <b>Locales de Díaz, Laura (6)</b> }
+    {#
+      Comunidad | Edificio | Planta y letra | Propietario
+      Torres del Sol | 1 | 3 B | Ramírez, Eva
+      Torres del Sol | 2 | PB A | Luna, José
+    }
+    { <u>Ver las 6</u> }
+  }
+}
+@endsalt

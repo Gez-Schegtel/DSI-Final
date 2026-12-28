@@ -1,0 +1,18 @@
+@startuml
+!include _estilo.iuml
+skinparam roundCorner 22
+hide empty description
+state "Disponible" as D
+state "Prestado" as P : renovar [quedan renovaciones] / cambiar fecha límite
+state "En reparación" as R
+state "Dado de baja" as B
+[*] --> D : registrar
+D --> P : prestar [estudiante habilitado] /\nfijar fecha límite
+P --> D : devolver [sano] /\navisar a la lista de espera
+P --> R : devolver [dañado]
+D -> R : enviar a reparar
+R --> D : terminar reparación [recuperado] /\navisar a la lista de espera
+R --> B : terminar reparación\n[irrecuperable]
+P --> B : informar pérdida
+B --> [*]
+@enduml

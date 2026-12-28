@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="848" height="344" viewBox="-14.0 -29.0 848.0 344.0" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Inversión de dependencias. Antes, Interruptor depende de Bombilla. Después, Interruptor depende de la interfaz Encendible, que implementan Bombilla y Motor</title><rect x="-14.0" y="-29.0" width="848.0" height="344.0" fill="#ffffff"/><text x="0.0" y="0.0" font-size="15" text-anchor="start" fill="#1f2933" font-weight="bold">Antes</text>
+<text x="0.0" y="19.0" font-size="12" text-anchor="start" fill="#1f2933">El alto nivel depende del detalle</text>
+<rect x="20.0" y="38.0" width="170.0" height="78.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="105.0" y="56.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Interruptor</text>
+<path d="M20.0 64.0 L190.0 64.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="29.0" y="80.0" font-size="13" text-anchor="start" fill="#1f2933">- bombilla: Bombilla</text>
+<path d="M20.0 90.0 L190.0 90.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="29.0" y="106.0" font-size="13" text-anchor="start" fill="#1f2933">+ presionar()</text>
+<rect x="20.0" y="206.0" width="170.0" height="81.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="105.0" y="224.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Bombilla</text>
+<path d="M20.0 232.0 L190.0 232.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M20.0 244.0 L190.0 244.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="29.0" y="260.0" font-size="13" text-anchor="start" fill="#1f2933">+ encender()</text>
+<text x="29.0" y="277.0" font-size="13" text-anchor="start" fill="#1f2933">+ apagar()</text>
+<path d="M105.0 116.0 L105.0 206.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M111.0 195.0 L105.0 206.0 L99.0 195.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M252.0 -10.0 L252.0 290.0" fill="none" stroke="#c3ccd4" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="300.0" y="0.0" font-size="15" text-anchor="start" fill="#1f2933" font-weight="bold">Después</text>
+<text x="300.0" y="19.0" font-size="12" text-anchor="start" fill="#1f2933">Los dos dependen de una abstracción</text>
+<rect x="300.0" y="38.0" width="190.0" height="78.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="395.0" y="56.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Interruptor</text>
+<path d="M300.0 64.0 L490.0 64.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="309.0" y="80.0" font-size="13" text-anchor="start" fill="#1f2933">- dispositivo: Encendible</text>
+<path d="M300.0 90.0 L490.0 90.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="309.0" y="106.0" font-size="13" text-anchor="start" fill="#1f2933">+ presionar()</text>
+<rect x="570.0" y="38.0" width="170.0" height="96.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="655.0" y="54.0" font-size="12" text-anchor="middle" fill="#1f2933">«interface»</text>
+<text x="655.0" y="71.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Encendible</text>
+<path d="M570.0 79.0 L740.0 79.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M570.0 91.0 L740.0 91.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="579.0" y="107.0" font-size="13" text-anchor="start" fill="#1f2933">+ encender()</text>
+<text x="579.0" y="124.0" font-size="13" text-anchor="start" fill="#1f2933">+ apagar()</text>
+<path d="M490.0 84.0 L570.0 84.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M559.0 78.0 L570.0 84.0 L559.0 90.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="490.0" y="220.0" width="140.0" height="81.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="560.0" y="238.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Bombilla</text>
+<path d="M490.0 246.0 L630.0 246.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M490.0 258.0 L630.0 258.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="499.0" y="274.0" font-size="13" text-anchor="start" fill="#1f2933">+ encender()</text>
+<text x="499.0" y="291.0" font-size="13" text-anchor="start" fill="#1f2933">+ apagar()</text>
+<rect x="680.0" y="220.0" width="140.0" height="81.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="750.0" y="238.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Motor</text>
+<path d="M680.0 246.0 L820.0 246.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M680.0 258.0 L820.0 258.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="689.0" y="274.0" font-size="13" text-anchor="start" fill="#1f2933">+ encender()</text>
+<text x="689.0" y="291.0" font-size="13" text-anchor="start" fill="#1f2933">+ apagar()</text>
+<path d="M655.0 184.0 L655.0 149.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<polygon points="655.0,134.0 646.5,149.0 663.5,149.0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M560.0 220.0 L560.0 184.0 L750.0 184.0 L750.0 220.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="7 5"/></svg>

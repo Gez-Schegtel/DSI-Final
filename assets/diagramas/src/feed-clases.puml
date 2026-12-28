@@ -1,0 +1,70 @@
+@startuml
+!include _estilo.iuml
+class FeedTheWorld {
+  - nombre: string
+  + ObtenerComerciosPorRubro(rubro)
+}
+class Consumidor {
+  - nombreApellido: string
+  - email: string
+  - celular: string
+  - fechaNacimiento: Date
+  - contrasena: string
+  + esMayor()
+}
+class Negocio {
+  - nombre: string
+  - cuit: string
+  - descripcion: string
+  - direccion: string
+  - latitud: decimal
+  - longitud: decimal
+  + getRubro()
+}
+class Rubro {
+  - nombre: string
+  + getNombre()
+}
+class Ciudad {
+  - nombre: string
+}
+class Oferta {
+  - titulo: string
+  - descripcion: string
+  - esSorpresa: boolean
+  - precio: decimal
+  - precioOriginal: decimal
+  - unidades: int
+  - desde: Date
+  - hasta: Date
+  + estaDisponible(ahora)
+}
+class Compra {
+  - numero: int
+  - fecha: Date
+  - codigoRetiro: string
+  - retirada: boolean
+  + getTotal()
+}
+class LineaCompra {
+  - cantidad: int
+  - precio: decimal
+}
+class Pago {
+  - fecha: Date
+  - monto: decimal
+  - nroTransaccion: string
+}
+FeedTheWorld "1" *--> "*" Consumidor : registra
+FeedTheWorld "1" *--> "*" Negocio : registra
+FeedTheWorld "1" *--> "*" Rubro : define
+Consumidor "*" --> "1" Ciudad : vive en
+Consumidor "1" *--> "*" Compra : hace
+Negocio "*" --> "1" Ciudad : está en
+Negocio "*" -> "1" Rubro : es de
+Negocio "1" *--> "*" Oferta : publica
+Compra "1" *--> "1..*" LineaCompra : contiene
+Compra "1" *--> "1" Pago : se paga con
+Compra "*" --> "1" Negocio : se retira en
+LineaCompra "*" --> "1" Oferta : es de
+@enduml

@@ -1,0 +1,58 @@
+@startuml
+!include _estilo.iuml
+class Cielo {
+  - nombre: string
+  + buscarVuelo(codigo, apellido)
+  + seleccionarAsiento(r, v, nro)
+}
+class Reserva {
+  - codigo: string
+  - fechaCompra: Date
+  + esValida(apellido)
+  + getVueloDisponible(ahora)
+}
+class Pasajero {
+  - nombre: string
+  - apellido: string
+  - pasaporte: string
+  - edad: int
+  - email: string
+  + getApellido()
+  + getEmail()
+}
+class Vuelo {
+  - numero: string
+  - origen: string
+  - destino: string
+  - fecha: Date
+  - hora: Time
+  - puerta: string
+  + estaEnVentana(ahora)
+  + getAsientos()
+  + getAsiento(nro)
+}
+class Asiento {
+  - numero: string
+  - ubicacion: string
+  - esEmergencia: boolean
+  - libre: boolean
+  + estaLibre()
+  + ocupar()
+}
+class BoardingPass {
+  - fechaEmision: Date
+  + create(r, v, a, fecha)
+}
+class PasarelaCorreo {
+  + enviar(email, bp)
+}
+Cielo "1" *--> "*" Reserva : recibe
+Cielo "1" *--> "*" Vuelo : opera
+Cielo "1" *--> "*" BoardingPass : emite
+Cielo "1" -> "1" PasarelaCorreo : envía por
+Reserva "1..*" --> "1" Pasajero : es de
+Reserva "*" -> "1..*" Vuelo : incluye
+Vuelo "1" *--> "1..*" Asiento : tiene
+BoardingPass "*" --> "1" Reserva : es de
+BoardingPass "0..1" --> "1" Asiento : asigna
+@enduml

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1008" height="296" viewBox="-14.0 -14.0 1008.0 296.0" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Layout apaisado del resumen de existencias: diez columnas y un total general del valor</title><rect x="-14.0" y="-14.0" width="1008.0" height="296.0" fill="#ffffff"/><rect x="0" y="0" width="980" height="268" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="16.0" y="14.0" width="150.0" height="30.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="91.0" y="33.0" font-size="11" text-anchor="middle" fill="#1f2933">Logo de la empresa</text>
+<text x="838.0" y="28.0" font-size="11" text-anchor="start" fill="#1f2933">Página</text>
+<path d="M878 21 V30 H908 V21" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="914.0" y="28.0" font-size="11" text-anchor="start" fill="#1f2933">de</text>
+<path d="M932 21 V30 H962 V21" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="838.0" y="50.0" font-size="11" text-anchor="start" fill="#1f2933">Emitido el</text>
+<path d="M896 43 V52 H962 V43" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="307.9" y="80.0" font-size="13" text-anchor="start" fill="#1f2933" font-weight="bold">Resumen de existencias de repuestos: ejercicio</text>
+<path d="M612.1075781249999 73 V82 H672.1075781249999 V73" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="642.1" y="79.0" font-size="11" text-anchor="middle" fill="#1f2933">año</text>
+<path d="M12.0 96.0 L968.0 96.0" fill="none" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+<text x="699.0" y="118.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Existencias del ejercicio</text>
+<text x="46.0" y="140.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Código</text>
+<text x="176.0" y="140.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Descripción</text>
+<text x="316.0" y="140.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Fecha factura</text>
+<text x="406.0" y="140.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Nro. factura</text>
+<text x="495.0" y="140.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Último precio</text>
+<text x="579.0" y="140.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Anterior</text>
+<text x="659.0" y="140.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Compras</text>
+<text x="739.0" y="140.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Utilizados</text>
+<text x="819.0" y="140.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Actual</text>
+<text x="914.0" y="140.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Valor</text>
+<path d="M16 155 V164 H76 V155" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M86 155 V164 H266 V155" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M276 155 V164 H356 V155" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M366 155 V164 H446 V155" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M456 155 V164 H534 V155" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M544 155 V164 H614 V155" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M624 155 V164 H694 V155" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M704 155 V164 H774 V155" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M784 155 V164 H854 V155" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M864 155 V164 H964 V155" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<text x="46.0" y="184.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="176.0" y="184.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="316.0" y="184.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="406.0" y="184.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="495.0" y="184.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="579.0" y="184.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="659.0" y="184.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="739.0" y="184.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="819.0" y="184.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<text x="914.0" y="184.0" font-size="12" text-anchor="middle" fill="#1f2933">…</text>
+<path d="M16 199 V208 H76 V199" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M86 199 V208 H266 V199" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M276 199 V208 H356 V199" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M366 199 V208 H446 V199" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M456 199 V208 H534 V199" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M544 199 V208 H614 V199" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M624 199 V208 H694 V199" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M704 199 V208 H774 V199" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M784 199 V208 H854 V199" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M864 199 V208 H964 V199" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<path d="M12.0 228.0 L968.0 228.0" fill="none" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+<text x="854.0" y="250.0" font-size="12" text-anchor="end" fill="#1f2933" font-weight="bold">Total general</text>
+<path d="M864 243 V252 H964 V243" fill="none" stroke="#1f2933" stroke-width="1.2"/></svg>

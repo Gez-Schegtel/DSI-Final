@@ -1,0 +1,108 @@
+# Los bloques de estudio, en orden. Con esto el sitio arma el recorrido de la portada.
+# La tabla de content/plan-de-estudio.md tiene que decir lo mismo: tools/construir.py lo controla.
+#
+#   leer:      ids de página (teoria-3-1 = content/teoria/3.1-….md)
+#   decir:     ids de preguntas orales (la línea "id:" de oral/*.md)
+#   preguntas: unidad completa ("4.1") o algunas ("3.2:1-10,23"). Las que solo están en un
+#              examen no van en ningún bloque: se guardan para cuando lo rindas
+#   tareas:    cosas para hacer; "ir" es la página donde está la consigna. Con examen-<id> es
+#              un examen de teoría: el texto dice por qué ese, y se da por hecho al aprobarlo
+
+- titulo: Principios de objetos
+  leer: [el-final, teoria-3-1]
+  decir: [principios-poo, responsabilidades, objeto-y-clase]
+  preguntas: ["3.1:1-13"]
+
+- titulo: Vista estática
+  leer: [teoria-3-2a]
+  decir: [relaciones-estaticas, abstracta-e-interfaz, uml, herencia-multiple]
+  preguntas: ["3.2:1-10,23,24,26-30"]
+  tareas:
+    - {texto: "Clasificar las nueve relaciones del ejercicio 2, sin mirar", ir: guias-2-clases}
+
+- titulo: SOLID y GRASP
+  leer: [teoria-3-3]
+  decir: [grasp, solid, liskov, cohesion-y-acoplamiento]
+  preguntas: ["3.3:1-20"]
+
+- titulo: Patrones, qué son y creacionales
+  leer: [teoria-6-1]
+  decir: [patrones, factory-method, grasp-y-gof, reutilizacion]
+  preguntas: ["6.1:1-3,8,10,12,16-19,21-23"]
+
+- titulo: Patrones con dibujo
+  leer: [teoria-6-1]
+  decir: [composite, state, observer, adapter-facade-proxy]
+  preguntas: ["6.1:4-7,9,11,13-15,20,36,37"]
+  tareas:
+    - {texto: "Elegir el patrón de cada caso de la guía 7, justificando", ir: guias-7-patrones}
+    - {texto: "Es de patrones, SOLID y GRASP: lo que acabás de ver", ir: examen-t2-2021}
+
+- titulo: Casos de uso, secuencia y estados
+  leer: [teoria-3-2b, teoria-3-2c]
+  decir: [maquina-de-estados, caso-de-uso, secuencia-y-comunicacion]
+  preguntas: ["3.2:11-17,21,22,31,32"]
+  tareas:
+    - {texto: "Dibujar los estados del teléfono y de la máquina expendedora", ir: guias-6-estados}
+
+- titulo: Práctico, primera parte
+  leer: [practico-guia, guias-agregar-analisis, guias-evaluar-docente]
+  tareas:
+    - {texto: "Resolver 1a y 1b de Glam Eventos en papel, sin mirar", ir: practico-glam-eventos}
+    - {texto: "Comparar con la solución y anotar qué faltó", ir: practico-glam-eventos}
+
+- titulo: Práctico, segunda parte
+  tareas:
+    - {texto: "Resolver 2a, 2b y 2c de Glam Eventos en papel, sin mirar", ir: practico-glam-eventos}
+    - {texto: "Diseñar la página de seguimiento", ir: practico-glam-eventos}
+    - {texto: "Comparar con la solución y anotar qué faltó", ir: practico-glam-eventos}
+
+- titulo: Proceso Unificado
+  leer: [teoria-5-1]
+  decir: [puds, realizacion-de-caso-de-uso, puds-y-practico, analisis-y-diseno, disciplina-de-diseno, disciplina-de-analisis, captura-de-requisitos, frontera-control-entidad]
+  preguntas: ["5.1:1-27,31-40,42-45"]
+
+- titulo: Arquitectura
+  leer: [teoria-4-1, teoria-4-2]
+  decir: [arquitectura, arquitectura-y-puds, estilo-arquitectonico, microservicios, cliente-servidor]
+  preguntas: ["4.1", "4.2"]
+
+- titulo: Usabilidad, entradas y salidas
+  leer: [teoria-2-2, teoria-2-1]
+  decir: [usabilidad, estilos-de-interaccion, reglas-de-oro, salida]
+  preguntas: ["2.1:1-10,15,16", "2.2:1-17,24,25,34"]
+  tareas:
+    - {texto: "Diseñar un informe del ejercicio 2, con su Warnier", ir: guias-1-entradas-y-salidas}
+
+- titulo: Práctico completo con reloj
+  tareas:
+    - {texto: "Resolver GrowStronger entero, sin mirar y con reloj", ir: practico-growstronger}
+    - {texto: "Comparar con la solución y anotar qué faltó", ir: practico-growstronger}
+
+- titulo: UX, agilidad y metodologías
+  leer: [teoria-2-3, teoria-5-2, teoria-1-1]
+  decir: [ux, web-y-escritorio, design-thinking, agilidad-y-xp, metodologia, modelos-de-proceso, disenar]
+  preguntas: ["1.1:1,2,4,5,8-16,24,25", "2.3:1-13,16-23", "5.2"]
+  tareas:
+    - {texto: "Contestar en voz alta las nueve preguntas de la guía de estudio", ir: guias-procesos-y-metodologias}
+
+- titulo: Calidad, seguridad y despliegue
+  leer: [teoria-7, teoria-3-2d]
+  decir: [calidad, seguridad, subsistemas]
+  preguntas: ["7", "3.2:18-20,25,93"]
+  tareas:
+    - {texto: "Decidir qué puede ser un nodo y qué no, con un porqué", ir: guias-despliegue-y-gestion}
+    - {texto: "La armó la cátedra con los temas del primer cuatrimestre", ir: examen-s1-2026}
+
+- titulo: Relaciones y simulacro oral
+  leer: [relaciones]
+  tareas:
+    - {texto: "Explicar en voz alta cada relación de la página", ir: relaciones}
+    - {texto: "Hacer dos simulacros orales de tres preguntas", ir: oral}
+    - {texto: "Es lo más parecido a lo que toman hoy", ir: examen-s5-2026}
+
+- titulo: Simulacro completo
+  tareas:
+    - {texto: "Resolver el final de Agropecuario+ con reloj, sin mirar", ir: practico-agropecuario}
+    - {texto: "Comparar con la solución y anotar qué faltó", ir: practico-agropecuario}
+    - {texto: "Un parcial completo, con su tiempo", ir: examen-t1-2024}

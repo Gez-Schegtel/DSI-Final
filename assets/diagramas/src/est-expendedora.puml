@@ -1,0 +1,18 @@
+@startuml
+!include _estilo.iuml
+skinparam roundCorner 22
+hide empty description
+state "En reposo" as R
+state "Con crédito" as C
+state "Entregando" as E
+state ch <<choice>>
+[*] --> R
+R --> C : insertar dinero(m) /\ncrédito = m
+C --> C : insertar dinero(m) /\ncrédito = crédito + m
+C --> R : cancelar /\ndevolver crédito
+C --> R : after(30 s) /\ndevolver crédito
+C --> ch : elegir(n)
+ch --> C : [no alcanza o no hay stock] /\navisar
+ch --> E : [alcanza y hay stock]
+E --> R : bebida entregada /\ncrédito = 0
+@enduml

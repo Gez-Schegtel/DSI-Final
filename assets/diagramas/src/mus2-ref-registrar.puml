@@ -1,0 +1,19 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+participant ":CTRLContratarSuscripcion" as C
+participant ":Musculo" as S
+participant "sc: SuscripcionCliente" as SC
+participant "pa: Pago" as P
+participant "cli: Cliente" as CL
+C -> S ++ : agregarSuscripcion(cli, su, fp, nroTr)
+create SC
+S --> SC : create(hoy, su)
+create P
+S --> P : create(hoy, monto, nroTr, fp)
+S -> SC : setPago(pa)
+S -> SC : setEstado(activa)
+S -> CL : add(sc)
+return sc
+@enduml

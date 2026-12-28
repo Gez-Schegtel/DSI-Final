@@ -1,0 +1,28 @@
+@startuml
+!include _estilo.iuml
+skinparam roundCorner 22
+hide empty description
+state "A atender" as V {
+  state "Solicitado" as S
+  state "Propuesto" as O : proponer otro día y hora
+  state "Confirmado" as C
+  [*] --> S
+  S --> C : verificar [disponible]
+  S --> O : verificar [no disponible] /\nproponer otro día y hora
+  O --> C : aceptar
+}
+state "En espera" as E
+state "En atención" as A
+state "Completado" as F
+state "Ausente" as N
+state "Cancelado" as X
+[*] --> V : solicitar
+V --> X : cancelar\n[antes de la fecha]
+C --> E : registrar llegada
+C --> N : when(terminó el horario)\n[no llegó]
+E --> A : llamar
+A --> F : finalizar atención
+F --> [*]
+N --> [*]
+X --> [*]
+@enduml

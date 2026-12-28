@@ -1,0 +1,28 @@
+@startuml
+!include _estilo.iuml
+class Videoclub {
+  - nombre: string
+  + prestar(v: Video, s: Socio): Prestamo
+}
+class Socio {
+  - numero: int
+  - nombre: string
+  + verifSituacion(): bool
+}
+class Video {
+  - codigo: int
+  - titulo: string
+  + verifDisponibilidad(): bool
+}
+class Prestamo {
+  - fecha: Date
+  - fechaDevolucion: Date
+  + create()
+  + registrarPrestamo(v: Video, s: Socio): bool
+}
+Videoclub "1   " *--> "*" Socio
+Videoclub "1   " *--> "*" Prestamo
+Videoclub "1" *--> "*" Video
+Socio "1" <-right- "*" Prestamo : solicita
+Prestamo "*" -right-> "1" Video : incluye
+@enduml

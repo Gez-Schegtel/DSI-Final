@@ -1,0 +1,25 @@
+@startuml
+!include _estilo.iuml
+skinparam roundCorner 22
+hide empty description
+left to right direction
+state "Ingresar" as I
+state "Mis compras" as C
+state "Nuevo reclamo" as N
+state "Reclamo registrado" as R
+state "Reclamos pendientes" as P
+state "Resultado del llamado" as A
+state "Clientes para visitar" as V
+state "Resultado de la revisión" as T
+[*] --> I
+I --> C : [es cliente]
+I --> P : [atiende al público]
+I --> V : [es técnico]
+C --> N : reclamar\n[en garantía]
+N --> R : enviar
+N --> C : cancelar
+P --> A : elegir reclamo
+A --> P : guardar o cancelar
+V --> T : elegir reclamo
+T --> V : guardar o cancelar
+@enduml

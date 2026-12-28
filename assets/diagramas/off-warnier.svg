@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="672" height="283" viewBox="-14.0 -11.5 672.1 283.1" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Warnier del fixture</title><rect x="-14.0" y="-11.5" width="672.1" height="283.1" fill="#ffffff"/><text x="0.0" y="134.2" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Fixture</text>
+<path d="M60.005 3 H55.005 V257.4 H60.005 M55.005 130.2 H49.005" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="66.0" y="17.5" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cabecera</text>
+<text x="66.0" y="32.5" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M140.036875 3 H135.036875 V39 H140.036875 M135.036875 21.0 H129.036875" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="146.0" y="14.5" font-size="12" text-anchor="start" fill="#1f2933">Nombre del torneo (1 vez)</text>
+<text x="146.0" y="35.5" font-size="12" text-anchor="start" fill="#1f2933">Fecha de emisión (1 vez)</text>
+<text x="66.0" y="129.8" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cuerpo</text>
+<text x="66.0" y="144.8" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M128.003125 45 H123.003125 V221.7 H128.003125 M123.003125 133.35 H117.003125" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="134.0" y="129.8" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Página</text>
+<text x="134.0" y="144.8" font-size="12" text-anchor="start" fill="#1f2933">(n veces)</text>
+<path d="M203.34750000000003 45 H198.34750000000003 V221.7 H203.34750000000003 M198.34750000000003 133.35 H192.34750000000003" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="209.3" y="59.5" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cabecera</text>
+<text x="209.3" y="74.5" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M283.37937500000004 45 H278.37937500000004 V81 H283.37937500000004 M278.37937500000004 63.0 H272.37937500000004" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="289.4" y="56.5" font-size="12" text-anchor="start" fill="#1f2933">N.º de página (1 vez)</text>
+<text x="289.4" y="77.5" font-size="12" text-anchor="start" fill="#1f2933">Total de páginas (1 vez)</text>
+<text x="209.3" y="150.9" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cuerpo</text>
+<text x="209.3" y="165.9" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M271.34562500000004 87 H266.34562500000004 V221.70000000000002 H271.34562500000004 M266.34562500000004 154.35000000000002 H260.34562500000004" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="277.3" y="150.9" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Grupo</text>
+<text x="277.3" y="165.9" font-size="12" text-anchor="start" fill="#1f2933">(m veces)</text>
+<path d="M350.01250000000005 87 H345.01250000000005 V221.70000000000002 H350.01250000000005 M345.01250000000005 154.35000000000002 H339.01250000000005" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="356.0" y="98.3" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cabecera</text>
+<text x="356.0" y="113.3" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M430.04437500000006 87 H425.04437500000006 V116.69999999999999 H430.04437500000006 M425.04437500000006 101.85 H419.04437500000006" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="436.0" y="98.5" font-size="12" text-anchor="start" fill="#1f2933">N.º de grupo (1 vez)</text>
+<text x="356.0" y="168.7" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Cuerpo</text>
+<text x="356.0" y="183.7" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M418.01062500000006 122.69999999999999 H413.01062500000006 V221.7 H418.01062500000006 M413.01062500000006 172.2 H407.01062500000006" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="424.0" y="168.7" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Partido</text>
+<text x="424.0" y="183.7" font-size="12" text-anchor="start" fill="#1f2933">(k veces)</text>
+<path d="M492.68187500000005 122.69999999999999 H487.68187500000005 V221.7 H492.68187500000005 M487.68187500000005 172.2 H481.68187500000005" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="498.7" y="134.2" font-size="12" text-anchor="start" fill="#1f2933">Fecha (1 vez)</text>
+<text x="498.7" y="155.2" font-size="12" text-anchor="start" fill="#1f2933">Hora (1 vez)</text>
+<text x="498.7" y="176.2" font-size="12" text-anchor="start" fill="#1f2933">Equipo local (1 vez)</text>
+<text x="498.7" y="197.2" font-size="12" text-anchor="start" fill="#1f2933">Resultado (a mano) (1 vez)</text>
+<text x="498.7" y="218.2" font-size="12" text-anchor="start" fill="#1f2933">Equipo visitante (1 vez)</text>
+<text x="66.0" y="239.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold">Pie</text>
+<text x="66.0" y="254.0" font-size="12" text-anchor="start" fill="#1f2933">(1 vez)</text>
+<path d="M122.67625 227.7 H117.67625 V257.4 H122.67625 M117.67625 242.54999999999998 H111.67625" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="128.7" y="239.2" font-size="12" text-anchor="start" fill="#1f2933">Total de partidos (1 vez)</text></svg>

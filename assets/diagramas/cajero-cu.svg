@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="966" height="471" viewBox="-161.5 -14.0 965.7 470.9" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Cajero automático: diagrama de casos de uso</title><rect x="-161.5" y="-14.0" width="965.7" height="470.9" fill="#ffffff"/><rect x="0.0" y="0.0" width="590.0" height="420.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="295.0" y="24.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Cajero automático</text>
+<g fill="none" stroke="#1f2933" stroke-width="1.6"><circle cx="-120" cy="180" r="8" fill="#ffffff"/><path d="M-120 188 V212 M-134 196 H-106 M-120 212 L-132 230 M-120 212 L-108 230"/></g>
+<text x="-120.0" y="247.0" font-size="13" text-anchor="middle" fill="#1f2933">Cliente</text>
+<g fill="none" stroke="#1f2933" stroke-width="1.6"><circle cx="-120" cy="372" r="8" fill="#ffffff"/><path d="M-120 380 V404 M-134 388 H-106 M-120 404 L-132 422 M-120 404 L-108 422"/></g>
+<text x="-120.0" y="439.0" font-size="13" text-anchor="middle" fill="#1f2933">Operador</text>
+<path d="M-102.0 390.0 L27.0 390.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<g fill="none" stroke="#1f2933" stroke-width="1.6"><circle cx="740" cy="180" r="8" fill="#ffffff"/><path d="M740 188 V212 M726 196 H754 M740 212 L728 230 M740 212 L752 230"/></g>
+<text x="740.0" y="247.0" font-size="13" text-anchor="middle" fill="#1f2933">Sistema bancario</text>
+<path d="M722.0 202.0 L534.0 202.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M-102.0 202.0 L27.0 70.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M722.0 202.0 L263.0 70.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M-102.0 202.0 L27.0 130.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M722.0 202.0 L263.0 130.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M-102.0 202.0 L27.0 274.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M722.0 202.0 L263.0 274.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M-102.0 202.0 L27.0 334.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M722.0 202.0 L263.0 334.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<ellipse cx="145" cy="70" rx="118.0" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="145.0" y="74.5" font-size="13" text-anchor="middle" fill="#1f2933">Retirar dinero</text>
+<ellipse cx="145" cy="130" rx="118.0" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="145.0" y="134.5" font-size="13" text-anchor="middle" fill="#1f2933">Transferir fondos</text>
+<ellipse cx="145" cy="274" rx="118.0" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="145.0" y="278.5" font-size="13" text-anchor="middle" fill="#1f2933">Consultar últimos movimientos</text>
+<ellipse cx="145" cy="334" rx="118.0" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="145.0" y="338.5" font-size="13" text-anchor="middle" fill="#1f2933">Depositar efectivo</text>
+<ellipse cx="145" cy="390" rx="118.0" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="145.0" y="394.5" font-size="13" text-anchor="middle" fill="#1f2933">Reponer efectivo</text>
+<ellipse cx="440" cy="202" rx="94.0" ry="19" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="440.0" y="206.5" font-size="13" text-anchor="middle" fill="#1f2933">Identificar al cliente</text>
+<path d="M253.0 78.0 L364.0 190.8" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<path d="M360.5 178.8 L364.0 190.8 L352.0 187.2" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M253.0 138.0 L348.3 197.9" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<path d="M342.1 186.9 L348.3 197.9 L335.8 197.1" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M253.0 266.0 L348.3 206.1" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<path d="M335.8 206.9 L348.3 206.1 L342.1 217.1" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M253.0 326.0 L364.0 213.2" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<path d="M352.0 216.8 L364.0 213.2 L360.5 225.2" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="301.0" y="117.0" font-size="11" text-anchor="start" fill="#1f2933">«include»</text>
+<text x="248.0" y="178.0" font-size="11" text-anchor="start" fill="#1f2933">«include»</text>
+<text x="248.0" y="236.0" font-size="11" text-anchor="start" fill="#1f2933">«include»</text>
+<text x="301.0" y="297.0" font-size="11" text-anchor="start" fill="#1f2933">«include»</text></svg>

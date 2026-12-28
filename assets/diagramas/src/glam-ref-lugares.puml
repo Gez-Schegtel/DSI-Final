@@ -1,0 +1,25 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+participant ":CTRLSolicitarCita" as C
+participant ":GlamEventos" as S
+participant "LL(*): Lugar" as LL
+participant "LL(i): Lugar" as L
+participant "LLD(*): Lugar" as LD
+C -> S ++ : getLugaresDisponibles(\nfecha, cantidad)
+create LD
+S --> LD : create()
+loop por cada lugar i
+  S -> LL ++ : get(i)
+  return LL(i)
+  S -> L ++ : tieneCapacidad(cantidad)
+  return entra
+  S -> L ++ : estaLibre(fecha)
+  return libre
+  opt entra y libre
+    S -> LD : add(LL(i))
+  end
+end
+return LLD
+@enduml

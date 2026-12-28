@@ -1,0 +1,27 @@
+@startuml
+!include _estilo.iuml
+skinparam roundCorner 22
+hide empty description
+state "Cargada" as C
+state "Controlada" as T
+state "En licitación" as L
+L : recibir oferta / agregarla
+state "Con cuadro comparativo" as Q
+state "Lista para preadjudicar" as P
+state "Preadjudicada" as A
+state "Con orden de compra" as O
+O : registrar recepción [falta algo]
+O : after(10 días) / reclamar la entrega
+state "Recibida" as R
+state "Finalizada" as F
+[*] --> C : confirmar
+C --> T : controlar\n[cargaron todos los grupos]\n/ habilitar a Compras
+T --> L : iniciar licitación\n/ invitar a los proveedores
+L --> Q : generar cuadro comparativo\n[terminó la recepción de ofertas]\n/ notificar a la Secretaría
+Q --> P : controlar cuadro\n[están todos los artículos]\n/ notificar al responsable
+P --> A : preadjudicar\n/ notificar a Compras
+A --> O : emitir orden de compra\n/ enviarla al proveedor
+O --> R : registrar recepción\n[llegó todo]\n/ notificar a Compras
+R --> F : emitir orden de pago\n/ enviarla
+F --> [*]
+@enduml

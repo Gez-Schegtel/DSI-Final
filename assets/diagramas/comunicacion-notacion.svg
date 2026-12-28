@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1006" height="242" viewBox="-16.8 -14.0 1006.4 242.0" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Diagrama de comunicación: cliente, PantallaVenta, GestorVenta, Venta y ServicioCorreo, con mensajes numerados</title><rect x="-16.8" y="-14.0" width="1006.4" height="242.0" fill="#ffffff"/><g fill="none" stroke="#1f2933" stroke-width="1.6"><circle cx="16" cy="8" r="8" fill="#ffffff"/><path d="M16 16 V40 M2 24 H30 M16 40 L4 58 M16 40 L28 58"/></g>
+<text x="16.0" y="75.0" font-size="13" text-anchor="middle" fill="#1f2933">cliente</text>
+<rect x="190.0" y="14.0" width="109.8" height="32.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="244.9" y="35.0" font-size="13" text-anchor="middle" fill="#1f2933">:PantallaVenta</text>
+<rect x="480.0" y="14.0" width="101.9" height="32.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="530.9" y="35.0" font-size="13" text-anchor="middle" fill="#1f2933">:GestorVenta</text>
+<rect x="860.0" y="14.0" width="115.6" height="32.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="917.8" y="35.0" font-size="13" text-anchor="middle" fill="#1f2933">:ServicioCorreo</text>
+<rect x="474.0" y="182.0" width="109.1" height="32.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="528.6" y="203.0" font-size="13" text-anchor="middle" fill="#1f2933">v: Venta {new}</text>
+<rect x="190.0" y="96.0" width="95.1" height="32.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="237.6" y="117.0" font-size="13" text-anchor="middle" fill="#1f2933">LV(*): Venta</text>
+<path d="M34.0 30.0 L190.0 30.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M299.8 30.0 L480.0 30.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M581.9 30.0 L860.0 30.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M530.9 46.0 L530.9 182.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M496.0 46.0 L496.0 112.0 L285.1 112.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="48.0" y="12.0" font-size="12" text-anchor="start" fill="#1f2933" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">1: confirmar compra</text>
+<path d="M48.0 21.0 L71.0 21.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="82.0,21.0 70.0,15.5 70.0,26.5" fill="#1f2933"/>
+<text x="311.8" y="12.0" font-size="12" text-anchor="start" fill="#1f2933" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">1.1: registrarVenta(items)</text>
+<path d="M311.8 21.0 L334.8 21.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="345.8,21.0 333.8,15.5 333.8,26.5" fill="#1f2933"/>
+<text x="591.9" y="12.0" font-size="12" text-anchor="start" fill="#1f2933" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">1.1.5 [total &gt; 0]: enviarComprobante(v)</text>
+<path d="M591.9 21.0 L625.9 21.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M614.9 15.0 L625.9 21.0 L614.9 27.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="554.9" y="74.0" font-size="12" text-anchor="start" fill="#1f2933" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">1.1.1: create()</text>
+<path d="M545.9 64.0 L545.9 77.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="545.9,88.0 551.4,76.0 540.4,76.0" fill="#1f2933"/>
+<text x="554.9" y="104.0" font-size="12" text-anchor="start" fill="#1f2933" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">1.1.2 *[por cada item]: agregarLinea(prod, cant)</text>
+<path d="M545.9 94.0 L545.9 107.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="545.9,118.0 551.4,106.0 540.4,106.0" fill="#1f2933"/>
+<text x="554.9" y="134.0" font-size="12" text-anchor="start" fill="#1f2933" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">1.1.3: total := calcularTotal()</text>
+<path d="M545.9 124.0 L545.9 137.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="545.9,148.0 551.4,136.0 540.4,136.0" fill="#1f2933"/>
+<text x="554.9" y="164.0" font-size="12" text-anchor="start" fill="#1f2933" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">1.1.4 [total = 0]: anular()</text>
+<path d="M545.9 154.0 L545.9 167.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="545.9,178.0 551.4,166.0 540.4,166.0" fill="#1f2933"/>
+<text x="301.1" y="94.0" font-size="12" text-anchor="start" fill="#1f2933" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">1.1.4 [total &gt; 0]: add(v)</text>
+<path d="M421.5 103.0 L398.5 103.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="387.5,103.0 399.5,108.5 399.5,97.5" fill="#1f2933"/></svg>

@@ -1,0 +1,45 @@
+@startsalt
+skinparam defaultFontName "Liberation Sans"
+skinparam defaultFontSize 14
+{
+  {+
+    { <b>Editorial Académica</b> | "Título, autor o tema " | [Buscar] | <u>Mi biblioteca</u> | <u>Carrito (1)</u> }
+    ==
+    {
+      {
+        <b>Categoría</b>
+        [ ] Informática (84)
+        [X] Derecho (51)
+        [ ] Administración (40)
+        <b>Precio</b>
+        ^Hasta $ 20.000^
+        <u>Quitar filtros</u>
+      } | {
+        { <b>51 libros</b> | Orden | ^Más vendidos^ }
+        {^"Derecho informático"
+          { R. Gómez · 2025 | . | <b>$ 12.000</b> }
+          { <u>Vista previa</u> | . | [Agregar al carrito] }
+        }
+        {^"Contratos"
+          { M. Díaz · 2024 | . | <b>$ 9.500</b> }
+          { <u>Vista previa</u> | . | [Agregar al carrito] }
+        }
+      }
+    }
+  } | {+
+    { <b>Revisá tu pedido</b> | . | Paso 1 de 2 }
+    ==
+    {#
+      Libro | Precio | .
+      Derecho informático | $ 12.000 | <u>Quitar</u>
+    }
+    { <b>Total: $ 12.000</b> }
+    ==
+    { <b>Medio de pago *</b> }
+    { (X) Tarjeta de crédito o débito }
+    { ( ) Mercado Pago }
+    { [Pagar $ 12.000] | <u>Seguir comprando</u> }
+    { Los libros quedan en tu biblioteca apenas se acredita. }
+  }
+}
+@endsalt
