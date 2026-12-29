@@ -18,4 +18,5 @@ R --> V : retirar\n[reserva vigente\ny del mismo usuario]\n/ registrar el retiro
 V --> D : finalizar viaje\n[en buenas condiciones]\n/ asignarlo a la estación\nde devolución
 V --> M : reportar problema\n/ dejarlo fuera de servicio
 M --> D : habilitar\n[en condiciones de uso]
+M --> [*] : dar de baja\n[no tiene arreglo]\n/ quitarlo del servicio
 @enduml

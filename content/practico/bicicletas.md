@@ -198,7 +198,7 @@ Si querés incluir la interfaz y la controladora, son dos tarjetas cortas. `UIRe
 | «La disponibilidad de cada estación se actualiza cuando…» | `entry` y `exit` de *Disponible*: se escribe una vez y vale para todos los casos |
 
 - **Eventos, guardas y acciones** se escriben siempre igual: `evento [guarda] / acción`. La consigna pide los tres: que no falte ninguno.
-- **No hay estado final** porque el enunciado no habla de dar de baja un vehículo. Si lo agregás, desde *En mantenimiento* y con «no tiene arreglo», anotalo como supuesto.
+- **El final es un supuesto.** El enunciado no dice cuándo se da de baja un vehículo, pero la cátedra [pide inicial y final siempre](../guias/6-estados.md#ejercicio-1-el-telefono), «para que quede más completo». Sale de *En mantenimiento*, cuando no tiene arreglo. Escribí el supuesto al lado.
 - *Reportar problema* no tiene guarda: alcanza con que el usuario lo informe, durante el viaje o al devolver.
 
 > [!TIP] Si te preguntan cómo se implementa
@@ -211,7 +211,7 @@ Si querés incluir la interfaz y la controladora, son dos tarjetas cortas. `UIRe
 - [ ] La flecha de `«extend»` apunta al caso base y la de `«include»`, al incluido
 - [ ] La relación entre estación y vehículo permite que no esté en ninguna
 - [ ] «Vencida» y «vigente» no aparecen como estados del vehículo
-- [ ] La máquina tiene cuatro estados, y ninguno es una acción
+- [ ] La máquina tiene cuatro estados, más el inicial y el final, y ninguno es una acción
 - [ ] Hay al menos un evento, una guarda y una acción
 - [ ] El vehículo cambia de estado en la secuencia con el mismo nombre que en la máquina
 
