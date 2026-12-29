@@ -5,7 +5,7 @@ subtitle: "Parciales prácticos"
 ---
 
 > [!IMPORTANT] Qué se practica
-> La **estructura del final** (casos de uso, descripción, CRC, clases y secuencia) con el ciclo de vida de un objeto en lugar de la página. Es el segundo parcial práctico más nuevo que se conserva. El enunciado es literal, con sus errores de tipeo. La solución es propia, no la corrigió la cátedra.
+> La **estructura del final** (casos de uso, descripción, CRC, clases y secuencia) con el ciclo de vida de un objeto en lugar de la página: **el mismo formato que el final de [octubre de 2026](bicicletas.md)**. El enunciado es literal, con sus errores de tipeo. La solución es propia, no la corrigió la cátedra.
 
 ## Enunciado
 

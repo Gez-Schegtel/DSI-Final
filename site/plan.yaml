@@ -103,6 +103,6 @@
 
 - titulo: Simulacro completo
   tareas:
-    - {texto: "Resolver el final de Agropecuario+ con reloj, sin mirar", ir: practico-agropecuario}
-    - {texto: "Comparar con la solución y anotar qué faltó", ir: practico-agropecuario}
+    - {texto: "Resolver el final de Bicicletas con reloj, sin mirar: es el más nuevo", ir: practico-bicicletas}
+    - {texto: "Comparar con la solución y anotar qué faltó", ir: practico-bicicletas}
     - {texto: "Un parcial completo, con su tiempo", ir: examen-t1-2024}

@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="808" height="508" viewBox="-14.0 -14.0 808.0 508.0" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Paquetes con el triángulo de modelo: Presentation Layer y Services Layer importan Business Layer, que importa Cross Cutting y depende de Data Layer</title><rect x="-14.0" y="-14.0" width="808.0" height="508.0" fill="#ffffff"/><rect x="0.0" y="0.0" width="155.0" height="20.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="9.0" y="15.0" font-size="13" text-anchor="start" fill="#1f2933" font-weight="bold">Presentation Layer</text>
+<path d="M135.0365625 15 l6 -10 l6 10 Z" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<rect x="0.0" y="20.0" width="250.0" height="80.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="18.0" y="36.0" width="34.0" height="10.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="18.0" y="46.0" width="96.0" height="40.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="66.0" y="63.0" font-size="12" text-anchor="middle" fill="#1f2933">User</text>
+<text x="66.0" y="77.0" font-size="12" text-anchor="middle" fill="#1f2933">Interface</text>
+<rect x="134.0" y="36.0" width="34.0" height="10.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="134.0" y="46.0" width="96.0" height="40.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="182.0" y="63.0" font-size="12" text-anchor="middle" fill="#1f2933">Presentation</text>
+<text x="182.0" y="77.0" font-size="12" text-anchor="middle" fill="#1f2933">Logic</text>
+<rect x="300.0" y="0.0" width="129.8" height="20.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="309.0" y="15.0" font-size="13" text-anchor="start" fill="#1f2933" font-weight="bold">Services Layer</text>
+<path d="M409.788125 15 l6 -10 l6 10 Z" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<rect x="300.0" y="20.0" width="250.0" height="80.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="318.0" y="36.0" width="34.0" height="10.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="318.0" y="46.0" width="96.0" height="40.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="366.0" y="63.0" font-size="12" text-anchor="middle" fill="#1f2933">Service</text>
+<text x="366.0" y="77.0" font-size="12" text-anchor="middle" fill="#1f2933">Interfaces</text>
+<rect x="434.0" y="36.0" width="34.0" height="10.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="434.0" y="46.0" width="96.0" height="40.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="482.0" y="63.0" font-size="12" text-anchor="middle" fill="#1f2933">Message</text>
+<text x="482.0" y="77.0" font-size="12" text-anchor="middle" fill="#1f2933">Types</text>
+<rect x="60.0" y="155.0" width="134.1" height="20.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="69.0" y="170.0" font-size="13" text-anchor="start" fill="#1f2933" font-weight="bold">Business Layer</text>
+<path d="M174.09640625 170 l6 -10 l6 10 Z" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<rect x="60.0" y="175.0" width="430.0" height="160.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="227.0" y="188.0" width="34.0" height="10.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="227.0" y="198.0" width="96.0" height="40.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="275.0" y="215.0" font-size="12" text-anchor="middle" fill="#1f2933">Application</text>
+<text x="275.0" y="229.0" font-size="12" text-anchor="middle" fill="#1f2933">Facade</text>
+<rect x="80.0" y="270.0" width="34.0" height="10.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="80.0" y="280.0" width="96.0" height="40.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="128.0" y="297.0" font-size="12" text-anchor="middle" fill="#1f2933">Business</text>
+<text x="128.0" y="311.0" font-size="12" text-anchor="middle" fill="#1f2933">Workflow</text>
+<rect x="227.0" y="270.0" width="34.0" height="10.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="227.0" y="280.0" width="96.0" height="40.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="275.0" y="297.0" font-size="12" text-anchor="middle" fill="#1f2933">Business</text>
+<text x="275.0" y="311.0" font-size="12" text-anchor="middle" fill="#1f2933">Components</text>
+<rect x="374.0" y="270.0" width="34.0" height="10.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="374.0" y="280.0" width="96.0" height="40.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="422.0" y="297.0" font-size="12" text-anchor="middle" fill="#1f2933">Business</text>
+<text x="422.0" y="311.0" font-size="12" text-anchor="middle" fill="#1f2933">Entities</text>
+<rect x="150.0" y="380.0" width="104.5" height="20.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="159.0" y="395.0" font-size="13" text-anchor="start" fill="#1f2933" font-weight="bold">Data Layer</text>
+<path d="M234.47468750000002 395 l6 -10 l6 10 Z" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<rect x="150.0" y="400.0" width="250.0" height="80.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="168.0" y="416.0" width="34.0" height="10.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="168.0" y="426.0" width="96.0" height="40.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="216.0" y="443.0" font-size="12" text-anchor="middle" fill="#1f2933">Data</text>
+<text x="216.0" y="457.0" font-size="12" text-anchor="middle" fill="#1f2933">Access</text>
+<rect x="284.0" y="416.0" width="34.0" height="10.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="284.0" y="426.0" width="96.0" height="40.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="332.0" y="443.0" font-size="12" text-anchor="middle" fill="#1f2933">Service</text>
+<text x="332.0" y="457.0" font-size="12" text-anchor="middle" fill="#1f2933">Agents</text>
+<rect x="640.0" y="40.0" width="123.9" height="20.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="649.0" y="55.0" font-size="13" text-anchor="start" fill="#1f2933" font-weight="bold">Cross Cutting</text>
+<path d="M743.93609375 55 l6 -10 l6 10 Z" fill="none" stroke="#1f2933" stroke-width="1.2"/>
+<rect x="640.0" y="60.0" width="140.0" height="330.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="662.0" y="90.0" width="34.0" height="10.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="662.0" y="100.0" width="96.0" height="40.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="710.0" y="124.0" font-size="12" text-anchor="middle" fill="#1f2933">Security</text>
+<rect x="662.0" y="190.0" width="34.0" height="10.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="662.0" y="200.0" width="96.0" height="40.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="710.0" y="217.0" font-size="12" text-anchor="middle" fill="#1f2933">Operational</text>
+<text x="710.0" y="231.0" font-size="12" text-anchor="middle" fill="#1f2933">Management</text>
+<rect x="662.0" y="290.0" width="34.0" height="10.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<rect x="662.0" y="300.0" width="96.0" height="40.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="710.0" y="324.0" font-size="12" text-anchor="middle" fill="#1f2933">Communication</text>
+<path d="M246.2 238.0 L128.0 280.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<path d="M140.4 282.0 L128.0 280.0 L136.4 270.7" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M275.0 238.0 L275.0 280.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<path d="M281.0 269.0 L275.0 280.0 L269.0 269.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M303.8 238.0 L422.0 280.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<path d="M413.6 270.7 L422.0 280.0 L409.6 282.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M187.5 100.0 L230.0 175.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<path d="M229.8 162.5 L230.0 175.0 L219.4 168.4" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M375.0 100.0 L330.0 175.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<path d="M340.8 168.7 L330.0 175.0 L330.5 162.5" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="280.0" y="142.0" font-size="12" text-anchor="middle" fill="#1f2933">«import»</text>
+<path d="M490.0 255.0 L640.0 255.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<path d="M629.0 249.0 L640.0 255.0 L629.0 261.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="566.0" y="246.0" font-size="12" text-anchor="middle" fill="#1f2933">«import»</text>
+<path d="M275.0 335.0 L275.0 400.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<path d="M281.0 389.0 L275.0 400.0 L269.0 389.0" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/></svg>

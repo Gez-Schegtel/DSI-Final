@@ -10,24 +10,25 @@ subtitle: "Práctico"
 > - Una lista **completa** la entrega el sistema. Una lista **filtrada** hay que recorrerla con `loop`.
 > - En la descripción del caso de uso **no** van atributos, operaciones ni controles de pantalla.
 
-Esta guía junta las convenciones de la cátedra (guías de trabajos prácticos 3, 4 y «Realización de casos de uso», diapositivas y consigna del TPI 2026) con los nueve finales que hay. Lo que no sale de la cátedra está marcado como **consejo**.
+Esta guía junta las convenciones de la cátedra (guías de trabajos prácticos 3, 4 y «Realización de casos de uso», diapositivas y consigna del TPI 2026) con los doce finales que hay. Lo que no sale de la cátedra está marcado como **consejo**.
 
 Para practicar **un diagrama por vez** están las guías de trabajos prácticos, resueltas: [casos de uso](../guias/4-casos-de-uso.md), [clases](../guias/2-clases.md), [secuencia](../guias/3-secuencias.md), [pantallas e informes](../guias/1-entradas-y-salidas.md) y [la realización completa](../guias/5-realizacion.md).
 
 ## Qué te piden y cuánto vale
 
-Puntaje del modelo *Glam Eventos*. Suma 100, así que los puntos sirven como porcentaje del tiempo.
+Suma 100, así que los puntos sirven como porcentaje del tiempo. La primera columna es el final más nuevo, [Bicicletas](bicicletas.md); la otra, el formato que se repitió antes, como en [Glam Eventos](glam-eventos.md).
 
-| Punto | Qué entregás | Puntos |
-|:---|:---|---:|
-| 1a | Diagrama de casos de uso del dominio completo | 10 |
-| 1b | Descripción de **un** caso de uso: camino estándar y al menos dos alternativos significativos | 14 |
-| 2a | 3 tarjetas CRC, sin contar la interfaz ni el controlador | 12 |
-| 2b | Diagrama de clases con atributos y operaciones | 20 |
-| 2c | Diagrama de secuencia del camino estándar | 28 |
-| 2 | Diseño de una página | 16 |
+| Qué entregás | Octubre de 2026 | Antes |
+|:---|:---:|:---:|
+| Diagrama de casos de uso del dominio completo | 16 | 10 |
+| Descripción de **un** caso de uso | 12, solo el camino estándar | 14, con al menos dos alternativos significativos |
+| Tarjetas CRC, sin contar la interfaz ni el controlador | 12, las que intervienen | 12, tres |
+| Diagrama de clases con atributos y operaciones | 24 | 20 |
+| Diagrama de secuencia del camino estándar | 18 | 28 |
+| [Máquina de estados](guia.md#3-la-maquina-de-estados) de un objeto | 18 | — |
+| [Diseño de una página](guia.md#2-disenar-la-pagina) | — | 16 |
 
-En el otro modelo (*GrowStronger*) la página vale 30. Se entrega un **PDF** en Moodle.
+En *GrowStronger* la página vale 30. En [abril de 2023](repuestos-de-motos.md), en lugar de la página, pidieron un **informe con su Warnier**. Y la [parte práctica de 2026](nodocircular.md) sumó **pseudocódigo** y un **patrón**.
 
 > [!TIP] Consejo: en qué orden hacerlo
 > 1. Leé dos veces y marcá **sustantivos**, **verbos** y **condiciones**.
@@ -35,7 +36,7 @@ En el otro modelo (*GrowStronger*) la página vale 30. Se entrega un **PDF** en 
 > 3. Hacé un borrador de la **secuencia** y anotá al costado cada operación que aparece.
 > 4. Armá el **diagrama de clases** con esas operaciones y pasalo en limpio.
 > 5. Copiá las responsabilidades a las **tarjetas CRC**.
-> 6. Dejá el **diagrama de casos de uso** y la **página** para el final si vas justo: no dependen del resto.
+> 6. Dejá el **diagrama de casos de uso**, la **máquina de estados** y la **página** para el final si vas justo: no dependen del resto. Pero entregá **algo** de cada punto: a [una entrega de 2023](repuestos-de-motos.md#que-le-corrigieron-a-una-entrega-real) le bajaron 40 puntos por dejar dos sin hacer.
 
 ## Los nueve pasos de la realización
 
@@ -177,7 +178,7 @@ La consigna del TPI 2026 dice qué es un diagrama «completo»: «atributos (con
 
 ## 2c. Diagrama de secuencia
 
-Vale más que cualquier otro punto. Aprendé el esqueleto de memoria:
+Hasta 2023 fue el punto que más valía, y es donde más se pierde. Aprendé el esqueleto de memoria:
 
 ![Esqueleto de la secuencia con las convenciones de la cátedra](../../assets/diagramas/sec-esqueleto.svg)
 
@@ -239,7 +240,7 @@ Con tres verificaciones, tres `alt` anidados no se leen; tres `break` seguidos, 
 
 ## Pseudocódigo y navegabilidad
 
-No está en los modelos de final, pero la cátedra lo pide en la práctica. La regla:
+Lo pidieron en la [parte práctica de 2026](nodocircular.md): elegir una de las tarjetas CRC y **derivar su código**. En los finales todavía no salió. La regla:
 
 | En el diagrama | En el código |
 |:---|:---|
@@ -261,7 +262,7 @@ public class Jugadora extends Persona {
 }
 ```
 
-El ejercicio completo está resuelto en [Las Leonas del Sur](leonas-del-sur.md).
+El ejercicio completo está resuelto en [Las Leonas del Sur](leonas-del-sur.md), y el del examen, en [NodoCircular](nodocircular.md).
 
 **¿Cuándo hacerla bidireccional?** Depende del negocio. Facilita las consultas, pero complica la actualización: hay que mantener las **dos** referencias. La regla de la cátedra es el **equilibrio**: sin relaciones innecesarias.
 
@@ -304,7 +305,28 @@ Te piden una pantalla y se evalúa si sabés **decidir**. **Consejo**: dibujala 
 
 Las trece, con su explicación, están en [Interfaces web](../teoria/2.3-web-y-ux.md#las-trece-recomendaciones-de-la-catedra). Sumá las [reglas de Shneiderman y los componentes de Nielsen](../teoria/2.2-interfaces-graficas.md) si te las acordás.
 
-**Diagrama de navegación.** La cátedra lo hace con notación de actividades: las pantallas son nodos y las transiciones llevan `[condición] / acción`. No lo piden en los modelos de final; si te sobra tiempo, suma.
+**Diagrama de navegación.** La cátedra lo hace con notación de actividades: las pantallas son nodos y las transiciones llevan `[condición] / acción`. No lo piden en los finales; si te sobra tiempo, suma.
+
+**Si piden un informe** en vez de una página, van dos cosas: el diseño impreso y su diagrama de Warnier. Los dos están resueltos en [Repuestos de motos](repuestos-de-motos.md#3-informe-de-demanda), y cómo hacerlos, en la [guía 1](../guias/1-entradas-y-salidas.md).
+
+## 3. La máquina de estados
+
+En octubre de 2026 valió **18 puntos**, tanto como la secuencia. El enunciado te da los estados: son los adjetivos que pone entre comillas o repite, como *disponible*, *reservada* o *vencida*.
+
+1. **Elegí el objeto que te piden**, y solo ese. Si piden la reserva, los estados de la bicicleta no van.
+2. **Anotá los estados** y, al lado de cada uno, qué lo hace entrar y qué lo hace salir.
+3. **Cada flecha lleva su evento**: `evento [guarda] / efecto`. Los plazos van con `after(10 min)`.
+4. **Poné el inicial y el final.** Si dos estados terminan igual, comparten el final.
+5. **Buscá los que tienen algo adentro**: un estado compuesto te ahorra flechas repetidas.
+
+**Control antes de seguir**
+
+- Cada estado tiene entrada y salida, o es final.
+- Ninguna flecha quedó sin evento, salvo las de finalización.
+- Los nombres son los mismos que en la enumeración o la clase *Estado* de tu diagrama de clases.
+- Lo que hace pasar de un estado a otro es una **operación** de esa clase.
+
+Para practicar: [Bicicletas](bicicletas.md), las siete de la [guía 6](../guias/6-estados.md) y las de [Solicitudes de compra](compras-2p.md), [Off-Side](off-side-2p.md) y [Pinturas](pinturas.md). La teoría está en [Máquina de estados](../teoria/3.2c-maquina-de-estados-y-actividades.md).
 
 ## Control final: que todo cierre
 
@@ -316,6 +338,7 @@ Las trece, con su explicación, están en [Interfaces web](../teoria/2.3-web-y-u
 | Una responsabilidad de «hacer» | Una operación de esa clase |
 | Una línea de vida | Una clase del diagrama |
 | El caso de uso descripto | El diagrama de casos de uso, con el **mismo nombre** |
+| Un estado de la máquina | Un valor de la enumeración o de la clase *Estado* |
 
 ## Los errores más caros
 
@@ -331,4 +354,4 @@ Las trece, con su explicación, están en [Interfaces web](../teoria/2.3-web-y-u
 > [!TIP] Te lo pueden preguntar en el oral
 > «Relacioná el PUDS con lo que hacés en el examen práctico» ya salió. La respuesta está en [Proceso unificado](../teoria/5.1-proceso-unificado.md): el caso de uso guía todo, la realización es **análisis y diseño**, y la secuencia más el diagrama de clases son el modelo de diseño.
 
-*Fuentes: Larman c. 6 (pruebas para casos de uso); guías de trabajos prácticos 1 a 4 y guía 5, «Realización de casos de uso» (2026); diapositivas «Realización de CU», con los acuerdos de la cátedra; «Reeplanteo del profesor» de CliLab (2020), de la carpeta «Material para final»; consigna del TPI 2 (2026); los nueve finales prácticos, de 2014 a 2022.*
+*Fuentes: Larman c. 6 (pruebas para casos de uso); guías de trabajos prácticos 1 a 4 y guía 5, «Realización de casos de uso» (2026); diapositivas «Realización de CU», con los acuerdos de la cátedra; «Reeplanteo del profesor» de CliLab (2020), de la carpeta «Material para final»; consigna del TPI 2 (2026); los doce finales prácticos, de 2014 a 2026.*

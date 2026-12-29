@@ -1,0 +1,87 @@
+@startuml
+!include _estilo.iuml
+class UIReservarVehiculo {
+  + create()
+  + mostrarEstaciones(LE)
+  + mostrarVehiculos(LVD)
+  + mostrarResumen(v, e)
+  + mostrarConfirmacion(r)
+}
+class CTRLReservarVehiculo {
+  + create()
+  + elegirEstacion(e)
+  + elegirVehiculo(v)
+  + confirmar()
+}
+class CTRLSesion {
+  + getUsuario()
+}
+class ServicioAlquiler {
+  - minutosVigencia: int = 10
+  + getEstaciones()
+  + registrarReserva(u, v, e)
+}
+class Usuario {
+  - dni: int
+  - nombre: string
+  - email: string
+  - habilitado: boolean
+  + puedeReservar()
+  + agregarReserva(v, e, minutos)
+}
+enum TipoUsuario <<enumeration>> {
+  estudiante
+  docente
+  personal
+}
+class Estacion {
+  - codigo: int
+  - nombre: string
+  - ubicacion: string
+  + getVehiculosDisponibles()
+}
+class Vehiculo {
+  - codigo: int
+  + estaDisponible()
+  + reservar()
+}
+enum EstadoVehiculo <<enumeration>> {
+  disponible
+  reservado
+  retirado
+  en mantenimiento
+}
+class Reserva {
+  - numero: int
+  - fechaHora: DateTime
+  - horaLimite: DateTime
+  + create(v, e, minutos)
+  + estaPendiente()
+}
+enum EstadoReserva <<enumeration>> {
+  pendiente
+  vencida
+  cumplida
+}
+class Viaje {
+  - fechaHoraRetiro: DateTime
+  - fechaHoraFin: DateTime
+  + estaEnCurso()
+}
+UIReservarVehiculo "1" - "1" CTRLReservarVehiculo
+CTRLReservarVehiculo "1" -> "1" ServicioAlquiler
+CTRLReservarVehiculo "1" --> "1" CTRLSesion
+CTRLSesion "1" --> "1" Usuario : autenticó a
+ServicioAlquiler "1" *--> "*" Usuario : registra
+ServicioAlquiler "1" *--> "*" Estacion : distribuye en
+ServicioAlquiler "1" *--> "*" Vehiculo : ofrece
+Usuario "*" -right-> "1" TipoUsuario : es
+Usuario "1" *--> "*" Reserva : hace
+Usuario "1" *--> "*" Viaje : realiza
+Estacion "0..1" o--> "*" Vehiculo : aloja
+Reserva "*" --> "1" Vehiculo : guarda
+Reserva "*" --> "1" Estacion : se retira en
+Reserva "*" --> "1" EstadoReserva : está
+Viaje "*" --> "1" Vehiculo : usa
+Vehiculo "*" --> "1" EstadoVehiculo : está
+@enduml

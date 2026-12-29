@@ -1,0 +1,20 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+participant ":CTRLReservarVehiculo" as C
+participant "LE(e): Estacion" as E
+participant "LV(v): Vehiculo" as V
+participant "LVD(*): Vehiculo" as LVD
+C -> E ++ : getVehiculosDisponibles()
+create LVD
+E --> LVD : create()
+loop por cada vehículo v de la estación
+  E -> V ++ : estaDisponible()
+  return d
+  opt d
+    E -> LVD : add(v)
+  end
+end
+return LVD
+@enduml

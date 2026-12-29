@@ -5,7 +5,7 @@ subtitle: "De dónde sale, cuánto podés confiar y cómo corregirlo"
 
 > [!IMPORTANT] Antes de apoyarte en esto
 > - Es material de **estudiantes**, no de la cátedra. Si algo no coincide con lo que dicen en clase, vale lo que dicen en clase.
-> - Los **enunciados**, las **preguntas de los exámenes** y las **claves oficiales** son literales. Las **soluciones** son propias, salvo donde dice lo contrario. Hay dos enunciados que no son textuales, y lo avisan: *New Education* es una reconstrucción y el escenario de *SquatGym* está resumido.
+> - Los **enunciados**, las **preguntas de los exámenes** y las **claves oficiales** son literales. Las **soluciones** son propias, salvo donde dice lo contrario. Hay tres enunciados que no son textuales, y lo avisan: el de *Bicicletas* lo escribió de memoria alguien que lo rindió, *New Education* es una reconstrucción y el escenario de *SquatGym* está resumido.
 > - Si de una pregunta no se conservó la figura, está vuelta a dibujar, y su fuente lo aclara.
 > - Cada página termina con sus **fuentes**, para que puedas ir a comprobar.
 
@@ -18,13 +18,13 @@ subtitle: "De dónde sale, cuánto podés confiar y cómo corregirlo"
 | **Guías y apuntes de años anteriores** (2007 a 2025), con una [pizarra de repaso](originales.md#la-pizarra-de-repaso) de 2024-2025 que tiene fotos de las diapositivas | Los ejercicios que ya no están en las guías de 2026, y para comparar la teoría |
 | **Apuntes de Deni** | La base de la teoría. Aprobó este final en el verano de 2026 y dejó también los relatos del oral. Están [completos](originales.md#los-apuntes-de-deni), y cada cita abre la hoja exacta |
 | **Bibliografía del programa** | Para comprobar cada tema: Rumbaugh, Larman, Jacobson, Gamma, Bass, Sommerville, Pressman y Galitz, y la norma oficial de UML 2.5.1 |
-| **Exámenes que guardan los estudiantes** | Finales, parciales y cuestionarios de 2002 a 2024, muchos en fotos. Los archivos están en [Originales](originales.md) |
+| **Exámenes que guardan los estudiantes** | Finales, parciales y cuestionarios de 2002 a 2026, muchos en fotos. Los archivos están en [Originales](originales.md) |
 
 Cuando dos fuentes no coinciden, manda la **cátedra**, y entre dos materiales suyos, **el más nuevo**. Después van la bibliografía y los apuntes. Los casos están en [Discrepancias](discrepancias.md), con qué conviene contestar.
 
 ## Qué hay
 
-**Todos los exámenes** que aparecieron: nueve finales y once parciales prácticos resueltos, diecinueve exámenes de teoría, quince relatos del oral y los finales de programas anteriores. Los que preguntan temas que ya no se dan también están, con el aviso.
+**Todos los exámenes** que aparecieron: doce finales y doce parciales prácticos resueltos, veintitrés exámenes de teoría, quince relatos del oral y los finales de programas anteriores. Los que preguntan temas que ya no se dan también están, con el aviso.
 
 **Todos los ejercicios de las guías** de trabajos prácticos de 2026, las dos guías de estudio, los extra que se dieron en clase y los de años anteriores que siguen sirviendo. Están resueltos uno por uno.
 
@@ -37,7 +37,7 @@ Se sabe que existen, pero no se pudieron leer. Si tenés alguno, es de lo más �
 | Qué | Por qué no está |
 |:---|:---|
 | **Los parciales de teoría de 2026**: el del 24 de junio (cuatro temas), el del 18 de noviembre (dos temas) y sus recuperatorios, del 8 de julio y del 10 de diciembre | Se tomaron con el navegador bloqueado (*Safe Exam Browser*), y en la copia del Moodle quedó solo la portada. Sí están las dos **simulaciones** que armó la cátedra para prepararlos |
-| **Ocho cuestionarios de clase de 2026**: 05 Intro OO, 07 y 08 Vista estática, 09 Casos de uso, 10 Estados y actividades, 12 SOLID, 15 Arquitectura II y 18 Diseño e implementación | Tampoco se veían las preguntas. Los otros quince están |
+| **Ocho cuestionarios de clase de 2026**: 05 Intro OO, 07 y 08 Vista estática, 09 Casos de uso, 10 Estados y actividades, 12 SOLID, 15 Arquitectura II y 18 Diseño e implementación | Tampoco se veían las preguntas. Los otros quince están, y de los de 2025 sí se conservan [el 5, el 8, el 9, el 10 y el 12](#examen-c-2025), que suelen repetirse |
 | **Parte de dos parciales de teoría**: diez preguntas del segundo de 2020 y catorce de uno sin fecha | Las capturas que se conservan no las muestran |
 | **«Clases asistidas»**, un modelo de parcial de 2011 | Solo se conserva una resolución, sin el enunciado |
 | **Cuestionarios que otros estudiantes armaron** en GoConqr (PUDS y patrones) y en Vaia | Esas páginas no dejaron leerlos. No son exámenes |

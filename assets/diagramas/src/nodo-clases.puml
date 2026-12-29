@@ -1,0 +1,95 @@
+@startuml
+!include _estilo.iuml
+class UIDevolverEquipo {
+  + create()
+  + mostrarPrestamos(LPV)
+  + preguntarFallas()
+  + mostrarDetalle(r)
+  + mostrarConfirmacion(r)
+}
+class CTRLDevolverEquipo {
+  + create()
+  + elegirPrestamo(r)
+  + informarFallas(hay)
+  + ingresarDevolucion(desc)
+}
+class CTRLSesion {
+  + getMiembro()
+}
+class PasarelaCasilleros {
+  + confirmarDeposito(eq)
+}
+class NodoCircular {
+  - nombre: string
+  + registrarDevolucion(r, desc)
+}
+class Miembro {
+  - dni: int
+  - nombre: string
+  - email: string
+  - habilitado: boolean
+  + getPrestamosVigentes()
+}
+enum TipoMiembro <<enumeration>> {
+  docente
+  no docente
+  estudiante
+}
+class Reserva {
+  - numero: int
+  - desde: DateTime
+  - hasta: DateTime
+  + estaVigente()
+  + getEquipo()
+  + devolver(desc)
+}
+enum EstadoReserva <<enumeration>> {
+  confirmada
+  cancelada
+  expirada
+  en uso
+  vencida
+  devuelta
+  cerrada
+  cerrada con incidencia
+}
+class Devolucion {
+  - fechaHora: DateTime
+  - descripcion: string
+  + create(desc)
+}
+class Equipo {
+  - identificador: string
+  - nombre: string
+  + dejarPendienteDeRevision()
+}
+enum CondicionOperativa <<enumeration>> {
+  apto para préstamo
+  pendiente de revisión
+  en mantenimiento
+}
+class Categoria {
+  - nombre: string
+}
+class Estacion {
+  - nombre: string
+  - ubicacion: string
+}
+UIDevolverEquipo "1" - "1" CTRLDevolverEquipo
+CTRLDevolverEquipo "1" -right-> "1" PasarelaCasilleros
+CTRLDevolverEquipo "1" --> "1" NodoCircular
+CTRLDevolverEquipo "1" --> "1" CTRLSesion
+CTRLSesion "1" --> "1" Miembro : autenticó a
+NodoCircular "1" *--> "*" Miembro : registra
+NodoCircular "1" *--> "*" Equipo : comparte
+NodoCircular "1" *--> "*" Estacion : tiene
+Miembro "*" -left-> "1" TipoMiembro : es
+Miembro "1" *--> "*" Reserva : hace
+Miembro "*" --> "1" Estacion : tiene asignada
+Reserva "*" --> "1" Equipo : pide
+Reserva "1" *-left-> "0..1" Devolucion : termina con
+Reserva "*" --> "1" EstadoReserva : está
+Equipo "*" --> "1" CondicionOperativa : está
+Equipo "*" --> "1" Categoria : pertenece a
+Equipo "*" -left-> "1" Estacion : se guarda en
+@enduml

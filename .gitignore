@@ -20,3 +20,6 @@ tools/plantuml.jar
 
 # Los libros de la bibliografía, para leerlos en esta computadora
 /libros/
+
+# Los archivos como llegaron: tienen nombres. Lo que se publica está en material/, con los nombres tapados
+/Parciales/

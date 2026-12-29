@@ -1,0 +1,47 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+actor "Empleado\ndel sector" as A
+participant ":UIAlmacenarProducto" as UI
+participant ":CTRLAlmacenarProducto" as C
+participant ":SectorRepuestos" as S
+participant "LLP(l): Lote" as L
+participant "LI(it): ItemLote" as I
+participant "rep: Repuesto" as R
+create C
+A --> C : create()
+activate C
+create UI
+C --> UI : create()
+ref over C, L : Buscar lotes por almacenar\n(devuelve LLP)
+C -> UI ++ : mostrarLotes(LLP)
+UI -> A : lotes verificados
+A --> UI : lote
+UI -> C : elegirLote(l)
+deactivate UI
+C -> L ++ : getItems()
+return LI
+loop por cada ítem it del lote
+  C -> I ++ : getRepuesto()
+  return rep
+  C -> R ++ : getUbicacion()
+  return ub
+  C -> UI ++ : mostrarProducto(it, rep, ub)
+  UI -> A : producto, cantidad,\nestantería, fila y columna
+  A --> UI : hay lugar: etiquetas y\ncantidad de cada paquete
+  UI -> C : ingresarPaquetes(LC)
+  C -> UI : imprimirEtiquetas(rep, ub, LC)
+  UI -> A : etiquetas
+  A --> UI : quedó guardado
+  UI -> C : confirmarGuardado()
+  deactivate UI
+  ref over C, R : Registrar almacenamiento
+end
+C -> UI ++ : mostrarFin(l)
+UI -> A : lote almacenado
+deactivate UI
+C -> UI : destroy()
+destroy UI
+destroy C
+@enduml

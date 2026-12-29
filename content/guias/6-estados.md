@@ -6,6 +6,7 @@ subtitle: "Siete máquinas de estados, del teléfono a la evaluación de desempe
 
 > [!IMPORTANT] Cómo usarla
 > - En el oral te piden **dibujar una máquina de estados** en el momento. Con estas siete practicás todo lo que puede tener.
+> - En el final de octubre de 2026 la pidieron también **por escrito**, y valió 18 puntos: [Bicicletas](../practico/bicicletas.md).
 > - Hacé primero el **ascensor**: tiene tres estados y las dos ideas que más se preguntan. Después el **teléfono**, que tiene un estado compuesto.
 > - Las resoluciones son **propias**. Del teléfono está también la versión que mostró la cátedra.
 > - La teoría está en [Máquina de estados](../teoria/3.2c-maquina-de-estados-y-actividades.md).

@@ -1,0 +1,35 @@
+@startuml
+!include _estilo.iuml
+skinparam roundCorner 22
+hide empty description
+state "Off" as O
+state "Self Test" as T
+state "Idle" as I
+state "Maintenance" as M
+state "Out of Service" as F
+state "Serving Customer" as S {
+  S : entry / readCard
+  S : exit / ejectCard
+  state "Customer\nAuthentication" as S1
+  state "Selecting\nTransaction" as S2
+  state "Transaction" as S3
+  [*] -right-> S1
+  S1 -right-> S2
+  S2 -right-> S3
+  S3 -right-> [*]
+}
+[*] -right-> O
+O --> T : turn on /\nstartup
+T --> I
+T --> F : failure
+I --> O : turn off /\nshutDown
+I -right-> M : service
+M --> T
+M -right-> F : failure
+F --> M : service
+F --> O : turn off /\nshutDown
+I --> S : cardInserted
+S --> I : cancel
+S --> I
+S --> F : failure
+@enduml

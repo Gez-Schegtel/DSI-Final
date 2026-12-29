@@ -1,5 +1,5 @@
 ---
-title: "Modelo de final: GrowStronger"
+title: "Final de marzo de 2022: GrowStronger"
 corto: "GrowStronger"
 subtitle: "Finales prácticos"
 ---
@@ -9,7 +9,7 @@ subtitle: "Finales prácticos"
 
 ## Enunciado
 
-Original: [enunciado](../../material/examenes/final-growstronger.pdf). De estudiantes: [una resolución](../../material/examenes/final-growstronger.pdf#page=5), [otra con errores](../../material/examenes/final-growstronger.pdf#page=8), para que los encuentres, y [tres más](../../material/examenes/finales-resueltos-en-grupo.pdf).
+Original: [el que se tomó el 3 de marzo de 2022](../../material/examenes/final-2022-03-03-growstronger.pdf), con [una resolución](../../material/examenes/final-2022-03-03-growstronger.pdf#page=2), y [el que circuló como modelo](../../material/examenes/final-growstronger.pdf). Más resoluciones de estudiantes: [una resolución](../../material/examenes/final-growstronger.pdf#page=5), [otra con errores](../../material/examenes/final-growstronger.pdf#page=8), para que los encuentres, y [tres más](../../material/examenes/finales-resueltos-en-grupo.pdf).
 
 La empresa «GrowStronger» dedicada a dar solución a la caída del cabello ha lanzado un nuevo servicio que deberá contar con un sitio web desde donde se podrá contratar la opción que más se ajuste a sus clientes.
 
@@ -39,7 +39,7 @@ El encargado de la empresa también deberá asignar los profesionales para que e
 
 **Ejercicio 2.** Diseñe la interfaz web correspondiente a la contratación del servicio. **(16)**
 
-*Circulan dos copias. En la otra, el ejercicio 1 no detalla puntos y el ejercicio 2 vale 30.*
+*Los puntos son los de la copia que circuló como modelo. En la hoja que se tomó el 3 de marzo de 2022, el ejercicio 1 vale 70 en total, sin detallarlos, y el ejercicio 2 vale 30.*
 
 ## La trampa del enunciado
 
@@ -228,4 +228,4 @@ Su diagrama de casos de uso tenía tres actores: *Cliente* (Dar baja suscripció
 - [ ] Mi página dice cuándo se cobra.
 - [ ] Encontré al menos siete de los errores de la otra resolución.
 
-*Fuentes: «Modelo de Final YAPA», «modelo de final dds» y «Un final», tres copias del mismo modelo, del material que comparten los estudiantes (la resolución con errores es de la última); convenciones de la cátedra (2026); guía de usabilidad de la cátedra (guía 1, 2026); Larman c. 6 (alcance de un caso de uso) y c. 17 (GRASP).*
+*Fuentes: final del 3 de marzo de 2022; «Modelo de Final YAPA», «modelo de final dds» y «Un final», tres copias del mismo modelo, del material que comparten los estudiantes (la resolución con errores es de la última); convenciones de la cátedra (2026); guía de usabilidad de la cátedra (guía 1, 2026); Larman c. 6 (alcance de un caso de uso) y c. 17 (GRASP).*

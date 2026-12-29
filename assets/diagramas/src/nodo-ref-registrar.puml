@@ -1,0 +1,20 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+participant ":CTRLDevolverEquipo" as C
+participant ":NodoCircular" as S
+participant "r: Reserva" as R
+participant "d: Devolucion" as D
+participant "eq: Equipo" as E
+C -> S ++ : registrarDevolucion(r, desc)
+S -> R ++ : devolver(desc)
+create D
+R --> D : create(desc)
+R -> E : dejarPendienteDeRevision()
+note right of R : su estado pasa\na «devuelta»
+R --> S
+deactivate R
+S --> C
+deactivate S
+@enduml

@@ -1,0 +1,80 @@
+@startuml
+!include _estilo.iuml
+class UIPublicarViaje {
+  + create()
+  + pedirTrayecto(LC)
+  + pedirVehiculo(LV)
+  + pedirRestricciones()
+  + mostrarResumen(resumen)
+  + mostrarConfirmacion(vj)
+}
+class CTRLPublicarViaje {
+  + create()
+  + ingresarTrayecto(o, d, fh)
+  + elegirVehiculo(v, vac)
+  + ingresarRestricciones(dr)
+  + confirmar()
+}
+class CTRLSesion {
+  + getPersona()
+}
+class PlataformaViajes {
+  - distanciaMinima: int = 20
+  - vacantesMaximas: int = 5
+  + getCiudades()
+  + verificarTrayecto(o, d, fh)
+  + verificarVacantes(v, vac)
+  + publicarViaje(p, o, d, fh, v, vac, dr)
+}
+class Persona {
+  - dni: int
+  - nombre: string
+  - email: string
+  - contraseña: string
+  - telefono: string
+  - fechaNacimiento: Date
+  - suspendida: boolean
+  + getVehiculos()
+}
+class Vehiculo {
+  - patente: string
+  - modelo: string
+  - asientos: int
+  + getAsientosLibres()
+}
+class Viaje {
+  - numero: int
+  - fechaHoraSalida: DateTime
+  - vacantes: int
+  - admiteMascotas: boolean
+  - admiteMenores: boolean
+  - descripcion: string
+  + create(p, o, d, fh, v, vac, dr)
+}
+class Ciudad {
+  - nombre: string
+  - provincia: string
+  - latitud: decimal
+  - longitud: decimal
+  + distanciaA(otra)
+}
+enum Visibilidad <<enumeration>> {
+  todos
+  contactos directos
+  contactos indirectos
+}
+UIPublicarViaje "1" - "1" CTRLPublicarViaje
+CTRLPublicarViaje "1" -> "1" CTRLSesion
+CTRLPublicarViaje "1" --> "1" PlataformaViajes
+CTRLSesion "1" --> "1" Persona : autenticó a
+PlataformaViajes "1" *--> "*" Persona : registra
+PlataformaViajes "1" *--> "*" Viaje : publica
+PlataformaViajes "1" *--> "*" Ciudad : conoce
+Persona "*" -- "*" Persona : es contacto de
+Persona "1" *--> "*" Vehiculo : ofrece
+Viaje "*" --> "1" Persona : lo conduce
+Viaje "*" --> "1" Vehiculo : se hace en
+Viaje "*" --> "1" Ciudad : sale de
+Viaje "*" --> "1" Ciudad : llega a
+Viaje "*" --> "1" Visibilidad : lo ven
+@enduml

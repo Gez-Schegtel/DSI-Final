@@ -1,0 +1,10 @@
+@startuml
+!include _estilo.iuml
+interface Auditable <<interface>> {
+  RegistrarAuditoria(usuario: Cadena)
+}
+class Usuario
+class Factura
+Auditable <|.. Usuario
+Auditable <|.. Factura
+@enduml

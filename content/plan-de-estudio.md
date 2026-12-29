@@ -49,7 +49,7 @@ Los bloques del **práctico** son distintos: resolvés en papel sin mirar y reci
 | 3 | SOLID y GRASP | [3.3](teoria/3.3-solid-y-grasp.md) |
 | 4 | Patrones, qué son y creacionales | [6.1](teoria/6.1-patrones-de-diseno.md) |
 | 5 | Patrones con dibujo: Composite, State, Observer, Adapter, Facade y Proxy | [6.1](teoria/6.1-patrones-de-diseno.md), [guía 7](guias/7-patrones.md) |
-| 6 | Casos de uso, secuencia y estados | [3.2, parte 2](teoria/3.2b-casos-de-uso-e-interaccion.md) y [parte 3](teoria/3.2c-maquina-de-estados-y-actividades.md), [guía 6](guias/6-estados.md) |
+| 6 | Casos de uso, secuencia y **estados**, que en 2026 salió en el práctico | [3.2, parte 2](teoria/3.2b-casos-de-uso-e-interaccion.md) y [parte 3](teoria/3.2c-maquina-de-estados-y-actividades.md), [guía 6](guias/6-estados.md) |
 | 7 | **Práctico, primera parte**: casos de uso y descripción | [Guía](practico/guia.md), los dos ejemplos de la cátedra ([el corto](guias/agregar-analisis.md) y [el largo](guias/evaluar-docente.md)), [Glam Eventos](practico/glam-eventos.md) |
 | 8 | **Práctico, segunda parte**: CRC, clases, secuencia y página | [Glam Eventos](practico/glam-eventos.md) |
 | 9 | Proceso Unificado | [5.1](teoria/5.1-proceso-unificado.md) |
@@ -59,14 +59,14 @@ Los bloques del **práctico** son distintos: resolvés en papel sin mirar y reci
 | 13 | UX, agilidad y metodologías | [2.3](teoria/2.3-web-y-ux.md), [5.2](teoria/5.2-agilidad-y-xp.md), [1.1](teoria/1.1-metodologias.md), [guía de estudio](guias/procesos-y-metodologias.md) |
 | 14 | Calidad, seguridad y despliegue | [7](teoria/7-calidad-y-seguridad.md), [3.2, parte 4](teoria/3.2d-diseno-despliegue-y-paquetes.md), [guía de despliegue](guias/despliegue-y-gestion.md) |
 | 15 | **Relaciones y simulacro oral** | [Relaciones](relaciones.md) |
-| 16 | **Simulacro completo**: un final con reloj y un examen de teoría | [Agropecuario+](practico/agropecuario.md) |
+| 16 | **Simulacro completo**: el final más nuevo, con reloj, y un examen de teoría | [Bicicletas](practico/bicicletas.md) |
 
 ## La segunda vuelta
 
 Cuando termines los bloques, lo que más rinde es **resolver exámenes**. Este orden va de lo más parecido a lo que toman hoy a lo más viejo:
 
-1. **Finales:** [New Education](practico/new-education.md), [Beautiful](practico/beautiful.md), [Sonrisa Feliz](practico/sonrisa-feliz.md) y [Meteoritos](practico/meteoritos.md).
-2. **Parciales:** el [segundo de 2023](practico/compras-2p.md), que es el más nuevo; el [segundo de 2021](practico/musculo-2p.md), el único con la clave de la cátedra; y el [segundo de 2020](practico/off-side-2p.md), con dos temas y correcciones reales.
+1. **Finales:** [Repuestos de motos](practico/repuestos-de-motos.md), de 2023, que trae informe con Warnier; [New Education](practico/new-education.md), [Agropecuario+](practico/agropecuario.md) y [Viajes compartidos](practico/viajes-compartidos.md), de 2022; y después [Beautiful](practico/beautiful.md), [Sonrisa Feliz](practico/sonrisa-feliz.md) y [Meteoritos](practico/meteoritos.md), que tiene ciclo de vida.
+2. **Parciales:** la [parte práctica de 2026](practico/nodocircular.md), que es la más nueva y pide pseudocódigo y un patrón; el [segundo de 2023](practico/compras-2p.md), con máquina de estados; el [segundo de 2021](practico/musculo-2p.md), el único con la clave de la cátedra; y el [segundo de 2020](practico/off-side-2p.md), con dos temas y correcciones reales.
 3. **Teoría:** los que te falten en [Exámenes](#examenes), del más nuevo al más viejo.
 4. **Casos largos:** [Las Leonas del Sur](practico/leonas-del-sur.md), [BiblioUTN](practico/biblioutn.md) y *Sacar turno*, que la cátedra señaló como escenario de final ([descripción](guias/4-casos-de-uso.md#ejercicio-3-sacar-turno) y [realización](guias/5-realizacion.md#ejercicio-2-sacar-turno)).
 5. **Un tema que no te sale:** su guía. Son ejercicios cortos, de un diagrama por vez: [pantallas e informes](guias/1-entradas-y-salidas.md), [clases](guias/2-clases.md), [secuencias](guias/3-secuencias.md), [casos de uso](guias/4-casos-de-uso.md), [realización](guias/5-realizacion.md), [estados](guias/6-estados.md) y [patrones](guias/7-patrones.md).

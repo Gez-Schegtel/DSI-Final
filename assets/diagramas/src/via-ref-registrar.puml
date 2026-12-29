@@ -1,0 +1,14 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+participant ":CTRLPublicarViaje" as C
+participant ":PlataformaViajes" as S
+participant "vj: Viaje" as VJ
+participant "LVj(*): Viaje" as L
+C -> S ++ : publicarViaje(p, o, d, fh, v, vac, dr)
+create VJ
+S --> VJ : create(p, o, d, fh, v, vac, dr)
+S -> L : add(vj)
+return vj
+@enduml

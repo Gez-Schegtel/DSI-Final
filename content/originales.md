@@ -47,9 +47,13 @@ Es un pizarrón que armó un grupo de estudiantes en 2024 y 2025, con fotos de l
 
 | Final | Qué trae el PDF | Resuelto acá |
 |:---|:---|:---|
+| [Bicicletas](../material/examenes/final-2026-10-20.pdf) (20 de octubre de 2026) | El enunciado, escrito de memoria por alguien que lo rindió | [Bicicletas](practico/bicicletas.md) |
+| [Repuestos de motos](../material/examenes/final-2023-04-04-repuestos.pdf) (4 de abril de 2023) | Enunciado y una entrega **con las correcciones**, de 40 puntos | [Repuestos de motos](practico/repuestos-de-motos.md) |
 | [Agropecuario+](../material/examenes/final-agropecuario.pdf) (agosto de 2022) | Enunciado y una resolución | [Agropecuario](practico/agropecuario.md) |
-| [Glam Eventos](../material/examenes/final-glam-eventos.pdf) (noviembre de 2021) | Enunciado y una entrega, sin corregir y **con las correcciones** | [Glam Eventos](practico/glam-eventos.md) |
-| [GrowStronger](../material/examenes/final-growstronger.pdf) (modelo) | Enunciado y dos resoluciones | [GrowStronger](practico/growstronger.md) |
+| [GrowStronger](../material/examenes/final-2022-03-03-growstronger.pdf) (3 de marzo de 2022) | La hoja que se tomó y una resolución | [GrowStronger](practico/growstronger.md) |
+| [Viajes compartidos](../material/examenes/final-2022-02-15-viajes.pdf) (15 de febrero de 2022) | Enunciado | [Viajes compartidos](practico/viajes-compartidos.md) |
+| [Glam Eventos](../material/examenes/final-glam-eventos.pdf) (9 de noviembre de 2021) | Enunciado y una entrega, sin corregir y **con las correcciones** | [Glam Eventos](practico/glam-eventos.md) |
+| [GrowStronger](../material/examenes/final-growstronger.pdf) (como circuló de modelo) | Enunciado y dos resoluciones | [GrowStronger](practico/growstronger.md) |
 | [Beautiful](../material/examenes/final-beautiful.pdf) | Enunciado | [Beautiful](practico/beautiful.md) |
 | [Sonrisa Feliz](../material/examenes/final-sonrisa-feliz.pdf) | Enunciado y una resolución | [Sonrisa Feliz](practico/sonrisa-feliz.md) |
 | [Parques Nacionales](../material/examenes/final-parques-nacionales.pdf) (2014) | Enunciado y dos resoluciones, una comentada | [Parques Nacionales](practico/parques-nacionales.md) |
@@ -62,6 +66,7 @@ El de [New Education](practico/new-education.md) solo existe como reconstrucció
 
 | Parcial | Qué trae el PDF | Resuelto acá |
 |:---|:---|:---|
+| [Tercera instancia de 2026](../material/examenes/ie3-2026-nodocircular.pdf) | Enunciado, en dos fotos | [NodoCircular](practico/nodocircular.md) |
 | [Segundo de 2023](../material/examenes/2p-2023-compras.pdf) | Enunciado y una resolución | [Solicitudes de compra](practico/compras-2p.md) |
 | [Primero de 2023](../material/examenes/1p-2023-atp.pdf) | Enunciado y una resolución | [ATP](practico/atp.md) |
 | [Primero de 2022](../material/examenes/1p-2022-feedtheworld.pdf) | Enunciado y dos resoluciones | [FeedTheWorld](practico/feedtheworld.md) |
@@ -77,6 +82,10 @@ El de [New Education](practico/new-education.md) solo existe como reconstrucció
 
 | Examen | Qué trae el PDF |
 |:---|:---|
+| [Primer parcial de 2025](../material/examenes/teoria-1p-2025.pdf) | Las veinte preguntas, con la clave de Moodle. De las tres últimas quedó solo la respuesta |
+| [Cuestionarios de clase de 2025](../material/examenes/cuestionarios-2025.pdf) | Del 1 al 12, sin el 7, y un simulacro, con la clave de Moodle |
+| [Segundo recuperatorio de 2024](../material/examenes/teoria-2p-2024-recuperatorio-2.pdf) | Las dieciséis preguntas, con la clave de Moodle |
+| [Segundo parcial de 2024](../material/examenes/teoria-2p-2024.pdf) | Las dieciséis preguntas, con la clave de Moodle |
 | [Primer parcial de 2024](../material/examenes/teoria-1p-2024.pdf) | Las capturas de la revisión, con la clave de Moodle |
 | [Primer parcial de 2021](../material/examenes/teoria-1p-2021.pdf) | Las veinte preguntas, con la clave de Moodle |
 | [Segundo parcial de 2021](../material/examenes/teoria-2p-2021.pdf) | Dos intentos, con las veinte preguntas y la clave de Moodle |
@@ -108,6 +117,7 @@ Están para rendir con reloj en [Exámenes de teoría](examenes/teoricos.md).
 | [Estados y patrones](../material/practica/estados-y-patrones.pdf) (8) | La guía de ciclo de vida y tres ejercicios de patrones |
 | [Entradas y salidas](../material/practica/warnier.pdf) (4) | La guía 1, resuelta, y un ejemplo de la cátedra |
 | [Las pantallas de Sysacad](../material/practica/sysacad.pdf) (11) | La consigna de navegación, las pantallas y un diagrama |
+| [Simulador de diagramas del Proceso Unificado](../material/practica/diagramas-del-puds.html) | Para completar en pantalla: 29 diagramas con quién hace cada actividad, qué entra y qué sale. Necesita conexión |
 | [Acoplamiento y cohesión](../material/practica/acoplamiento-y-cohesion.pdf) (32) | Ejercicios explicados y una práctica a mano. Es del programa viejo |
 | Trabajos integradores [de 2015](../material/practica/trabajo-integrador-2015.pdf) (78) y [de 2020](../material/practica/trabajo-integrador-2020.pdf) (85) | Dos completos. El de 2020 trae las dos consignas, las pantallas con su navegación y los casos de uso realizados |
 
@@ -135,4 +145,4 @@ Son resúmenes para el parcial o para el final. **Son anteriores al programa 202
 
 Los apuntes y las guías que escribió la cátedra están en [Material original de la cátedra](material-original.md).
 
-*Fuentes: apuntes de Deni (2026); carpetas que comparten los estudiantes de la materia, de 2002 a 2024.*
+*Fuentes: apuntes de Deni (2026); carpetas que comparten los estudiantes de la materia, de 2002 a 2026.*

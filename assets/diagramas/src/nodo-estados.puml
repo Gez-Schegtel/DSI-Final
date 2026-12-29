@@ -1,0 +1,27 @@
+@startuml
+!include _estilo.iuml
+skinparam roundCorner 22
+hide empty description
+state "Confirmada" as C
+C : solicitar retiro / generar autorización de apertura
+state "Cancelada" as X
+state "Expirada" as E
+state "En uso" as U
+state "Vencida" as V
+state "Devuelta" as D
+state "Cerrada" as F
+state "Cerrada con incidencia" as I
+[*] -> C : reservar\n[miembro habilitado\ny sin superposición]
+C --> X : cancelar
+C --> U : equipo retirado\n(lo avisa el casillero)
+C --> E : after(2 horas desde\nel inicio del período)\n/ liberar el equipo
+U --> V : when(fin del período)
+U --> D : equipo depositado\n/ equipo pendiente\nde revisión
+V --> D : equipo depositado\n/ equipo pendiente\nde revisión
+D --> F : registrar revisión\n[en condiciones]\n/ equipo apto
+D --> I : registrar revisión\n[presenta una falla]\n/ equipo a mantenimiento
+X --> [*]
+E --> [*]
+F --> [*]
+I --> [*]
+@enduml

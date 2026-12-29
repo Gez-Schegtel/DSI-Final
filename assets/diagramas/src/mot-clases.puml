@@ -1,0 +1,67 @@
+@startuml
+!include _estilo.iuml
+class UIAlmacenarProducto {
+  + create()
+  + mostrarLotes(LLP)
+  + mostrarProducto(it, rep, ub)
+  + imprimirEtiquetas(rep, ub, LC)
+  + mostrarFin(l)
+}
+class CTRLAlmacenarProducto {
+  + create()
+  + elegirLote(l)
+  + ingresarPaquetes(LC)
+  + confirmarGuardado()
+}
+class SectorRepuestos {
+  - nombre: string
+  + getLotesPorAlmacenar()
+  + almacenar(it, ub, LC)
+}
+class Proveedor {
+  - cuit: string
+  - razonSocial: string
+}
+class Lote {
+  - numero: int
+  - fechaRecepcion: Date
+  - verificado: boolean
+  + faltaAlmacenar()
+  + getItems()
+}
+class ItemLote {
+  - cantidad: int
+  + getRepuesto()
+  + estaAlmacenado()
+  + almacenar(ub, LC)
+}
+class Paquete {
+  - cantidad: int
+  + create(c, ub)
+}
+class Repuesto {
+  - numeroPieza: string
+  - descripcion: string
+  - precioVenta: decimal
+  - stock: int
+  + getUbicacion()
+  + sumarStock(cantidad)
+}
+class Ubicacion {
+  - estanteria: string
+  - fila: int
+  - columna: int
+}
+UIAlmacenarProducto "1" - "1" CTRLAlmacenarProducto
+CTRLAlmacenarProducto "1" -> "1" SectorRepuestos
+SectorRepuestos "1" *--> "*" Lote : recibe
+SectorRepuestos "1" *--> "*" Repuesto : vende
+SectorRepuestos "1" *--> "*" Ubicacion : dispone de
+SectorRepuestos "1" *--> "*" Proveedor : le compra a
+Lote "*" --> "1" Proveedor : lo envía
+Lote "1" *--> "1..*" ItemLote : contiene
+ItemLote "*" --> "1" Repuesto : trae
+ItemLote "1" *--> "*" Paquete : se reparte en
+Repuesto "*" --> "1" Ubicacion : va en
+Paquete "*" --> "1" Ubicacion : quedó en
+@enduml

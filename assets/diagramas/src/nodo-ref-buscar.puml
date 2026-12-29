@@ -1,0 +1,20 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+participant ":CTRLDevolverEquipo" as C
+participant "m: Miembro" as M
+participant "LR(r): Reserva" as R
+participant "LPV(*): Reserva" as L
+C -> M ++ : getPrestamosVigentes()
+create L
+M --> L : create()
+loop por cada reserva r del miembro
+  M -> R ++ : estaVigente()
+  return v
+  opt v
+    M -> L : add(r)
+  end
+end
+return LPV
+@enduml

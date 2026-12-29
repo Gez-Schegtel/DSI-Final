@@ -55,7 +55,7 @@ subtitle: "Lo que más se pregunta en el oral"
 
 ### PUDS y el examen práctico
 
-> «En el práctico hago una **iteración en chico**. El diagrama y la descripción son **requisitos**. Las tarjetas CRC son **análisis**. El diagrama de clases y el de secuencia son la **realización del caso de uso en el diseño**. Todo sale del caso de uso: eso es estar **dirigido por casos de uso**.»
+> «En el práctico hago una **iteración en chico**. El diagrama y la descripción son **requisitos**. Las tarjetas CRC son **análisis**. El diagrama de clases y el de secuencia son la **realización del caso de uso en el diseño**, y la máquina de estados detalla **una** de esas clases. Todo sale del caso de uso: eso es estar **dirigido por casos de uso**.»
 
 *Seguí en: [PUDS y el examen práctico](teoria/5.1-proceso-unificado.md).*
 

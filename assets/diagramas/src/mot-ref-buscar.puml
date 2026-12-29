@@ -1,0 +1,20 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+participant ":CTRLAlmacenarProducto" as C
+participant ":SectorRepuestos" as S
+participant "LL(l): Lote" as L
+participant "LLP(*): Lote" as P
+C -> S ++ : getLotesPorAlmacenar()
+create P
+S --> P : create()
+loop por cada lote l
+  S -> L ++ : faltaAlmacenar()
+  return f
+  opt f
+    S -> P : add(l)
+  end
+end
+return LLP
+@enduml

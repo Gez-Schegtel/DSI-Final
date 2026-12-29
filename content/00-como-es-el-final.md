@@ -4,33 +4,39 @@ subtitle: "Diseño de Sistemas de Información, UTN FRRe"
 ---
 
 > [!IMPORTANT] En cinco líneas
-> - Son **dos partes**: un **práctico** en Moodle y un **teórico oral** con Germán Gaona.
-> - El práctico siempre tuvo la misma forma: un escenario, **un** caso de uso llevado hasta el diseño y **una** pantalla.
+> - Son **dos partes**: un **práctico** escrito y un **teórico oral** con Germán Gaona.
+> - En el práctico te dan un escenario y llevás **un** caso de uso hasta el diseño. El último, de **octubre de 2026**, pidió además una **máquina de estados** en lugar de la página web.
 > - En el oral hay que **hablar**, **dibujar** y **relacionar** temas de unidades distintas.
 > - Lo que más se repite: **patrones**, **PUDS**, **máquina de estados**, **usabilidad**, **GRASP** y la **realización de un caso de uso**.
 > - Leer no alcanza: practicá **en voz alta** y con **lápiz y papel**.
 
 ## El práctico
 
-Se resuelve en Moodle y se sube **un PDF**. Hay **nueve finales** de 2014 a 2022, todos resueltos, y piden casi lo mismo:
+Hay **doce finales** de 2014 a 2026, todos resueltos. El corazón es siempre el mismo: casos de uso, descripción, clases y secuencia de **un** caso de uso. Lo que cambia es el resto y cuánto vale:
 
-| Qué piden | Puntos |
-|:---|:---|
-| Diagrama de casos de uso | 10 a 12 |
-| Descripción de un caso de uso, con al menos dos alternativos | 14 |
-| Tres tarjetas CRC, sin el CTRL ni la interfaz | 12 |
-| Diagrama de clases con atributos y operaciones | 20 |
-| Diagrama de secuencia del camino estándar | 28 a 30 |
-| Diseño de una pantalla, una página o un informe | 12 a 16 |
+| Qué piden | Octubre de 2026 | 2021 y 2022 | Abril de 2023 |
+|:---|:---:|:---:|:---:|
+| Diagrama de casos de uso | 16 | 10 a 12 | 15 |
+| Descripción de un caso de uso | 12, solo el camino estándar | 14, con dos alternativos | 15, con dos alternativos |
+| Tarjetas CRC, sin el CTRL ni la interfaz | 12, las que intervienen | 12, tres | No pidieron |
+| Diagrama de clases con atributos y operaciones | 24 | 20 | 25 |
+| Diagrama de secuencia del camino estándar | 18 | 28 a 30 | 30 |
+| **Máquina de estados** | **18** | No pidieron | No pidieron |
+| Una página web, una pantalla o un informe | No pidieron | 12 a 16 | 15, con Warnier |
 
-Los de 2014 cambian el último punto: escribir un **Singleton** o analizar la complejidad de una interfaz.
+La [parte práctica de 2026](practico/nodocircular.md), que se tomó un día después, tampoco pidió pantallas: dio la descripción ya escrita y pidió **pseudocódigo** y un **patrón** justificado.
+
+> [!TIP] Qué conviene preparar
+> Primero lo que está en **todos**: casos de uso, descripción, clases y secuencia. Después, la **máquina de estados**, que salió en el más nuevo y también se pregunta en el oral. La página web y el informe se tomaron en casi todos los anteriores, así que hacé al menos uno de cada uno.
+
+Los de 2014 traen otro último punto: escribir un **Singleton** o analizar la complejidad de una interfaz. El archivo se entregaba en Moodle, en **un PDF**; el de abril de 2023 fue en papel.
 
 Por dónde seguir:
 
 1. La [guía del práctico](practico/guia.md), con el método paso por paso.
-2. [Glam Eventos](practico/glam-eventos.md) y [GrowStronger](practico/growstronger.md), en papel y **antes** de mirar la solución.
+2. [Glam Eventos](practico/glam-eventos.md), [GrowStronger](practico/growstronger.md) y [Bicicletas](practico/bicicletas.md), que es el más nuevo. En papel y **antes** de mirar la solución.
 3. [Por qué bajaron puntos](examenes/que-descuentan.md): las correcciones reales de la cátedra.
-4. Los demás finales y los **once parciales** con la misma estructura, en [Exámenes](#examenes).
+4. Los demás finales y los **doce parciales** con la misma estructura, en [Exámenes](#examenes).
 
 ## El oral
 
@@ -105,4 +111,4 @@ No está en ninguna de las fuentes. Preguntalo en la cátedra:
 - **Cuánto dura** el práctico y qué **herramientas** o materiales permiten. Para tener una idea: el parcial práctico de 2021, que era parecido, se hacía a mano y duraba **dos horas**.
 - Si hay que **aprobar** el práctico para pasar al oral, y con cuánto. En la escala de 2023, el **6** (de 60 a 69 puntos) es «Aprobado».
 
-*Fuentes: [presentación de los apuntes de Deni](../material/deni/presentacion.pdf), que aprobó este final en el verano de 2026, p. 1-3; modelos de final y «Preguntero de teoría» (Bonus tracks); programa 2026.*
+*Fuentes: [presentación de los apuntes de Deni](../material/deni/presentacion.pdf), que aprobó este final en el verano de 2026, p. 1-3; finales prácticos de 2014 a 2026 y «Preguntero de teoría» (Bonus tracks); programa 2026.*

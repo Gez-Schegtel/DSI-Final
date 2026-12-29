@@ -1,0 +1,21 @@
+@startuml
+!include _estilo.iuml
+skinparam roundCorner 22
+hide empty description
+state "Disponible" as D
+D : entry / sumarlo a la disponibilidad de la estación
+D : exit / restarlo de la disponibilidad de la estación
+state "Reservado" as R
+state "Retirado" as V
+V : iniciar viaje / registrar la hora de salida
+state "En mantenimiento" as M
+M : entry / avisar a los técnicos
+M : registrar tarea / guardarla en su historial
+[*] --> D : dar de alta\n/ asignarlo a una estación
+D --> R : reservar\n[usuario habilitado, sin reservas\npendientes ni vehículos activos]\n/ registrar la reserva
+R --> D : after(10 minutos)\n/ vencer la reserva
+R --> V : retirar\n[reserva vigente\ny del mismo usuario]\n/ registrar el retiro
+V --> D : finalizar viaje\n[en buenas condiciones]\n/ asignarlo a la estación\nde devolución
+V --> M : reportar problema\n/ dejarlo fuera de servicio
+M --> D : habilitar\n[en condiciones de uso]
+@enduml

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="868" height="227" viewBox="-14.0 -13.0 868.0 227.0" font-family="'Liberation Sans', Arial, Helvetica, sans-serif" role="img"><title>Tres diagramas: Conjunto compone a Elemento, Conjunto compone a Pieza y Conjunto agrega a Elemento</title><rect x="-14.0" y="-13.0" width="868.0" height="227.0" fill="#ffffff"/><rect x="70.0" y="30.0" width="100.0" height="50.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="120.0" y="48.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold" font-style="italic">Elemento</text>
+<path d="M70.0 56.0 L170.0 56.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M70.0 68.0 L170.0 68.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<rect x="0.0" y="150.0" width="90.0" height="50.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="45.0" y="168.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Pieza</text>
+<path d="M0.0 176.0 L90.0 176.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M0.0 188.0 L90.0 188.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<rect x="150.0" y="150.0" width="90.0" height="50.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="195.0" y="168.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Conjunto</text>
+<path d="M150.0 176.0 L240.0 176.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M150.0 188.0 L240.0 188.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M45.0 150.0 L86.3 92.2" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="95.0,80.0 79.4,87.3 93.2,97.1" fill="#ffffff" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M177.0 150.0 L151.2 93.6" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="145.0,80.0 143.5,97.2 159.0,90.1" fill="#ffffff" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M170.0 55.0 L224.0 55.0 L224.0 132.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="224.0,150.0 229.5,141.0 224.0,132.0 218.5,141.0" fill="#1f2933" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="120.0" y="14.0" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Diagrama 1</text>
+<rect x="370.0" y="30.0" width="100.0" height="50.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="420.0" y="48.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold" font-style="italic">Elemento</text>
+<path d="M370.0 56.0 L470.0 56.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M370.0 68.0 L470.0 68.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<rect x="300.0" y="150.0" width="90.0" height="50.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="345.0" y="168.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Pieza</text>
+<path d="M300.0 176.0 L390.0 176.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M300.0 188.0 L390.0 188.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<rect x="450.0" y="150.0" width="90.0" height="50.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="495.0" y="168.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Conjunto</text>
+<path d="M450.0 176.0 L540.0 176.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M450.0 188.0 L540.0 188.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M345.0 150.0 L386.3 92.2" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="395.0,80.0 379.4,87.3 393.2,97.1" fill="#ffffff" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M477.0 150.0 L451.2 93.6" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="445.0,80.0 443.5,97.2 459.0,90.1" fill="#ffffff" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M390.0 175.0 L432.0 175.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="450.0,175.0 441.0,169.5 432.0,175.0 441.0,180.5" fill="#1f2933" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="420.0" y="14.0" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Diagrama 2</text>
+<rect x="670.0" y="30.0" width="100.0" height="50.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="720.0" y="48.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold" font-style="italic">Elemento</text>
+<path d="M670.0 56.0 L770.0 56.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M670.0 68.0 L770.0 68.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<rect x="600.0" y="150.0" width="90.0" height="50.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="645.0" y="168.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Pieza</text>
+<path d="M600.0 176.0 L690.0 176.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M600.0 188.0 L690.0 188.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<rect x="750.0" y="150.0" width="90.0" height="50.0" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3"/>
+<text x="795.0" y="168.0" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Conjunto</text>
+<path d="M750.0 176.0 L840.0 176.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M750.0 188.0 L840.0 188.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M645.0 150.0 L686.3 92.2" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="695.0,80.0 679.4,87.3 693.2,97.1" fill="#ffffff" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M777.0 150.0 L751.2 93.6" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="745.0,80.0 743.5,97.2 759.0,90.1" fill="#ffffff" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M770.0 55.0 L824.0 55.0 L824.0 132.0" fill="none" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="824.0,150.0 829.5,141.0 824.0,132.0 818.5,141.0" fill="#ffffff" stroke="#1f2933" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="720.0" y="14.0" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Diagrama 3</text></svg>

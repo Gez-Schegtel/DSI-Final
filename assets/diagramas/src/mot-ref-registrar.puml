@@ -1,0 +1,23 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+participant ":CTRLAlmacenarProducto" as C
+participant ":SectorRepuestos" as S
+participant "it: ItemLote" as I
+participant "pq: Paquete" as P
+participant "LPq(*): Paquete" as L
+participant "rep: Repuesto" as R
+C -> S ++ : almacenar(it, ub, LC)
+S -> I ++ : almacenar(ub, LC)
+loop por cada cantidad c en LC
+  create P
+  I --> P : create(c, ub)
+  I -> L : add(pq)
+end
+I -> R : sumarStock(cantidad)
+I --> S
+deactivate I
+S --> C
+deactivate S
+@enduml

@@ -1,7 +1,7 @@
 ---
 title: "Exámenes de teoría"
 corto: "Cuestionarios"
-subtitle: "Diecinueve, de 2015 a 2026: cómo puntúan, qué se repite y qué claves están mal"
+subtitle: "Veintitrés, de 2015 a 2026: cómo puntúan, qué se repite y qué claves están mal"
 ---
 
 > [!IMPORTANT] Antes de rendir uno
@@ -43,13 +43,17 @@ Hubo dos excepciones en 2026: una pregunta descontó el 40 % y otra no descontó
 > - **Si no sabés nada**, marcá una igual: en blanco y mal valen lo mismo, cero.
 > - **Si ya marcaste una segura**, agregá otra solo si estás bastante más seguro que no. Con dos correctas, ganás media pregunta o perdés media. Con tres o cuatro, ganás menos de lo que podés perder.
 
-## Los diecinueve
+## Los veintitrés
 
 | Examen | Cuándo | Preguntas | De quién es la clave |
 |:---|:---|:---|:---|
 | [Simulación 5](#examen-s5-2026) | 2026 | 18 | Cátedra |
 | [Simulación 1](#examen-s1-2026) | 2026 | 20 | Cátedra |
 | [Cuestionarios de clase](#examen-c-2026) | 2026 | 60 | Cátedra |
+| [Primer parcial](#examen-t1-2025) | 2025 | 20 | Cátedra |
+| [Cuestionarios de clase](#examen-c-2025) | 2025 | 34 | Cátedra |
+| [Segundo recuperatorio](#examen-r2-2024) | 2024 | 16 | Cátedra |
+| [Segundo parcial](#examen-t2-2024) | 2024 | 16 | Cátedra |
 | [Primer parcial](#examen-t1-2024) | 19 de junio de 2024 | 18 | Cátedra |
 | [Cuestionarios de clase](#examen-c-2024) | 2024 | 42 | Cátedra |
 | [Recuperatorio del primer parcial](#examen-r1-2023) | 2023 | 18 | Cátedra |
@@ -71,9 +75,9 @@ Hubo dos excepciones en 2026: una pregunta descontó el 40 % y otra no descontó
 - **Estudiantes:** la hoja ya venía contestada por alguien que estudiaba. Cada respuesta se revisó contra la bibliografía.
 - **Propia:** no había ninguna respuesta. Se contestó con la bibliografía, y la fuente está en cada pregunta.
 
-**Los originales**, para verlos como se tomaron: [primer parcial 2024](../../material/examenes/teoria-1p-2024.pdf), [primero](../../material/examenes/teoria-1p-2021.pdf) y [segundo de 2021](../../material/examenes/teoria-2p-2021.pdf), [segundo de 2020](../../material/examenes/teoria-2p-2020.pdf) y los [modelos viejos](../../material/examenes/teoria-modelos-viejos.pdf), que son los que no tienen fecha.
+**Los originales**, para verlos como se tomaron: [primer parcial](../../material/examenes/teoria-1p-2025.pdf) y [cuestionarios de 2025](../../material/examenes/cuestionarios-2025.pdf), [primer parcial](../../material/examenes/teoria-1p-2024.pdf), [segundo](../../material/examenes/teoria-2p-2024.pdf) y [segundo recuperatorio de 2024](../../material/examenes/teoria-2p-2024-recuperatorio-2.pdf), [primero](../../material/examenes/teoria-1p-2021.pdf) y [segundo de 2021](../../material/examenes/teoria-2p-2021.pdf), [segundo de 2020](../../material/examenes/teoria-2p-2020.pdf) y los [modelos viejos](../../material/examenes/teoria-modelos-viejos.pdf), que son los que no tienen fecha.
 
-**Los parciales que se tomaron en 2026 no están**: de la copia del Moodle solo quedó la portada. Las dos simulaciones son de la cátedra y tienen el mismo formato. Si tenés alguno, [así se suma](../sobre-este-sitio.md#los-que-faltan).
+**Los parciales de teoría que se tomaron en 2026 no están**: de la copia del Moodle solo quedó la portada. Las dos simulaciones son de la cátedra y tienen el mismo formato. Los de 2024 y 2025 son lo más cercano que se tomó de verdad. Si tenés alguno, [así se suma](../sobre-este-sitio.md#los-que-faltan).
 
 Los exámenes viejos traen preguntas de **diseño estructurado** y de **bases de datos**, que ya no son del programa. Están todas, marcadas como «Fuera del programa», y podés rendir cada examen sin ellas. La teoría que les falta está en [diseño estructurado](diseno-estructurado.md).
 
@@ -106,6 +110,9 @@ Todo esto apareció en **dos o más** exámenes. En la pestaña [Exámenes](#exa
 | Qué es un **patrón de diseño**, según GoF | «Descripciones de objetos y clases que se comunican, adaptadas para resolver un problema de diseño general en un contexto particular» |
 | Creacionales con ámbito de **objeto** | Abstract Factory, Builder, Prototype y Singleton. Factory Method es de **clase** |
 | Qué categoría es **Observer** | De comportamiento, de objeto |
+| Cuándo conviene **Observer** | Cuando varios tienen que enterarse de que algo cambió: notificaciones, pantallas de un juego |
+| Cuáles son **estructurales de objeto** | Adapter, Bridge, Composite, Decorator, Facade, Flyweight y Proxy. Adapter tiene además versión de clase |
+| Cuáles son **de comportamiento y de clase** | Solo dos: Template Method e Interpreter |
 
 ### Proceso Unificado
 
@@ -117,6 +124,9 @@ Todo esto apareció en **dos o más** exámenes. En la pestaña [Exámenes](#exa
 | Qué hace el **analista de sistemas** | Define el límite del sistema y encuentra actores y casos de uso. No los detalla |
 | Qué artefacto **no** es de requisitos | La clase de análisis |
 | Cómo es una **clase de diseño** | Con atributos en el lenguaje de programación y relaciones que se corresponden con el código |
+| Completar el **flujo de trabajo** de Requisitos o de Diseño | Quién hace cada actividad: está en [la tabla de las 24](../teoria/5.1-proceso-unificado.md#las-24-actividades-quien-que-entra-y-que-sale) |
+| Cómo es el **ciclo de vida** | Se repite en ciclos. Cada ciclo tiene cuatro fases y termina en una versión |
+| De qué responde el **ingeniero de componentes** | De las clases de diseño y del código de sus componentes |
 
 ### Arquitectura, interfaces y agilidad
 
@@ -124,6 +134,8 @@ Todo esto apareció en **dos o más** exámenes. En la pestaña [Exámenes](#exa
 |:---|:---|
 | Qué es correcto sobre la **arquitectura** | Es una abstracción, y los requisitos funcionales **no** la definen |
 | Una de las **estructuras** de Bass | Los módulos. Las otras son componentes y conectores, y asignación |
+| Qué pregunta contesta cada **estructura** | Módulos: quién usa o hereda a quién. Componentes y conectores: qué se ejecuta, qué se replica y qué va en paralelo. Asignación: en qué procesador, en qué archivo o quién lo hace |
+| Qué valora el **Manifiesto Ágil** | Colaborar con el cliente antes que negociar contratos, y entregar software que funciona seguido, desde un par de semanas |
 | Qué dan las **capas** | Modificabilidad. Se cambia una entera si no cambia su interfaz |
 | Qué **no** evita los sesgos en una salida | Limitar la personalización |
 | Qué es un enfoque orientado a la **aplicación** | Primero la **acción** y después el objeto |
@@ -146,8 +158,11 @@ En las hojas que circulan hay respuestas mal marcadas, y algunas se contradicen 
 | Cuál es verdadera: una clase implementa varias interfaces, una interfaz implementa varias clases, o una clase abstracta no puede implementar interfaces | «Todas» | **Solo la primera** |
 | Una responsabilidad de la tarjeta CRC debe necesariamente ser mapeada a un método | Verdadera en 2015, y se la tomaron como error | **Falso**: puede necesitar varios, o la ayuda de otros objetos |
 | UML se caracteriza por ser un proceso iterativo e incremental | En 2015 la letra está sobrescrita: parece verdadera, con tilde | **Falso**. Ese es el Proceso Unificado. UML es un lenguaje |
+| En un `«extend»`, la flecha apunta al caso que se ejecuta **solo a veces** | Verdadera en la clave del primer parcial de 2025 | Es **al revés**: sale del que extiende y apunta al **base**, que se ejecuta siempre. Si te toman esa misma pregunta, contestá *Extend*: es la única opción que habla de condiciones |
 | Los flujos aferentes son un subconjunto de los elementos aferentes | Verdadera en 2002, falsa en 2008 | **Falso**, según el apunte. Ya no es del programa |
+
+En el segundo recuperatorio de 2024 aparece un patrón «Lightweight». El nombre del libro es **Flyweight**, y es estructural de objeto. La clave no lo dio por bueno: si lo ves escrito «Lightweight», no lo marques.
 
 Hay una más, y es de una clave **oficial**: en 2024 dieron por verdadero que las pruebas de caja blanca se derivan de los casos de uso. Está explicada en [Discrepancias](../discrepancias.md#de-donde-salen-las-pruebas-de-caja-blanca).
 
-*Fuentes: cuestionarios y simulaciones de 2026; cuestionarios y primer parcial de 2024; parciales de 2015 a 2023; modelos sin fecha del Drive de estudiantes.*
+*Fuentes: cuestionarios y simulaciones de 2026; cuestionarios y primer parcial de 2025; cuestionarios, parciales y segundo recuperatorio de 2024; parciales de 2015 a 2023; modelos sin fecha del Drive de estudiantes.*

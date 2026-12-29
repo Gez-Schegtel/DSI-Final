@@ -11,17 +11,21 @@
 # tools/construir.py controla que no sobre ni falte ninguno, de los dos lados.
 
 finales:
+  - {pagina: practico-bicicletas, nombre: "Bicicletas", cuando: 20 de octubre de 2026, pide: "Realizar «Reservar vehículo» y modelar los estados. Es el más nuevo, con el formato que cambió"}
+  - {pagina: practico-repuestos-de-motos, nombre: "Repuestos de motos", cuando: 4 de abril de 2023, pide: "Realizar «Almacenar producto» y un informe con diagrama de Warnier. Con correcciones reales"}
   - {pagina: practico-new-education, nombre: "New Education", cuando: Diciembre de 2022, pide: "Realizar «Agregar un nuevo paisaje de aprendizaje» y diseñar las pantallas"}
   - {pagina: practico-agropecuario, nombre: "Agropecuario+", cuando: Agosto de 2022, pide: "Realizar «Contratar empresa de traslado» y diseñar las pantallas"}
-  - {pagina: practico-glam-eventos, nombre: "Glam Eventos", cuando: Noviembre de 2021, pide: "Realizar «Solicitar cita» y diseñar la página de seguimiento. Con correcciones reales"}
+  - {pagina: practico-growstronger, nombre: "GrowStronger", cuando: 3 de marzo de 2022, pide: "Realizar «Contratar servicio» y diseñar la página para contratar"}
+  - {pagina: practico-viajes-compartidos, nombre: "Viajes compartidos", cuando: 15 de febrero de 2022, pide: "Realizar «Publicar viaje» y diseñar la página para publicarlo"}
+  - {pagina: practico-glam-eventos, nombre: "Glam Eventos", cuando: 9 de noviembre de 2021, pide: "Realizar «Solicitar cita» y diseñar la página de seguimiento. Con correcciones reales"}
   - {pagina: practico-beautiful, nombre: "Beautiful", cuando: "2021, probable", pide: "Realizar «Reservar servicio» y diseñar un informe impreso"}
   - {pagina: practico-sonrisa-feliz, nombre: "Sonrisa Feliz", cuando: "2015", pide: "Realizar «Agregar odontograma inicial» y un informe con diagrama de Warnier"}
   - {pagina: practico-parques-nacionales, nombre: "Parques Nacionales", cuando: "2014", pide: "Realizar «Registrar especie bajo amenaza» y escribir un Singleton"}
   - {pagina: practico-clivixa, nombre: "CLIVIXA", cuando: "2014", pide: "Realizar «Programar pago a proveedor» y analizar la complejidad de una interfaz"}
-  - {pagina: practico-growstronger, nombre: "GrowStronger", cuando: Sin fecha, pide: "Realizar «Contratar servicio» y diseñar la página para contratar"}
   - {pagina: practico-meteoritos, nombre: "Meteoritos", cuando: Sin fecha, pide: "Realizar «Reportar meteorito» y modelar su ciclo de vida"}
 
 parciales:
+  - {pagina: practico-nodocircular, nombre: "NodoCircular", cuando: Tercera instancia 2026, pide: "Casos de uso, tarjetas CRC con pseudocódigo, clases, secuencia y un patrón justificado"}
   - {pagina: practico-compras-2p, nombre: "Solicitudes de compra", cuando: Segundo parcial 2023, pide: "La estructura del final sin las pantallas, más el ciclo de vida de una solicitud"}
   - {pagina: practico-atp, nombre: "ATP, Inteligencia Fiscal", cuando: Primer parcial 2023, pide: "Clases, interacción, informe con Warnier y pantallas"}
   - {pagina: practico-feedtheworld, nombre: "FeedTheWorld", cuando: Primer parcial 2022, pide: "Clases, interacción, casos de uso y pantallas para el celular"}
@@ -64,6 +68,31 @@ teoricos:
     clave: oficial
     reloj: false
     nota: Los que se hacían después de cada clase, en el orden de la cursada. Son del tipo de los parciales.
+  - id: t1-2025
+    titulo: Primer parcial 2025
+    corto: primer parcial 2025
+    cuando: "2025"
+    clave: oficial
+    nota: De las tres últimas se conserva la respuesta, pero no la consigna completa. Están reconstruidas y lo dicen.
+  - id: c-2025
+    titulo: Cuestionarios de clase 2025
+    corto: cuestionario de clase (2025)
+    cuando: "2025"
+    clave: oficial
+    reloj: false
+    nota: Son los de la primera mitad del año, hasta el 12. Muchas preguntas se repitieron en 2026.
+  - id: r2-2024
+    titulo: Segundo recuperatorio 2024
+    corto: segundo recuperatorio 2024
+    cuando: "2024"
+    clave: oficial
+    nota: Dieciséis preguntas de todo el año, con figuras de una factura, un flujo de trabajo y un diagrama de estructura.
+  - id: t2-2024
+    titulo: Segundo parcial 2024
+    corto: segundo parcial 2024
+    cuando: "2024"
+    clave: oficial
+    nota: En la 11, la 14 y la 16 la captura corta parte de la clave. Lo que falta se dedujo del puntaje y de la bibliografía.
   - id: t1-2024
     titulo: Primer parcial 2024
     corto: primer parcial 2024

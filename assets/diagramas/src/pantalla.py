@@ -112,10 +112,10 @@ def glam_seguimiento():
     marco(d, w, 668, "glameventos.com.ar/mi-evento")
     cabecera(d, w, "Glam Eventos", ["Mi evento", "Contrato", "Pagos", "Invitaciones"], "Mi evento", "Salir")
     d.texto(20, 108, "Casamiento de Marina y Tomás", 21, negrita=True)
-    d.texto(20, 130, "Sábado 14/03/2027 · Quinta Los Aromos · 150 personas", 13, color=GRIS)
+    d.texto(20, 130, "Sábado 13/03/2027 · Quinta Los Aromos · 150 personas", 13, color=GRIS)
     enlace(d, w - 20, 108, "Ver otro evento", 13, "end")
     etapas(d, 70, 172, w - 140, [("Cita", "02/11"), ("Detalles", "02/11"), ("Contrato", "aceptado 20/11"),
-                                 ("Preparación", "en curso"), ("Evento", "14/03")], 3)
+                                 ("Preparación", "en curso"), ("Evento", "13/03")], 3)
     # lo próximo
     d.rect(20, 240, w - 40, 62, "#eaf1f8", ACENTO, 1.2, 6)
     d.texto(36, 265, "Falta una decisión tuya", 15, negrita=True)
@@ -130,7 +130,7 @@ def glam_seguimiento():
     filas = [("Lunch", "Espera tu respuesta", "Elegir menú, hasta el 10/01"),
              ("Ornamentación", "En preparación", "Propuesta para vos: 20/01"),
              ("DJ", "Confirmado", "Enviar temas (opcional)"),
-             ("Sesión de fotos", "Confirmado", "14/03 a las 17:00")]
+             ("Sesión de fotos", "Confirmado", "13/03 a las 17:00")]
     for i, (a, b, c) in enumerate(filas):
         y = 400 + i * 42
         enlace(d, cols[0], y, a)
@@ -270,7 +270,77 @@ def leonas_pago():
     d.guardar(SAL / "leonas-pantalla.svg")
 
 
+def viajes_publicar():
+    w, h = 660, 640
+    d = Dibujo("Maqueta de la página para publicar un viaje, en versión web y en versión móvil")
+    marco(d, w, h, "viajesjuntos.com.ar/viajes/nuevo")
+    cabecera(d, w, "Viajes Juntos", ["Publicar", "Mis viajes", "Mensajes"], "Publicar", "Salir")
+    d.texto(20, 106, "Publicar un viaje", 21, negrita=True)
+    panel(d, 20, 122, 390, 158, "¿De dónde a dónde?")
+    campo(d, 34, 170, 175, "Salgo de", "Resistencia, Chaco", tipo="lista")
+    campo(d, 221, 170, 175, "Voy a", "Sáenz Peña, Chaco", tipo="lista")
+    campo(d, 34, 230, 110, "Fecha", "14/03/2027", tipo="fecha")
+    campo(d, 156, 230, 80, "Hora", "07:30")
+    d.texto(252, 257, "Son 170 km", 13, color=GRIS)
+    panel(d, 20, 292, 390, 116, "Tu vehículo")
+    campo(d, 34, 340, 190, "Vehículo", "Fiat Cronos, AB 123 CD", tipo="lista")
+    d.texto(242, 340, "Vacantes", 13, negrita=True)
+    for i in range(4):
+        d.rect(242 + i * 38, 347, 32, 30, ACENTO if i == 2 else "#ffffff", ACENTO, 1.4, 5)
+        d.texto(258 + i * 38, 367, str(i + 1), 13, "middle", negrita=True, color="#ffffff" if i == 2 else ACENTO)
+    d.texto(242, 396, "Tu auto lleva hasta 4", 11.5, color=GRIS)
+    panel(d, 20, 420, 390, 206, "Condiciones")
+    d.texto(34, 466, "¿Quién lo puede ver?", 13, negrita=True)
+    for i, t in enumerate(("Todos", "Mis contactos", "Y los contactos de ellos")):
+        opcion(d, (34, 110, 236)[i], 484, t, i == 0)
+    d.texto(34, 516, "Acepto", 13, negrita=True)
+    opcion(d, 34, 534, "Mascotas", False, redonda=False)
+    opcion(d, 136, 534, "Menores de 10, con un adulto", True, redonda=False)
+    d.texto(34, 566, "Contales cómo va a ser el viaje", 13, negrita=True)
+    d.rect(34, 573, 362, 42, "#ffffff", GRIS, 1.1, 4)
+    d.texto(43, 591, "Salgo puntual de la terminal. Paro una vez en Quitilipi.", 12)
+    panel(d, 424, 122, 216, 286, "Así lo van a ver")
+    for i, (t, n, c) in enumerate((("Resistencia a Sáenz Peña", True, TINTA), ("Domingo 14/03, 7:30", False, TINTA), ("3 lugares", False, TINTA),
+                                   ("Sin mascotas", False, GRIS), ("Menores con un adulto", False, GRIS))):
+        d.texto(438, 174 + i * 22, t, 13, negrita=n, color=c)
+    d.linea([(438, 278), (626, 278)], color=CLARO)
+    for i, l in enumerate(("Se comparten solo el", "combustible y los peajes.", "La plata se arregla entre", "ustedes: acá no se paga.")):
+        d.texto(438, 300 + i * 17, l, 12, negrita=i == 0 or i == 1)
+    enlace(d, 438, 388, "Por qué es así", 12)
+    boton(d, 424, 424, "Publicar viaje", True, w=216, h=38)
+    d.texto(532, 484, "Lo podés cambiar hasta que", 12, "middle", color=GRIS)
+    d.texto(532, 500, "alguien confirme.", 12, "middle", color=GRIS)
+    # móvil
+    x0, mw = 710, 250
+    d.rect(x0, 0, mw, h, "#ffffff", TINTA, 1.5, 22)
+    d.texto(x0 + 18, 38, "Viajes Juntos", 15, negrita=True)
+    d.crudo(f'<path d="M{x0 + mw - 40} 28 h20 M{x0 + mw - 40} 34 h20 M{x0 + mw - 40} 40 h20" stroke="{TINTA}" stroke-width="2"/>')
+    d.linea([(x0, 52), (x0 + mw, 52)], color=CLARO)
+    d.texto(x0 + 18, 80, "Publicar un viaje", 18, negrita=True)
+    campo(d, x0 + 18, 106, mw - 36, "Salgo de", "Resistencia, Chaco", h=34, tipo="lista")
+    campo(d, x0 + 18, 168, mw - 36, "Voy a", "Sáenz Peña, Chaco", h=34, tipo="lista", nota="Son 170 km")
+    campo(d, x0 + 18, 252, 118, "Fecha", "14/03/2027", h=34, tipo="fecha")
+    campo(d, x0 + 148, 252, 84, "Hora", "07:30", h=34)
+    campo(d, x0 + 18, 316, mw - 36, "Vehículo", "Fiat Cronos, AB 123 CD", h=34, tipo="lista")
+    d.texto(x0 + 18, 380, "Vacantes", 13, negrita=True)
+    for i in range(4):
+        d.rect(x0 + 18 + i * 54, 387, 48, 36, ACENTO if i == 2 else "#ffffff", ACENTO, 1.4, 5)
+        d.texto(x0 + 42 + i * 54, 410, str(i + 1), 13, "middle", negrita=True, color="#ffffff" if i == 2 else ACENTO)
+    d.linea([(x0 + 18, 446), (x0 + mw - 18, 446)], color=CLARO)
+    d.texto(x0 + 18, 472, "Condiciones", 14, negrita=True)
+    enlace(d, x0 + mw - 18, 472, "Cambiar", 13, "end")
+    d.texto(x0 + 18, 494, "Lo ven todos. Sin mascotas.", 12, color=GRIS)
+    d.texto(x0 + 18, 511, "Menores con un adulto.", 12, color=GRIS)
+    d.rect(x0 + 1.5, 552, mw - 3, 1, CLARO, CLARO, 0)
+    d.texto(x0 + mw / 2, 574, "Solo combustible y peajes", 12, "middle", color=GRIS)
+    boton(d, x0 + 18, 584, "Publicar viaje", True, w=mw - 36, h=40)
+    for n, x, y in ((1, 14, 142), (2, 338, 252), (3, 404, 362), (4, 14, 484), (5, 634, 142), (6, 418, 300), (7, 418, 443), (8, x0, 604)):
+        llamada(d, x, y, n)
+    d.guardar(SAL / "via-pantalla.svg")
+
+
 if __name__ == "__main__":
+    viajes_publicar()
     glam_seguimiento()
     grow_contratar()
     leonas_pago()

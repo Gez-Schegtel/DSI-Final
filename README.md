@@ -13,14 +13,14 @@ Todo para preparar el final de DSI (UTN FRRe, programa 2026) en un solo lugar. L
 | **Un plan** de 16 bloques | Primero lo que más se pregunta. Cada bloque dice qué leer, qué decir en voz alta y qué practicar |
 | **Teoría** de las siete unidades | Cada una empieza con «Lo que no podés no saber» |
 | **49 preguntas del oral** | Con reloj, respuesta modelo, dibujo y las repreguntas que hacen |
-| **9 finales y 11 parciales prácticos** | Enunciado y solución completa, tapada hasta que la pidas. Varios, con las correcciones reales |
+| **12 finales y 12 parciales prácticos** | Enunciado y solución completa, tapada hasta que la pidas. Varios, con las correcciones reales |
 | **Las guías de trabajos prácticos** | Las de 2026 y las de años anteriores, ejercicio por ejercicio, con la resolución tapada |
 | **El material original de 2026** | Guías, consignas, diapositivas y resoluciones de la cátedra, en PDF, y qué leer para cada clase |
 | **Los apuntes de Deni** | Aprobó este final en el verano de 2026. Están completos, y cada cita de la teoría abre la hoja exacta |
 | **Los exámenes originales** | Los enunciados como se tomaron, entregas corregidas por la cátedra, cuadernos y apuntes de otros años |
 | **41 clases grabadas** | Por tema y con el minuto exacto |
-| **19 exámenes de teoría** | Con las preguntas tal como se tomaron, para rendirlos con reloj y con el puntaje de Moodle, o bajarlos y hacerlos en papel |
-| **472 preguntas y 316 tarjetas** | Explicadas, y dicen en qué examen salieron |
+| **23 exámenes de teoría** | Con las preguntas tal como se tomaron, para rendirlos con reloj y con el puntaje de Moodle, o bajarlos y hacerlos en papel |
+| **536 preguntas y 316 tarjetas** | Explicadas, y dicen en qué examen salieron |
 
 ## Encontré un error, o tengo un examen que falta
 

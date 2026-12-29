@@ -1,0 +1,47 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+actor "MCU" as A
+participant ":UIDevolverEquipo" as UI
+participant ":CTRLDevolverEquipo" as C
+participant ":CTRLSesion" as CS
+participant "m: Miembro" as M
+participant "LPV(r): Reserva" as R
+participant ":PasarelaCasilleros" as PA
+participant ":NodoCircular" as S
+create C
+A --> C : create()
+activate C
+create UI
+C --> UI : create()
+C -> CS ++ : getMiembro()
+return m
+ref over C, M : Buscar préstamos vigentes\n(devuelve LPV)
+C -> UI ++ : mostrarPrestamos(LPV)
+UI -> A : préstamos vigentes
+A --> UI : equipo a devolver
+UI -> C : elegirPrestamo(r)
+deactivate UI
+C -> UI ++ : preguntarFallas()
+UI -> A : ¿querés informar fallas?
+A --> UI : no
+UI -> C : informarFallas(falso)
+deactivate UI
+C -> UI ++ : mostrarDetalle(r)
+UI -> A : información del préstamo
+A --> UI : descripción
+UI -> C : ingresarDevolucion(desc)
+deactivate UI
+C -> R ++ : getEquipo()
+return eq
+C -> PA ++ : confirmarDeposito(eq)
+return verdadero
+ref over C, S : Registrar devolución
+C -> UI ++ : mostrarConfirmacion(r)
+UI -> A : devolución confirmada
+deactivate UI
+C -> UI : destroy()
+destroy UI
+destroy C
+@enduml

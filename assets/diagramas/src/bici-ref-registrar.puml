@@ -1,0 +1,21 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+participant ":CTRLReservarVehiculo" as C
+participant ":ServicioAlquiler" as S
+participant "v: Vehiculo" as V
+participant "u: Usuario" as U
+participant "r: Reserva" as R
+participant "LR(*): Reserva" as LR
+C -> S ++ : registrarReserva(u, v, e)
+S -> V ++ : estaDisponible()
+return verdadero
+S -> U ++ : agregarReserva(v, e, minutosVigencia)
+create R
+U --> R : create(v, e, minutosVigencia)
+U -> LR : add(r)
+return r
+S -> V : reservar()
+return r
+@enduml

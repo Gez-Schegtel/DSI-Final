@@ -1,0 +1,18 @@
+@startuml
+!include _estilo.iuml
+abstract class Letter {
+  body: String
+  cursor: Integer
+  {abstract} getNextSentence(): String
+  resetCursor()
+}
+class EncryptedLetter {
+  encoding: CodeKey
+  getNextSentence(): String
+}
+class NonEncryptedLetter {
+  getNextSentence(): String
+}
+Letter <|-- EncryptedLetter
+Letter <|-- NonEncryptedLetter
+@enduml

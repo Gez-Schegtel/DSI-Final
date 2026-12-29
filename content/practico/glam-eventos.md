@@ -230,4 +230,4 @@ Más observaciones, de todos los años, en [qué descuenta la cátedra](../exame
 - [ ] Las listas filtradas se recorren con `loop` y la nueva cita se agrega a la lista.
 - [ ] Mi página tiene al menos cinco decisiones justificadas.
 
-*Fuentes: final de noviembre de 2021 («Modelo de Final 1») y una entrega corregida por la cátedra, del material que comparten los estudiantes; convenciones de la guía «Realización de casos de uso» y las diapositivas de la cátedra (2026); guía de usabilidad de la cátedra (guía 1, 2026).*
+*Fuentes: final del 9 de noviembre de 2021 («Modelo de Final 1») y una entrega corregida por la cátedra, del material que comparten los estudiantes; convenciones de la guía «Realización de casos de uso» y las diapositivas de la cátedra (2026); guía de usabilidad de la cátedra (guía 1, 2026).*

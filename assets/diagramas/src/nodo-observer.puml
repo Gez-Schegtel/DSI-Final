@@ -1,0 +1,41 @@
+@startuml
+!include _estilo.iuml
+abstract class Sujeto {
+  + agregar(o: Observador)
+  + quitar(o: Observador)
+  + notificar()
+}
+interface Observador <<interface>> {
+  + actualizar(r: Reserva)
+}
+class Reserva {
+  - numero: int
+  - estado: EstadoReserva
+  + getEstado()
+  + getMiembro()
+  - cambiarEstado(e)
+}
+class NotificadorCorreo {
+  + actualizar(r: Reserva)
+}
+class NotificadorApp {
+  + actualizar(r: Reserva)
+}
+class NotificadorWhatsApp {
+  + actualizar(r: Reserva)
+}
+Sujeto "1" -right-> "* " Observador : - observadores
+Sujeto <|-- Reserva
+Observador <|.. NotificadorCorreo
+Observador <|.. NotificadorApp
+Observador <|.. NotificadorWhatsApp
+note bottom of Reserva
+  cambiarEstado(e):
+     estado = e;
+     notificar();
+end note
+note bottom of NotificadorWhatsApp
+  Uno nuevo: se agrega
+  sin tocar Reserva
+end note
+@enduml

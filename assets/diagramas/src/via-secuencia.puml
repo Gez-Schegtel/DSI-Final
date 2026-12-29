@@ -1,0 +1,59 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+actor "Conductor" as A
+participant ":UIPublicarViaje" as UI
+participant ":CTRLPublicarViaje" as C
+participant ":PlataformaViajes" as S
+participant "LC(o): Ciudad" as O
+participant ":CTRLSesion" as CS
+participant "p: Persona" as P
+participant "LV(v): Vehiculo" as V
+create C
+A --> C : create()
+activate C
+create UI
+C --> UI : create()
+C -> S ++ : getCiudades()
+return LC
+C -> UI ++ : pedirTrayecto(LC)
+UI -> A : pide el trayecto
+A --> UI : origen, destino, fecha y hora
+UI -> C : ingresarTrayecto(o, d, fh)
+deactivate UI
+C -> S ++ : verificarTrayecto(o, d, fh)
+S -> O ++ : distanciaA(d)
+return km
+return verdadero
+C -> CS ++ : getPersona()
+return p
+C -> P ++ : getVehiculos()
+return LV
+C -> UI ++ : pedirVehiculo(LV)
+UI -> A : sus vehículos
+A --> UI : vehículo y vacantes
+UI -> C : elegirVehiculo(v, vac)
+deactivate UI
+C -> S ++ : verificarVacantes(v, vac)
+S -> V ++ : getAsientosLibres()
+return libres
+return verdadero
+C -> UI ++ : pedirRestricciones()
+UI -> A : pide las condiciones
+A --> UI : visibilidad, mascotas,\nmenores y descripción
+UI -> C : ingresarRestricciones(dr)
+deactivate UI
+C -> UI ++ : mostrarResumen(resumen)
+UI -> A : resumen
+A --> UI : confirma
+UI -> C : confirmar()
+deactivate UI
+ref over C, S : Registrar viaje\n(devuelve vj)
+C -> UI ++ : mostrarConfirmacion(vj)
+UI -> A : número del viaje
+deactivate UI
+C -> UI : destroy()
+destroy UI
+destroy C
+@enduml

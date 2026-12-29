@@ -1,0 +1,2373 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Práctica Parcial DSI - Diagramas PUDS (Completo)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc;
+            color: #0f172a;
+            user-select: none;
+        }
+
+        /* Estilos para fichas arrastrables */
+        .draggable-chip {
+            cursor: grab;
+            transition: transform 0.12s ease, box-shadow 0.12s ease, background-color 0.12s ease, border-color 0.12s ease;
+            touch-action: manipulation;
+        }
+
+        .draggable-chip:active {
+            cursor: grabbing;
+        }
+
+        .draggable-chip.dragging {
+            opacity: 0.45;
+            transform: scale(0.97);
+        }
+
+        .draggable-chip.selected-chip {
+            border-color: #2563eb;
+            background-color: #eff6ff;
+            box-shadow: 0 0 0 2.5px rgba(37, 99, 235, 0.25);
+            transform: translateY(-1px);
+        }
+
+        /* Estilos para zonas de destino (Dropzones) */
+        .dropzone {
+            min-height: 34px;
+            transition: all 0.18s ease;
+        }
+
+        .dropzone.drag-over {
+            background-color: #eff6ff;
+            border-color: #3b82f6;
+            border-style: solid;
+            transform: scale(1.02);
+        }
+
+        .dropzone.highlight-target {
+            border-color: #60a5fa;
+            background-color: #f0f9ff;
+        }
+
+        /* Estados de corrección */
+        .dropzone.correct {
+            border-color: #16a34a !important;
+            background-color: #f0fdf4 !important;
+            border-style: solid !important;
+        }
+
+        .dropzone.incorrect {
+            border-color: #dc2626 !important;
+            background-color: #fef2f2 !important;
+            border-style: solid !important;
+        }
+
+        /* Patrón sutil de pizarra técnica */
+        .technical-board {
+            background-image: radial-gradient(#e2e8f0 1px, transparent 1px);
+            background-size: 18px 18px;
+        }
+
+        /* Scrollbars finos para paneles laterales */
+        .thin-scroll::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        .thin-scroll::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .thin-scroll::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 9999px;
+        }
+        .thin-scroll::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+    </style>
+</head>
+<body class="md:h-screen md:overflow-hidden flex flex-col">
+
+    <!-- Barra Superior Compacta -->
+    <header class="bg-white border-b border-slate-200 shrink-0 z-30 shadow-2xs">
+        <div class="max-w-[1600px] mx-auto px-3 py-1.5 flex flex-wrap items-center justify-between gap-2">
+            <!-- Título y progreso -->
+            <div class="flex items-center gap-2">
+                <div class="bg-slate-900 text-white p-1.5 rounded-lg shadow-2xs">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" />
+                    </svg>
+                </div>
+                <div>
+                    <div class="flex items-center gap-2">
+                        <h1 class="text-sm font-extrabold text-slate-900 leading-none">Simulador Parcial · DSI (PUDS)</h1>
+                        <span id="global-progress-badge" class="px-2 py-0.5 text-[11px] font-bold rounded-full bg-emerald-100 text-emerald-800">0 / 29 evaluables dominados</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Selector de Grupos + Navegación Rápida -->
+            <div class="flex flex-wrap items-center gap-1">
+                <button id="group-req-btn" class="px-2 py-1 rounded-lg text-xs font-bold transition">
+                    Requisitos (1–6)
+                </button>
+                <button id="group-ana-btn" class="px-2 py-1 rounded-lg text-xs font-bold transition">
+                    Análisis (7–11)
+                </button>
+                <button id="group-dis-btn" class="px-2 py-1 rounded-lg text-xs font-bold transition">
+                    Diseño (12–16)
+                </button>
+                <button id="group-imp-btn" class="px-2 py-1 rounded-lg text-xs font-bold transition">
+                    Implementación (17–22)
+                </button>
+                <button id="group-pru-btn" class="px-2 py-1 rounded-lg text-xs font-bold transition">
+                    Prueba (23–29)
+                </button>
+                <button id="group-ref-btn" class="px-2 py-1 rounded-lg text-xs font-bold transition flex items-center gap-1">
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/></svg>
+                    Flujos
+                </button>
+
+                <div class="h-4 w-px bg-slate-200 mx-0.5 hidden sm:block"></div>
+
+                <div class="flex items-center gap-1">
+                    <button id="btn-prev" class="px-2 py-1 bg-white hover:bg-slate-100 disabled:opacity-40 disabled:pointer-events-none text-slate-700 border border-slate-300 text-xs font-semibold rounded-lg transition flex items-center gap-0.5">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+                        Ant.
+                    </button>
+                    <button id="btn-next" class="px-2 py-1 bg-white hover:bg-slate-100 disabled:opacity-40 disabled:pointer-events-none text-slate-700 border border-slate-300 text-xs font-semibold rounded-lg transition flex items-center gap-0.5">
+                        Sig.
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Sub-barra de pestañas específicas del grupo -->
+        <div class="bg-slate-50 border-t border-slate-200/80">
+            <div class="max-w-[1600px] mx-auto px-3 py-1 flex items-center justify-between gap-2 overflow-x-auto thin-scroll">
+                <nav id="diagram-tabs" class="flex items-center gap-1.5 shrink-0" aria-label="Selector de diagramas PUDS">
+                    <!-- Pestañas inyectadas dinámicamente -->
+                </nav>
+                <span id="nav-helper-text" class="text-[11px] text-slate-500 hidden 2xl:inline shrink-0">
+                    Arrastrá las etiquetas desde el panel derecho o hacé clic para seleccionar y colocar
+                </span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Espacio Principal en 2 Columnas SIEMPRE lado a lado desde md (68% Diagrama Izq / 32% Banco Der) -->
+    <main class="flex-1 max-w-[1600px] w-full mx-auto px-2.5 sm:px-3 py-2 flex flex-col md:flex-row gap-2.5 min-h-0 overflow-hidden">
+
+        <!-- COLUMNA IZQUIERDA (68% en md+, 100% cuando es vista de referencia) -->
+        <section id="left-diagram-panel" class="w-full md:w-[68%] bg-white rounded-2xl border border-slate-200 shadow-xs p-2.5 sm:p-3 flex flex-col min-h-0">
+            <!-- Encabezado contextual del diagrama -->
+            <div class="flex flex-wrap items-center justify-between gap-1.5 pb-2 mb-2 border-b border-slate-100 shrink-0">
+                <div class="flex flex-wrap items-center gap-1.5">
+                    <span id="diagram-badge" class="px-2 py-0.5 bg-blue-100 text-blue-800 text-[11px] font-bold rounded-md">Evaluable 1 de 29</span>
+                    <span id="diagram-category-badge" class="px-2 py-0.5 bg-slate-100 text-slate-700 text-[11px] font-semibold rounded-md">Captura de Requisitos</span>
+                    <h2 id="diagram-heading" class="text-xs sm:text-sm font-bold text-slate-900">1. Encontrar actores y casos de uso</h2>
+                </div>
+                <span id="diagram-type-label" class="text-[11px] font-medium text-slate-400">Actividad: Entradas y Salidas</span>
+            </div>
+
+            <!-- Contenedor del Lienzo Técnico (Centrado y adaptable a la altura disponible) -->
+            <div id="canvas-viewport" class="flex-1 technical-board rounded-xl border border-slate-200/80 p-2 bg-white overflow-auto thin-scroll flex items-center justify-center">
+                <!-- Diagrama renderizado dinámicamente -->
+            </div>
+        </section>
+
+        <!-- COLUMNA DERECHA (32% en md+): Banco de Etiquetas + Controles -->
+        <aside id="right-bank-panel" class="w-full md:w-[32%] bg-white rounded-2xl border border-slate-200 shadow-xs p-2.5 sm:p-3 flex flex-col gap-2 min-h-0">
+            
+            <!-- Bloque Superior: Modo Difícil y Botones de Acción -->
+            <div class="shrink-0 flex flex-col gap-1.5 pb-2 border-b border-slate-100">
+                <div class="flex items-center justify-between gap-2">
+                    <label class="inline-flex items-center gap-2 cursor-pointer bg-slate-50 px-2 py-1 rounded-lg border border-slate-200 hover:border-amber-400 transition w-full justify-between" title="Combina en el banco todas las etiquetas válidas de los 29 diagramas junto con todos los distractores">
+                        <span class="text-[11px] font-semibold text-slate-700">Modo Difícil (Unificado)</span>
+                        <div class="relative inline-flex items-center">
+                            <input type="checkbox" id="toggle-hard-mode" class="sr-only peer">
+                            <div class="w-7 h-3.5 bg-slate-300 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-slate-300 after:border after:rounded-full after:h-2.5 after:w-2.5 after:transition-all peer-checked:bg-amber-600"></div>
+                        </div>
+                    </label>
+                </div>
+
+                <!-- Botones de Acción -->
+                <div class="grid grid-cols-2 gap-1.5">
+                    <button id="btn-verify" class="px-2.5 py-1.5 bg-blue-600 hover:bg-blue-700 active:bg-blue-800 text-white text-xs font-bold rounded-lg shadow-2xs transition flex items-center justify-center gap-1">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+                        Verificar
+                    </button>
+                    <button id="btn-shuffle" class="px-2.5 py-1.5 bg-white hover:bg-slate-100 text-slate-700 border border-slate-300 text-xs font-semibold rounded-lg transition flex items-center justify-center gap-1">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>
+                        Mezclar
+                    </button>
+                    <button id="btn-clear" class="px-2.5 py-1 bg-white hover:bg-slate-100 text-slate-700 border border-slate-300 text-xs font-semibold rounded-lg transition">
+                        Reiniciar
+                    </button>
+                    <button id="btn-solution" class="px-2.5 py-1 bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-semibold rounded-lg transition">
+                        Ver Solución
+                    </button>
+                </div>
+            </div>
+
+            <!-- Banner Compacto de Feedback / Resultado (dentro del panel lateral) -->
+            <div id="feedback-banner" class="hidden shrink-0 rounded-xl p-2 border text-xs">
+                <div class="flex items-center justify-between gap-2 mb-0.5">
+                    <div class="flex items-center gap-1.5 font-bold" id="feedback-title"></div>
+                    <span id="score-badge" class="px-2 py-0.5 rounded-full font-bold text-[11px] shrink-0"></span>
+                </div>
+                <p id="feedback-desc" class="text-[11px] leading-snug"></p>
+            </div>
+
+            <!-- Encabezado del Banco de Etiquetas -->
+            <div class="shrink-0 flex items-center justify-between gap-1.5">
+                <h3 id="bank-title" class="text-[11px] font-bold text-slate-800 uppercase tracking-wider">Banco de Etiquetas</h3>
+                <span id="remaining-counter" class="text-[10px] font-semibold bg-slate-100 text-slate-600 px-2 py-0.5 rounded-full shrink-0">
+                    0 pendientes
+                </span>
+            </div>
+
+            <!-- Contenedor Scrollable de Fichas Arrastrables -->
+            <div id="word-bank" class="flex-1 overflow-y-auto thin-scroll p-2 rounded-xl bg-slate-50 border border-slate-200/80 flex flex-wrap content-start gap-1.5">
+                <!-- Fichas inyectadas dinámicamente -->
+            </div>
+
+            <!-- Pie de ayuda compacto -->
+            <p class="shrink-0 text-[10px] text-slate-400 leading-tight text-center">
+                Clic en una ficha colocada para devolverla al banco.
+            </p>
+        </aside>
+
+    </main>
+
+    <script>
+        // =========================================================================
+        // 1. BIBLIOTECA DE ESTEREOTIPOS GRÁFICOS UML DE JACOBSON
+        // =========================================================================
+        const UML_ICONS = {
+            worker: `
+                <svg class="w-10 h-10 text-slate-900 mb-0.5 shrink-0" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4">
+                    <circle cx="35" cy="14" r="7" fill="white"/>
+                    <polygon points="24,27 46,27 40,52 18,52" fill="white" stroke-linejoin="miter"/>
+                </svg>`,
+            package: `
+                <svg class="w-11 h-9 text-slate-900 mb-0.5 shrink-0" viewBox="0 0 64 52" fill="none" stroke="currentColor" stroke-width="2.3">
+                    <path d="M6 12 H24 L28 18 H58 V46 H6 Z" fill="white" stroke-linejoin="miter"/>
+                    <line x1="6" y1="18" x2="28" y2="18" />
+                </svg>`,
+            document: `
+                <svg class="w-8 h-10 text-slate-900 mb-0.5 shrink-0" viewBox="0 0 48 56" fill="none" stroke="currentColor" stroke-width="2.3">
+                    <path d="M8 4 H30 L40 14 V52 H8 Z" fill="white"/>
+                    <path d="M30 4 V14 H40" />
+                    <line x1="14" y1="22" x2="34" y2="22" stroke-width="1.9"/>
+                    <line x1="14" y1="28" x2="34" y2="28" stroke-width="1.9"/>
+                    <line x1="14" y1="34" x2="34" y2="34" stroke-width="1.9"/>
+                    <line x1="14" y1="40" x2="26" y2="40" stroke-width="1.9"/>
+                </svg>`,
+            activity: `
+                <svg class="w-16 h-10 text-slate-900 mb-0.5 shrink-0" viewBox="0 0 96 60" fill="none" stroke="currentColor" stroke-width="2.3">
+                    <g transform="translate(31, 30)">
+                        <circle cx="0" cy="0" r="11" fill="white"/>
+                        <circle cx="0" cy="0" r="4.5" fill="white"/>
+                        <path d="M-2.5,-15 L2.5,-15 L3.5,-11 L-3.5,-11 Z" fill="white"/>
+                        <path d="M-2.5,15 L2.5,15 L3.5,11 L-3.5,11 Z" fill="white"/>
+                        <path d="M-15,-2.5 L-15,2.5 L-11,3.5 L-11,-3.5 Z" fill="white"/>
+                        <path d="M15,-2.5 L15,2.5 L11,3.5 L11,-3.5 Z" fill="white"/>
+                        <path d="M-11.5,-8.5 L-8.5,-11.5 L-6,-8 L-8,-6 Z" fill="white"/>
+                        <path d="M11.5,8.5 L8.5,11.5 L6,8 L8,6 Z" fill="white"/>
+                        <path d="M8.5,-11.5 L11.5,-8.5 L8,-6 L6,-8 Z" fill="white"/>
+                        <path d="M-8.5,11.5 L-11.5,8.5 L-8,6 L-6,8 Z" fill="white"/>
+                    </g>
+                    <g transform="translate(63, 30) rotate(22.5)">
+                        <circle cx="0" cy="0" r="11" fill="white"/>
+                        <circle cx="0" cy="0" r="4.5" fill="white"/>
+                        <path d="M-2.5,-15 L2.5,-15 L3.5,-11 L-3.5,-11 Z" fill="white"/>
+                        <path d="M-2.5,15 L2.5,15 L3.5,11 L-3.5,11 Z" fill="white"/>
+                        <path d="M-15,-2.5 L-15,2.5 L-11,3.5 L-11,-3.5 Z" fill="white"/>
+                        <path d="M15,-2.5 L15,2.5 L11,3.5 L11,-3.5 Z" fill="white"/>
+                        <path d="M-11.5,-8.5 L-8.5,-11.5 L-6,-8 L-8,-6 Z" fill="white"/>
+                        <path d="M11.5,8.5 L8.5,11.5 L6,8 L8,6 Z" fill="white"/>
+                        <path d="M8.5,-11.5 L11.5,-8.5 L8,-6 L6,-8 Z" fill="white"/>
+                        <path d="M-8.5,11.5 L-11.5,8.5 L-8,6 L-6,8 Z" fill="white"/>
+                    </g>
+                </svg>`,
+            usecase: `
+                <svg class="w-14 h-9 text-slate-900 mb-0.5 shrink-0" viewBox="0 0 80 48" fill="none" stroke="currentColor" stroke-width="2.3">
+                    <ellipse cx="40" cy="24" rx="32" ry="16" fill="white"/>
+                </svg>`,
+            collaboration: `
+                <svg class="w-14 h-9 text-slate-900 mb-0.5 shrink-0" viewBox="0 0 80 48" fill="none" stroke="currentColor" stroke-width="2.3">
+                    <ellipse cx="40" cy="24" rx="32" ry="16" fill="white" stroke-dasharray="5,4"/>
+                </svg>`,
+            boundary: `
+                <svg class="w-11 h-9 text-slate-900 mb-0.5 shrink-0" viewBox="0 0 64 52" fill="none" stroke="currentColor" stroke-width="2.4">
+                    <circle cx="32" cy="23" r="16" fill="white"/>
+                    <line x1="12" y1="39" x2="52" y2="39" stroke-linecap="round"/>
+                </svg>`,
+            actor: `
+                <svg class="w-9 h-10 text-slate-900 mb-0.5 shrink-0" viewBox="0 0 48 56" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="24" cy="11" r="6.5" fill="white"/>
+                    <line x1="24" y1="17.5" x2="24" y2="36"/>
+                    <line x1="12" y1="24" x2="36" y2="24"/>
+                    <line x1="24" y1="36" x2="14" y2="50"/>
+                    <line x1="24" y1="36" x2="34" y2="50"/>
+                </svg>`,
+            design_class: `
+                <svg class="w-11 h-9 text-slate-900 mb-0.5 shrink-0" viewBox="0 0 64 52" fill="none" stroke="currentColor" stroke-width="2.3">
+                    <rect x="12" y="6" width="40" height="40" fill="white"/>
+                    <line x1="12" y1="19" x2="52" y2="19"/>
+                    <line x1="12" y1="33" x2="52" y2="33"/>
+                </svg>`,
+            interface: `
+                <svg class="w-9 h-9 text-slate-900 mb-0.5 shrink-0" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.3">
+                    <circle cx="24" cy="24" r="14" fill="white"/>
+                </svg>`,
+            component: `
+                <svg class="w-11 h-9 text-slate-900 mb-0.5 shrink-0" viewBox="0 0 64 52" fill="none" stroke="currentColor" stroke-width="2.3">
+                    <rect x="18" y="6" width="36" height="40" fill="white"/>
+                    <rect x="10" y="13" width="14" height="8" fill="white"/>
+                    <rect x="10" y="31" width="14" height="8" fill="white"/>
+                </svg>`,
+            test_case: `
+                <svg class="w-14 h-9 text-slate-900 mb-0.5 shrink-0" viewBox="0 0 80 48" fill="none" stroke="currentColor" stroke-width="2.3">
+                    <ellipse cx="40" cy="24" rx="32" ry="16" fill="white"/>
+                    <path d="M33 17 L47 31 M47 17 L33 31" stroke-width="2.8" stroke-linecap="round"/>
+                </svg>`,
+            test_procedure: `
+                <svg class="w-8 h-10 text-slate-900 mb-0.5 shrink-0" viewBox="0 0 48 56" fill="none" stroke="currentColor" stroke-width="2.3">
+                    <path d="M8 4 H30 L40 14 V52 H8 Z" fill="white"/>
+                    <path d="M30 4 V14 H40" />
+                    <path d="M17 24 L31 40 M31 24 L17 40" stroke-width="2.8" stroke-linecap="round"/>
+                </svg>`,
+            defect: `
+                <svg class="w-9 h-9 text-slate-900 mb-0.5 shrink-0" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round">
+                    <path d="M13 13 L35 35 M35 13 L13 35"/>
+                </svg>`
+        };
+
+        // =========================================================================
+        // 2. DEFINICIÓN DE LOS 29 DIAGRAMAS EVALUABLES + 5 FLUJOS DE REFERENCIA
+        // =========================================================================
+        const DIAGRAMS = [
+            // --- GRUPO 1: CAPTURA DE REQUISITOS (6 diagramas evaluables) ---
+            {
+                id: 'diag-1',
+                evalNumber: 1,
+                group: 'requisitos',
+                type: 'activity_io',
+                shortTitle: '1. Encontrar actores y CU',
+                title: '1. Encontrar actores y casos de uso',
+                categoryLabel: 'Captura de Requisitos',
+                typeLabel: 'Actividad: Entradas y Salidas',
+                worker: { icon: 'worker', label: 'Analista de sistemas', placeholder: 'Trabajador' },
+                activity: { icon: 'activity', label: 'Encontrar actores y casos de uso', placeholder: 'Actividad' },
+                inputs: [
+                    { icon: 'package', label: 'Modelo del negocio (o modelo de dominio)', placeholder: 'Paquete entrada' },
+                    { icon: 'document', label: 'Requisitos adicionales', placeholder: 'Documento entrada' },
+                    { icon: 'document', label: 'Lista de características', placeholder: 'Documento entrada' }
+                ],
+                outputs: [
+                    { icon: 'package', label: 'Modelo de casos de uso (esbozado)', placeholder: 'Paquete salida' },
+                    { icon: 'document', label: 'Glosario', placeholder: 'Documento salida' }
+                ],
+                distractors: [
+                    'Arquitecto',
+                    'Especificador de casos de uso',
+                    'Priorizar casos de uso',
+                    'Detallar un caso de uso',
+                    'Modelo de casos de uso (estructurado)',
+                    'Modelo de casos de uso',
+                    'Modelo de análisis',
+                    'Especificación suplementaria'
+                ],
+                hint: 'El Analista de sistemas parte del Modelo del negocio (o modelo de dominio), Requisitos adicionales y Lista de características para esbozar el Modelo de casos de uso y el Glosario.'
+            },
+            {
+                id: 'diag-2',
+                evalNumber: 2,
+                group: 'requisitos',
+                type: 'activity_io',
+                shortTitle: '2. Priorizar casos de uso',
+                title: '2. Priorizar casos de uso',
+                categoryLabel: 'Captura de Requisitos',
+                typeLabel: 'Actividad: Entradas y Salidas',
+                worker: { icon: 'worker', label: 'Arquitecto', placeholder: 'Trabajador' },
+                activity: { icon: 'activity', label: 'Priorizar casos de uso', placeholder: 'Actividad' },
+                inputs: [
+                    { icon: 'package', label: 'Modelo de casos de uso (esbozado)', placeholder: 'Paquete entrada' },
+                    { icon: 'document', label: 'Requisitos adicionales', placeholder: 'Documento entrada' },
+                    { icon: 'document', label: 'Glosario', placeholder: 'Documento entrada' }
+                ],
+                outputs: [
+                    { icon: 'document', label: 'Descripción de la arquitectura (vista del modelo de casos de uso)', placeholder: 'Documento salida' }
+                ],
+                distractors: [
+                    'Analista de sistemas',
+                    'Ingeniero de casos de uso',
+                    'Análisis de la arquitectura',
+                    'Descripción de la arquitectura (vista del modelo de análisis)',
+                    'Modelo de casos de uso (estructurado)',
+                    'Modelo de casos de uso',
+                    'Plan de iteraciones',
+                    'Lista de características'
+                ],
+                hint: 'El Arquitecto prioriza los casos de uso significativos para la arquitectura generando "Descripción de la arquitectura (vista del modelo de casos de uso)".'
+            },
+            {
+                id: 'diag-3',
+                evalNumber: 3,
+                group: 'requisitos',
+                type: 'activity_io',
+                shortTitle: '3. Detallar un caso de uso',
+                title: '3. Detallar un caso de uso',
+                categoryLabel: 'Captura de Requisitos',
+                typeLabel: 'Actividad: Entradas y Salidas',
+                worker: { icon: 'worker', label: 'Especificador de casos de uso', placeholder: 'Trabajador' },
+                activity: { icon: 'activity', label: 'Detallar un caso de uso', placeholder: 'Actividad' },
+                inputs: [
+                    { icon: 'package', label: 'Modelo de casos de uso (esbozado)', placeholder: 'Paquete entrada' },
+                    { icon: 'document', label: 'Requisitos adicionales', placeholder: 'Documento entrada' },
+                    { icon: 'document', label: 'Glosario', placeholder: 'Documento entrada' }
+                ],
+                outputs: [
+                    { icon: 'usecase', label: 'Caso de uso (detallado)', placeholder: 'Caso de uso salida' }
+                ],
+                distractors: [
+                    'Analista de sistemas',
+                    'Ingeniero de casos de uso',
+                    'Especificar un caso de uso',
+                    'Caso de uso (descrito)',
+                    'Realización de caso de uso - análisis',
+                    'Modelo de casos de uso (estructurado)',
+                    'Modelo de casos de uso',
+                    'Lista de características'
+                ],
+                hint: '¡Atención a la trampa de examen! Aquí el óvalo de salida es "Caso de uso (detallado)" (no "descrito").'
+            },
+            {
+                id: 'diag-4',
+                evalNumber: 4,
+                group: 'requisitos',
+                type: 'activity_io',
+                shortTitle: '4. Prototipar interfaz',
+                title: '4. Prototipar la interfaz de usuario',
+                categoryLabel: 'Captura de Requisitos',
+                typeLabel: 'Actividad: Entradas y Salidas',
+                worker: { icon: 'worker', label: 'Diseñador de interfaz de usuario', placeholder: 'Trabajador' },
+                activity: { icon: 'activity', label: 'Prototipar la interfaz de usuario', placeholder: 'Actividad' },
+                inputs: [
+                    { icon: 'package', label: 'Modelo de casos de uso', placeholder: 'Paquete entrada' },
+                    { icon: 'document', label: 'Requisitos adicionales', placeholder: 'Documento entrada' },
+                    { icon: 'usecase', label: 'Caso de uso (descrito)', placeholder: 'Caso de uso entrada' },
+                    { icon: 'document', label: 'Glosario', placeholder: 'Documento entrada' }
+                ],
+                outputs: [
+                    { icon: 'boundary', label: 'Prototipo de interfaz de usuario', placeholder: 'Interfaz salida' }
+                ],
+                distractors: [
+                    'Analista de sistemas',
+                    'Arquitecto',
+                    'Diseñar la interfaz de usuario',
+                    'Caso de uso (detallado)',
+                    'Modelo de casos de uso (esbozado)',
+                    'Modelo de interfaz de usuario',
+                    'Clase del análisis (esbozo)',
+                    'Lista de características'
+                ],
+                hint: 'El Diseñador de interfaz de usuario recibe "Caso de uso (descrito)" y genera el "Prototipo de interfaz de usuario".'
+            },
+            {
+                id: 'diag-5',
+                evalNumber: 5,
+                group: 'requisitos',
+                type: 'activity_io',
+                shortTitle: '5. Estructurar modelo CU',
+                title: '5. Estructura del modelo de casos de uso',
+                categoryLabel: 'Captura de Requisitos',
+                typeLabel: 'Actividad: Entradas y Salidas',
+                worker: { icon: 'worker', label: 'Analista de sistemas', placeholder: 'Trabajador' },
+                activity: { icon: 'activity', label: 'Estructura del modelo de casos de uso', placeholder: 'Actividad' },
+                inputs: [
+                    { icon: 'package', label: 'Modelo de casos de uso (esbozado)', placeholder: 'Paquete entrada' },
+                    { icon: 'document', label: 'Requisitos adicionales', placeholder: 'Documento entrada' },
+                    { icon: 'usecase', label: 'Caso de uso (descrito)', placeholder: 'Caso de uso entrada' },
+                    { icon: 'document', label: 'Glosario', placeholder: 'Documento entrada' }
+                ],
+                outputs: [
+                    { icon: 'package', label: 'Modelo de casos de uso (estructurado)', placeholder: 'Paquete salida' }
+                ],
+                distractors: [
+                    'Arquitecto',
+                    'Especificador de casos de uso',
+                    'Priorizar casos de uso',
+                    'Caso de uso (detallado)',
+                    'Modelo de casos de uso',
+                    'Modelo de análisis',
+                    'Paquete del análisis (esbozo)',
+                    'Lista de características'
+                ],
+                hint: 'El Analista de sistemas consolida el "Modelo de casos de uso (esbozado)" junto con "Caso de uso (descrito)" para obtener el "Modelo de casos de uso (estructurado)".'
+            },
+            {
+                id: 'diag-6',
+                evalNumber: 6,
+                group: 'requisitos',
+                type: 'responsibilities',
+                shortTitle: '6. Trabajadores y Artefactos',
+                title: '6. Trabajadores y artefactos: Captura de requisitos (Fig. 7.1)',
+                categoryLabel: 'Captura de Requisitos',
+                typeLabel: 'Responsabilidades (Trabajador → Artefactos)',
+                columns: [
+                    {
+                        flexWeight: 2.2,
+                        worker: { icon: 'worker', label: 'Analista de sistemas', placeholder: 'Trabajador 1' },
+                        artifacts: [
+                            { icon: 'package', label: 'Modelo de casos de uso', placeholder: 'Artefacto 1A' },
+                            { icon: 'actor', label: 'Actor', placeholder: 'Artefacto 1B' },
+                            { icon: 'document', label: 'Glosario', placeholder: 'Artefacto 1C' }
+                        ]
+                    },
+                    {
+                        flexWeight: 1,
+                        worker: { icon: 'worker', label: 'Especificador de casos de uso', placeholder: 'Trabajador 2' },
+                        artifacts: [
+                            { icon: 'usecase', label: 'Caso de uso', placeholder: 'Artefacto 2' }
+                        ]
+                    },
+                    {
+                        flexWeight: 1,
+                        worker: { icon: 'worker', label: 'Diseñador de interfaz de usuario', placeholder: 'Trabajador 3' },
+                        artifacts: [
+                            { icon: 'boundary', label: 'Prototipo de interfaz de usuario', placeholder: 'Artefacto 3' }
+                        ]
+                    },
+                    {
+                        flexWeight: 1,
+                        worker: { icon: 'worker', label: 'Arquitecto', placeholder: 'Trabajador 4' },
+                        artifacts: [
+                            { icon: 'document', label: 'Descripción de la arquitectura', placeholder: 'Artefacto 4' }
+                        ]
+                    }
+                ],
+                distractors: [
+                    'Ingeniero de casos de uso',
+                    'Ingeniero de componentes',
+                    'Modelo de análisis',
+                    'Lista de características',
+                    'Requisitos adicionales',
+                    'Realización de caso de uso - Análisis',
+                    'Modelo del negocio',
+                    'Clase del análisis'
+                ],
+                hint: 'El Analista de sistemas es responsable de 3 artefactos (Modelo de casos de uso, Actor y Glosario); el Especificador de Caso de uso; el Diseñador del Prototipo; y el Arquitecto de la Descripción de la arquitectura.'
+            },
+
+            // --- GRUPO 2: ANÁLISIS (5 diagramas evaluables) ---
+            {
+                id: 'diag-7',
+                evalNumber: 7,
+                group: 'analisis',
+                type: 'activity_io',
+                shortTitle: '7. Análisis arquitectura',
+                title: '7. Actividad: Análisis de la arquitectura',
+                categoryLabel: 'Análisis',
+                typeLabel: 'Actividad: Entradas y Salidas',
+                worker: { icon: 'worker', label: 'Arquitecto', placeholder: 'Trabajador' },
+                activity: { icon: 'activity', label: 'Análisis de la arquitectura', placeholder: 'Actividad' },
+                inputs: [
+                    { icon: 'package', label: 'Modelo de casos de uso', placeholder: 'Paquete entrada' },
+                    { icon: 'document', label: 'Requisitos adicionales', placeholder: 'Documento entrada' },
+                    { icon: 'package', label: 'Modelo del negocio (o modelo del dominio)', placeholder: 'Paquete entrada' },
+                    { icon: 'document', label: 'Descripción de la arquitectura (vista del modelo de casos de uso)', placeholder: 'Documento entrada' }
+                ],
+                outputs: [
+                    { icon: 'package', label: 'Paquete del análisis (esbozo)', placeholder: 'Paquete salida' },
+                    { icon: 'boundary', label: 'Clase del análisis (esbozo)', placeholder: 'Clase análisis salida' },
+                    { icon: 'document', label: 'Descripción de la arquitectura (vista del modelo de análisis)', placeholder: 'Documento salida' }
+                ],
+                distractors: [
+                    'Ingeniero de casos de uso',
+                    'Ingeniero de componentes',
+                    'Diseño de la arquitectura',
+                    'Modelo de casos de uso (esbozado)',
+                    'Paquete del análisis (terminado)',
+                    'Clase del análisis (terminada)',
+                    'Descripción de la arquitectura (vista del modelo de diseño)',
+                    'Realización de caso de uso - análisis'
+                ],
+                hint: 'El Arquitecto toma 4 entradas (incluida la vista del modelo de casos de uso) y produce 3 salidas: Paquete del análisis (esbozo), Clase del análisis (esbozo) y Descripción de la arquitectura (vista del modelo de análisis).'
+            },
+            {
+                id: 'diag-8',
+                evalNumber: 8,
+                group: 'analisis',
+                type: 'activity_io',
+                shortTitle: '8. Analizar un caso de uso',
+                title: '8. Actividad: Analizar un caso de uso',
+                categoryLabel: 'Análisis',
+                typeLabel: 'Actividad: Entradas y Salidas',
+                worker: { icon: 'worker', label: 'Ingeniero de casos de uso', placeholder: 'Trabajador' },
+                activity: { icon: 'activity', label: 'Analizar un caso de uso', placeholder: 'Actividad' },
+                inputs: [
+                    { icon: 'package', label: 'Modelo de casos de uso', placeholder: 'Paquete entrada' },
+                    { icon: 'document', label: 'Requisitos adicionales', placeholder: 'Documento entrada' },
+                    { icon: 'package', label: 'Modelo del negocio (o modelo del dominio)', placeholder: 'Paquete entrada' },
+                    { icon: 'document', label: 'Descripción de la arquitectura (vista del modelo de análisis)', placeholder: 'Documento entrada' }
+                ],
+                outputs: [
+                    { icon: 'collaboration', label: 'Realización de caso de uso - análisis', placeholder: 'Colaboración salida' },
+                    { icon: 'boundary', label: 'Clase del análisis (esbozo)', placeholder: 'Clase análisis salida' }
+                ],
+                distractors: [
+                    'Arquitecto',
+                    'Especificador de casos de uso',
+                    'Diseñar un caso de uso',
+                    'Detallar un caso de uso',
+                    'Realización de caso de uso - diseño',
+                    'Clase del análisis (terminada)',
+                    'Descripción de la arquitectura (vista del modelo de casos de uso)',
+                    'Paquete del análisis (esbozo)'
+                ],
+                hint: 'El Ingeniero de casos de uso transforma los requisitos y la vista del modelo de análisis en dos salidas: "Realización de caso de uso - análisis" y "Clase del análisis (esbozo)".'
+            },
+            {
+                id: 'diag-9',
+                evalNumber: 9,
+                group: 'analisis',
+                type: 'activity_io',
+                shortTitle: '9. Analizar una clase',
+                title: '9. Actividad: Analizar una clase',
+                categoryLabel: 'Análisis',
+                typeLabel: 'Actividad: Entradas y Salidas',
+                worker: { icon: 'worker', label: 'Ingeniero de componentes', placeholder: 'Trabajador' },
+                activity: { icon: 'activity', label: 'Analizar una clase', placeholder: 'Actividad' },
+                inputs: [
+                    { icon: 'collaboration', label: 'Realización de caso de uso - análisis', placeholder: 'Colaboración entrada' },
+                    { icon: 'boundary', label: 'Clase del análisis (esbozo)', placeholder: 'Clase análisis entrada' }
+                ],
+                outputs: [
+                    { icon: 'boundary', label: 'Clase del análisis (terminada)', placeholder: 'Clase análisis salida' }
+                ],
+                distractors: [
+                    'Ingeniero de casos de uso',
+                    'Arquitecto',
+                    'Diseñar una clase',
+                    'Realización de caso de uso - diseño',
+                    'Clase del diseño (terminada)',
+                    'Clase del diseño (esbozada)',
+                    'Caso de uso (detallado)',
+                    'Paquete del análisis (terminado)'
+                ],
+                hint: 'El Ingeniero de componentes toma "Realización de caso de uso - análisis" y "Clase del análisis (esbozo)" para producir "Clase del análisis (terminada)".'
+            },
+            {
+                id: 'diag-10',
+                evalNumber: 10,
+                group: 'analisis',
+                type: 'activity_io',
+                shortTitle: '10. Analizar un paquete',
+                title: '10. Actividad: Analizar un paquete',
+                categoryLabel: 'Análisis',
+                typeLabel: 'Actividad: Entradas y Salidas',
+                worker: { icon: 'worker', label: 'Ingeniero de componentes', placeholder: 'Trabajador' },
+                activity: { icon: 'activity', label: 'Analizar un paquete', placeholder: 'Actividad' },
+                inputs: [
+                    { icon: 'document', label: 'Descripción de la arquitectura (vista del modelo de análisis)', placeholder: 'Documento entrada' },
+                    { icon: 'package', label: 'Paquete del análisis (esbozo)', placeholder: 'Paquete entrada' }
+                ],
+                outputs: [
+                    { icon: 'package', label: 'Paquete del análisis (terminado)', placeholder: 'Paquete salida' }
+                ],
+                distractors: [
+                    'Arquitecto',
+                    'Ingeniero de casos de uso',
+                    'Diseñar un paquete',
+                    'Subsistema del diseño',
+                    'Descripción de la arquitectura (vista del modelo de casos de uso)',
+                    'Descripción de la arquitectura (vista del modelo de diseño)',
+                    'Modelo de análisis',
+                    'Clase del análisis (terminada)'
+                ],
+                hint: 'El Ingeniero de componentes toma "Descripción de la arquitectura (vista del modelo de análisis)" y "Paquete del análisis (esbozo)" para producir "Paquete del análisis (terminado)".'
+            },
+            {
+                id: 'diag-11',
+                evalNumber: 11,
+                group: 'analisis',
+                type: 'responsibilities',
+                shortTitle: '11. Trabajadores y Artefactos',
+                title: '11. Trabajadores y artefactos: Análisis (Fig. 8.1)',
+                categoryLabel: 'Análisis',
+                typeLabel: 'Responsabilidades (Trabajador → Artefactos)',
+                columns: [
+                    {
+                        flexWeight: 1.45,
+                        worker: { icon: 'worker', label: 'Arquitecto', placeholder: 'Trabajador 1' },
+                        artifacts: [
+                            { icon: 'package', label: 'Modelo de análisis', placeholder: 'Artefacto 1A' },
+                            { icon: 'document', label: 'Descripción de la arquitectura', placeholder: 'Artefacto 1B' }
+                        ]
+                    },
+                    {
+                        flexWeight: 1.15,
+                        worker: { icon: 'worker', label: 'Ingeniero de casos de uso', placeholder: 'Trabajador 2' },
+                        artifacts: [
+                            { icon: 'collaboration', label: 'Realización de caso de uso - Análisis', placeholder: 'Artefacto 2' }
+                        ]
+                    },
+                    {
+                        flexWeight: 1.45,
+                        worker: { icon: 'worker', label: 'Ingeniero de componentes', placeholder: 'Trabajador 3' },
+                        artifacts: [
+                            { icon: 'boundary', label: 'Clase del análisis', placeholder: 'Artefacto 3A' },
+                            { icon: 'package', label: 'Paquete del análisis', placeholder: 'Artefacto 3B' }
+                        ]
+                    }
+                ],
+                distractors: [
+                    'Analista de sistemas',
+                    'Especificador de casos de uso',
+                    'Modelo de casos de uso',
+                    'Modelo de diseño',
+                    'Clase del diseño',
+                    'Subsistema del diseño',
+                    'Glosario',
+                    'Caso de uso'
+                ],
+                hint: 'El Arquitecto es responsable de Modelo de análisis y Descripción de la arquitectura; el Ingeniero de casos de uso de Realización de caso de uso - Análisis; y el Ingeniero de componentes de Clase del análisis y Paquete del análisis.'
+            },
+
+            // --- GRUPO 3: DISEÑO (5 diagramas evaluables) ---
+            {
+                id: 'diag-12',
+                evalNumber: 12,
+                group: 'diseno',
+                type: 'activity_io',
+                shortTitle: '12. Diseño arquitectura',
+                title: '12. Actividad: Diseño de la arquitectura (Fig. 9.17)',
+                categoryLabel: 'Diseño',
+                typeLabel: 'Actividad: Entradas y Salidas',
+                worker: { icon: 'worker', label: 'Arquitecto', placeholder: 'Trabajador' },
+                activity: { icon: 'activity', label: 'Diseño de la arquitectura', placeholder: 'Actividad' },
+                inputs: [
+                    { icon: 'package', label: 'Modelo de casos de uso', placeholder: 'Paquete entrada' },
+                    { icon: 'document', label: 'Requisitos adicionales', placeholder: 'Documento entrada' },
+                    { icon: 'package', label: 'Modelo de análisis', placeholder: 'Paquete entrada' },
+                    { icon: 'document', label: 'Descripción de la arquitectura (vista del modelo de análisis)', placeholder: 'Documento entrada' }
+                ],
+                outputs: [
+                    { icon: 'package', label: 'Subsistema (esbozado)', placeholder: 'Paquete salida' },
+                    { icon: 'interface', label: 'Interfaz (esbozada)', placeholder: 'Interfaz salida' },
+                    { icon: 'design_class', label: 'Clase de diseño (esbozada)', placeholder: 'Clase diseño salida' },
+                    { icon: 'package', label: 'Modelo de despliegue (esbozado)', placeholder: 'Paquete salida' },
+                    { icon: 'document', label: 'Descripción de la arquitectura (vistas de los modelos de diseño y distribución)', placeholder: 'Documento salida' }
+                ],
+                distractors: [
+                    'Ingeniero de casos de uso',
+                    'Ingeniero de componentes',
+                    'Análisis de la arquitectura',
+                    'Subsistema (terminado)',
+                    'Clase del diseño (completa)',
+                    'Modelo de diseño',
+                    'Realización de caso de uso - diseño',
+                    'Descripción de la arquitectura (vista del modelo de diseño)'
+                ],
+                hint: 'El Arquitecto recibe 4 entradas (Modelo de casos de uso, Requisitos adicionales, Modelo de análisis y Descripción de la arquitectura vista análisis) y genera 5 salidas esbozadas/vistas.'
+            },
+            {
+                id: 'diag-13',
+                evalNumber: 13,
+                group: 'diseno',
+                type: 'activity_io',
+                shortTitle: '13. Diseño de un caso de uso',
+                title: '13. Actividad: Diseño de un caso de uso',
+                categoryLabel: 'Diseño',
+                typeLabel: 'Actividad: Entradas y Salidas',
+                worker: { icon: 'worker', label: 'Ingeniero de casos de uso', placeholder: 'Trabajador' },
+                activity: { icon: 'activity', label: 'Diseño de un caso de uso', placeholder: 'Actividad' },
+                inputs: [
+                    { icon: 'package', label: 'Modelo de casos de uso', placeholder: 'Paquete entrada' },
+                    { icon: 'document', label: 'Requisitos adicionales', placeholder: 'Documento entrada' },
+                    { icon: 'package', label: 'Modelo de análisis', placeholder: 'Paquete entrada' },
+                    { icon: 'package', label: 'Modelo de diseño', placeholder: 'Paquete entrada' },
+                    { icon: 'package', label: 'Modelo de despliegue', placeholder: 'Paquete entrada' }
+                ],
+                outputs: [
+                    { icon: 'collaboration', label: 'Realización de caso de uso - diseño', placeholder: 'Colaboración salida' },
+                    { icon: 'design_class', label: 'Clase de diseño (esbozada)', placeholder: 'Clase diseño salida' },
+                    { icon: 'package', label: 'Subsistema (esbozado)', placeholder: 'Paquete salida' },
+                    { icon: 'interface', label: 'Interfaz (esbozada)', placeholder: 'Interfaz salida' }
+                ],
+                distractors: [
+                    'Arquitecto',
+                    'Ingeniero de componentes',
+                    'Analizar un caso de uso',
+                    'Realización de caso de uso - análisis',
+                    'Clase del diseño (completa)',
+                    'Subsistema (terminado)',
+                    'Interfaz (terminada)',
+                    'Descripción de la arquitectura (vista del modelo de diseño)'
+                ],
+                hint: 'El Ingeniero de casos de uso toma 4 paquetes (Casos de uso, Análisis, Diseño, Despliegue) más Requisitos adicionales y produce 4 salidas.'
+            },
+            {
+                id: 'diag-14',
+                evalNumber: 14,
+                group: 'diseno',
+                type: 'activity_io',
+                shortTitle: '14. Diseñar una clase',
+                title: '14. Actividad: Diseñar una clase',
+                categoryLabel: 'Diseño',
+                typeLabel: 'Actividad: Entradas y Salidas',
+                worker: { icon: 'worker', label: 'Ingeniero de componentes', placeholder: 'Trabajador' },
+                activity: { icon: 'activity', label: 'Diseñar una clase', placeholder: 'Actividad' },
+                inputs: [
+                    { icon: 'collaboration', label: 'Realización de casos de uso - diseño', placeholder: 'Colaboración entrada' },
+                    { icon: 'design_class', label: 'Clase del diseño (esquematizada)', placeholder: 'Clase diseño entrada' },
+                    { icon: 'interface', label: 'Interfaz (esquematizada)', placeholder: 'Interfaz entrada' },
+                    { icon: 'boundary', label: 'Clase del análisis (completa)', placeholder: 'Clase análisis entrada' }
+                ],
+                outputs: [
+                    { icon: 'design_class', label: 'Clase del diseño (completa)', placeholder: 'Clase diseño salida' }
+                ],
+                distractors: [
+                    'Ingeniero de casos de uso',
+                    'Arquitecto',
+                    'Analizar una clase',
+                    'Realización de caso de uso - análisis',
+                    'Clase de diseño (esbozada)',
+                    'Subsistema (terminado)',
+                    'Interfaz (terminada)',
+                    'Componente (implementado)'
+                ],
+                hint: 'El Ingeniero de componentes toma 4 entradas (Realización de casos de uso - diseño, Clase del diseño (esquematizada), Interfaz (esquematizada) y Clase del análisis (completa)) para generar "Clase del diseño (completa)".'
+            },
+            {
+                id: 'diag-15',
+                evalNumber: 15,
+                group: 'diseno',
+                type: 'activity_io',
+                shortTitle: '15. Diseñar un subsistema',
+                title: '15. Actividad: Diseñar un subsistema',
+                categoryLabel: 'Diseño',
+                typeLabel: 'Actividad: Entradas y Salidas',
+                worker: { icon: 'worker', label: 'Ingeniero de componentes', placeholder: 'Trabajador' },
+                activity: { icon: 'activity', label: 'Diseñar un subsistema', placeholder: 'Actividad' },
+                inputs: [
+                    { icon: 'document', label: 'Descripción de la arquitectura (vista del modelo de diseño)', placeholder: 'Documento entrada' },
+                    { icon: 'package', label: 'Subsistema (esbozado)', placeholder: 'Paquete entrada' },
+                    { icon: 'interface', label: 'Interfaz (esbozada)', placeholder: 'Interfaz entrada' }
+                ],
+                outputs: [
+                    { icon: 'package', label: 'Subsistema (terminado)', placeholder: 'Paquete salida' },
+                    { icon: 'interface', label: 'Interfaz (terminada)', placeholder: 'Interfaz salida' }
+                ],
+                distractors: [
+                    'Arquitecto',
+                    'Ingeniero de casos de uso',
+                    'Analizar un paquete',
+                    'Paquete del análisis (terminado)',
+                    'Clase del diseño (completa)',
+                    'Subsistema de implementación',
+                    'Modelo de diseño',
+                    'Descripción de la arquitectura (vista del modelo de análisis)'
+                ],
+                hint: 'El Ingeniero de componentes refina el "Subsistema (esbozado)" y la "Interfaz (esbozada)" guiándose por la "Descripción de la arquitectura (vista del modelo de diseño)".'
+            },
+            {
+                id: 'diag-16',
+                evalNumber: 16,
+                group: 'diseno',
+                type: 'responsibilities',
+                shortTitle: '16. Trabajadores y Artefactos',
+                title: '16. Trabajadores y artefactos: Diseño (Fig. 9.1)',
+                categoryLabel: 'Diseño',
+                typeLabel: 'Responsabilidades (Trabajador → Artefactos)',
+                columns: [
+                    {
+                        flexWeight: 2,
+                        worker: { icon: 'worker', label: 'Arquitecto', placeholder: 'Trabajador 1' },
+                        artifacts: [
+                            { icon: 'package', label: 'Modelo de diseño', placeholder: 'Artefacto 1A' },
+                            { icon: 'package', label: 'Modelo de despliegue', placeholder: 'Artefacto 1B' },
+                            { icon: 'document', label: 'Descripción de la arquitectura', placeholder: 'Artefacto 1C' }
+                        ]
+                    },
+                    {
+                        flexWeight: 1,
+                        worker: { icon: 'worker', label: 'Ingeniero de casos de uso', placeholder: 'Trabajador 2' },
+                        artifacts: [
+                            { icon: 'collaboration', label: 'Realización de caso de uso - diseño', placeholder: 'Artefacto 2' }
+                        ]
+                    },
+                    {
+                        flexWeight: 2,
+                        worker: { icon: 'worker', label: 'Ingeniero de componentes', placeholder: 'Trabajador 3' },
+                        artifacts: [
+                            { icon: 'design_class', label: 'Clase de diseño', placeholder: 'Artefacto 3A' },
+                            { icon: 'package', label: 'Subsistema de diseño', placeholder: 'Artefacto 3B' },
+                            { icon: 'interface', label: 'Interfaz', placeholder: 'Artefacto 3C' }
+                        ]
+                    }
+                ],
+                distractors: [
+                    'Analista de sistemas',
+                    'Integrador de sistemas',
+                    'Modelo de análisis',
+                    'Modelo de implementación',
+                    'Componente',
+                    'Clase del análisis',
+                    'Paquete del análisis',
+                    'Nodo'
+                ],
+                hint: 'El Arquitecto es responsable de Modelo de diseño, Modelo de despliegue y Descripción de la arquitectura; el Ingeniero de casos de uso de Realización de caso de uso - diseño; y el Ingeniero de componentes de Clase de diseño, Subsistema de diseño e Interfaz.'
+            },
+
+            // --- GRUPO 4: IMPLEMENTACIÓN (6 diagramas evaluables) ---
+            {
+                id: 'diag-17',
+                evalNumber: 17,
+                group: 'implementacion',
+                type: 'activity_io',
+                shortTitle: '17. Implementación arquitectura',
+                title: '17. Actividad: Implementación de la arquitectura',
+                categoryLabel: 'Implementación',
+                typeLabel: 'Actividad: Entradas y Salidas',
+                worker: { icon: 'worker', label: 'Arquitecto', placeholder: 'Trabajador' },
+                activity: { icon: 'activity', label: 'Implementación de la arquitectura', placeholder: 'Actividad' },
+                inputs: [
+                    { icon: 'package', label: 'Modelo de diseño', placeholder: 'Paquete entrada' },
+                    { icon: 'package', label: 'Modelo de despliegue', placeholder: 'Paquete entrada' },
+                    { icon: 'document', label: 'Descripción de arquitectura (vistas de los modelos de diseño y de despliegue)', placeholder: 'Documento entrada' }
+                ],
+                outputs: [
+                    { icon: 'component', label: 'Componente (esbozado y, posiblemente, asignado a nodos)', placeholder: 'Componente salida' },
+                    { icon: 'document', label: 'Descripción de arquitectura (vistas de los modelos de implementación y de despliegue)', placeholder: 'Documento salida' }
+                ],
+                distractors: [
+                    'Integrador de sistemas',
+                    'Ingeniero de componentes',
+                    'Diseño de la arquitectura',
+                    'Integrar sistema',
+                    'Componente (implementado)',
+                    'Modelo de implementación',
+                    'Plan de integración de construcciones',
+                    'Subsistema de implementación (implementado para una construcción)'
+                ],
+                hint: 'El Arquitecto parte de Modelo de diseño, Modelo de despliegue y Descripción de arquitectura (vistas diseño y despliegue) para obtener Componente (esbozado y, posiblemente, asignado a nodos) y Descripción de arquitectura (vistas implementación y despliegue).'
+            },
+            {
+                id: 'diag-18',
+                evalNumber: 18,
+                group: 'implementacion',
+                type: 'activity_io',
+                shortTitle: '18. Integrar sistema',
+                title: '18. Actividad: Integrar sistema',
+                categoryLabel: 'Implementación',
+                typeLabel: 'Actividad: Entradas y Salidas',
+                worker: { icon: 'worker', label: 'Integrador de sistemas', placeholder: 'Trabajador' },
+                activity: { icon: 'activity', label: 'Integrar sistema', placeholder: 'Actividad' },
+                inputs: [
+                    { icon: 'document', label: 'Requisitos adicionales', placeholder: 'Documento entrada' },
+                    { icon: 'package', label: 'Modelo de casos de uso', placeholder: 'Paquete entrada' },
+                    { icon: 'package', label: 'Modelo de diseño', placeholder: 'Paquete entrada' },
+                    { icon: 'package', label: 'Modelo de implementación (construcciones anteriores)', placeholder: 'Paquete entrada' }
+                ],
+                outputs: [
+                    { icon: 'document', label: 'Plan de integración de construcciones', placeholder: 'Documento salida' },
+                    { icon: 'package', label: 'Modelo de implementación (construcciones anteriores)', placeholder: 'Paquete salida' }
+                ],
+                distractors: [
+                    'Arquitecto',
+                    'Ingeniero de componentes',
+                    'Implementación de la arquitectura',
+                    'Implementar un subsistema',
+                    'Modelo de despliegue',
+                    'Componente (implementado)',
+                    'Descripción de arquitectura (vista del modelo de implementación)',
+                    'Subsistema de implementación (implementado para una construcción)'
+                ],
+                hint: 'El Integrador de sistemas toma 4 entradas (Requisitos adicionales, Modelo de casos de uso, Modelo de diseño y Modelo de implementación (construcciones anteriores)) para producir el Plan de integración de construcciones y actualizar el Modelo de implementación (construcciones anteriores).'
+            },
+            {
+                id: 'diag-19',
+                evalNumber: 19,
+                group: 'implementacion',
+                type: 'activity_io',
+                shortTitle: '19. Implementar subsistema',
+                title: '19. Actividad: Implementar un subsistema',
+                categoryLabel: 'Implementación',
+                typeLabel: 'Actividad: Entradas y Salidas',
+                worker: { icon: 'worker', label: 'Ingeniero de componentes', placeholder: 'Trabajador' },
+                activity: { icon: 'activity', label: 'Implementar un subsistema', placeholder: 'Actividad' },
+                inputs: [
+                    { icon: 'document', label: 'Plan de integración de construcciones', placeholder: 'Documento entrada' },
+                    { icon: 'document', label: 'Descripción de arquitectura (vista del modelo de implementación)', placeholder: 'Documento entrada' },
+                    { icon: 'package', label: 'Subsistema de diseño (diseñado)', placeholder: 'Paquete entrada' },
+                    { icon: 'interface', label: 'Interfaz (diseñado)', placeholder: 'Interfaz entrada' }
+                ],
+                outputs: [
+                    { icon: 'package', label: 'Subsistema de implementación (implementado para una construcción)', placeholder: 'Paquete salida' },
+                    { icon: 'interface', label: 'Interfaz (implementado para una construcción)', placeholder: 'Interfaz salida' }
+                ],
+                distractors: [
+                    'Integrador de sistemas',
+                    'Arquitecto',
+                    'Diseñar un subsistema',
+                    'Implementar una clase',
+                    'Subsistema (terminado)',
+                    'Componente (implementado)',
+                    'Modelo de implementación',
+                    'Interfaz (proporcionada por la clase de diseño)'
+                ],
+                hint: 'El Ingeniero de componentes toma Plan de integración de construcciones, Descripción de arquitectura (vista del modelo de implementación), Subsistema de diseño (diseñado) e Interfaz (diseñado) para producir Subsistema de implementación e Interfaz (implementados para una construcción).'
+            },
+            {
+                id: 'diag-20',
+                evalNumber: 20,
+                group: 'implementacion',
+                type: 'activity_io',
+                shortTitle: '20. Implementar una clase',
+                title: '20. Actividad: Implementar una clase',
+                categoryLabel: 'Implementación',
+                typeLabel: 'Actividad: Entradas y Salidas',
+                worker: { icon: 'worker', label: 'Ingeniero de componentes', placeholder: 'Trabajador' },
+                activity: { icon: 'activity', label: 'Implementar una clase', placeholder: 'Actividad' },
+                inputs: [
+                    { icon: 'design_class', label: 'Clase de diseño (diseñada)', placeholder: 'Clase diseño entrada' },
+                    { icon: 'interface', label: 'Interfaz (proporcionada por la clase de diseño)', placeholder: 'Interfaz entrada' }
+                ],
+                outputs: [
+                    { icon: 'component', label: 'Componente (implementado)', placeholder: 'Componente salida' }
+                ],
+                distractors: [
+                    'Arquitecto',
+                    'Integrador de sistemas',
+                    'Diseñar una clase',
+                    'Realizar prueba de unidad',
+                    'Clase del diseño (completa)',
+                    'Componente (unidades probadas)',
+                    'Interfaz (diseñado)',
+                    'Subsistema de implementación (implementado para una construcción)'
+                ],
+                hint: 'El Ingeniero de componentes transforma "Clase de diseño (diseñada)" e "Interfaz (proporcionada por la clase de diseño)" en "Componente (implementado)".'
+            },
+            {
+                id: 'diag-21',
+                evalNumber: 21,
+                group: 'implementacion',
+                type: 'activity_io',
+                shortTitle: '21. Prueba de unidad',
+                title: '21. Actividad: Realizar prueba de unidad',
+                categoryLabel: 'Implementación',
+                typeLabel: 'Actividad: Entradas y Salidas',
+                worker: { icon: 'worker', label: 'Ingeniero de componentes', placeholder: 'Trabajador' },
+                activity: { icon: 'activity', label: 'Realizar prueba de unidad', placeholder: 'Actividad' },
+                inputs: [
+                    { icon: 'component', label: 'Componente (implementado)', placeholder: 'Componente entrada' },
+                    { icon: 'interface', label: 'Interfaz', placeholder: 'Interfaz entrada' }
+                ],
+                outputs: [
+                    { icon: 'component', label: 'Componente (unidades probadas)', placeholder: 'Componente salida' }
+                ],
+                distractors: [
+                    'Integrador de sistemas',
+                    'Ingeniero de pruebas',
+                    'Implementar una clase',
+                    'Integrar sistema',
+                    'Componente (esbozado y, posiblemente, asignado a nodos)',
+                    'Clase de diseño (diseñada)',
+                    'Interfaz (diseñado)',
+                    'Plan de integración de construcciones'
+                ],
+                hint: 'El Ingeniero de componentes toma "Componente (implementado)" e "Interfaz" para producir "Componente (unidades probadas)".'
+            },
+            {
+                id: 'diag-22',
+                evalNumber: 22,
+                group: 'implementacion',
+                type: 'responsibilities',
+                shortTitle: '22. Trabajadores y Artefactos',
+                title: '22. Trabajadores y artefactos: Implementación (Fig. 10.1)',
+                categoryLabel: 'Implementación',
+                typeLabel: 'Responsabilidades (Trabajador → Artefactos)',
+                columns: [
+                    {
+                        flexWeight: 2,
+                        worker: { icon: 'worker', label: 'Arquitecto', placeholder: 'Trabajador 1' },
+                        artifacts: [
+                            { icon: 'package', label: 'Modelo de implementación', placeholder: 'Artefacto 1A' },
+                            { icon: 'document', label: 'Descripción de la arquitectura', placeholder: 'Artefacto 1B' },
+                            { icon: 'package', label: 'Modelo de despliegue', placeholder: 'Artefacto 1C' }
+                        ]
+                    },
+                    {
+                        flexWeight: 1,
+                        worker: { icon: 'worker', label: 'Integrador de sistema', placeholder: 'Trabajador 2' },
+                        artifacts: [
+                            { icon: 'document', label: 'Integración de sistema', placeholder: 'Artefacto 2' }
+                        ]
+                    },
+                    {
+                        flexWeight: 2,
+                        worker: { icon: 'worker', label: 'Ingeniero de componentes', placeholder: 'Trabajador 3' },
+                        artifacts: [
+                            { icon: 'component', label: 'Componente', placeholder: 'Artefacto 3A' },
+                            { icon: 'package', label: 'Implementación de subsistema', placeholder: 'Artefacto 3B' },
+                            { icon: 'interface', label: 'Interfaz', placeholder: 'Artefacto 3C' }
+                        ]
+                    }
+                ],
+                distractors: [
+                    'Analista de sistemas',
+                    'Ingeniero de casos de uso',
+                    'Modelo de diseño',
+                    'Modelo de análisis',
+                    'Clase de diseño',
+                    'Subsistema de diseño',
+                    'Plan de integración de construcciones',
+                    'Realización de caso de uso - diseño'
+                ],
+                hint: 'El Arquitecto es responsable de Modelo de implementación, Descripción de la arquitectura y Modelo de despliegue; el Integrador de sistema de Integración de sistema; y el Ingeniero de componentes de Componente, Implementación de subsistema e Interfaz.'
+            },
+
+            // --- GRUPO 5: PRUEBA (7 diagramas evaluables) ---
+            {
+                id: 'diag-23',
+                evalNumber: 23,
+                group: 'prueba',
+                type: 'activity_io',
+                shortTitle: '23. Planificar prueba',
+                title: '23. Actividad: Planear la prueba',
+                categoryLabel: 'Prueba',
+                typeLabel: 'Actividad: Entradas y Salidas',
+                worker: { icon: 'worker', label: 'Ingeniero de pruebas', placeholder: 'Trabajador' },
+                activity: { icon: 'activity', label: 'Planificar prueba', placeholder: 'Actividad' },
+                inputs: [
+                    { icon: 'document', label: 'Requisitos adicionales', placeholder: 'Documento entrada' },
+                    { icon: 'package', label: 'Modelo de casos de uso', placeholder: 'Paquete entrada' },
+                    { icon: 'package', label: 'Modelo de análisis', placeholder: 'Paquete entrada' },
+                    { icon: 'package', label: 'Modelo de diseño', placeholder: 'Paquete entrada' },
+                    { icon: 'package', label: 'Modelo de implementación', placeholder: 'Paquete entrada' },
+                    { icon: 'document', label: 'Descripción de arquitectura (vistas arquitectónicas de los modelos)', placeholder: 'Documento entrada' }
+                ],
+                outputs: [
+                    { icon: 'document', label: 'Plan de prueba', placeholder: 'Documento salida' }
+                ],
+                distractors: [
+                    'Ingeniero de pruebas de integración',
+                    'Ingeniero de componentes',
+                    'Diseñar prueba',
+                    'Evaluar prueba',
+                    'Modelo de prueba',
+                    'Caso de prueba',
+                    'Evaluación de prueba (para una iteración)',
+                    'Modelo de despliegue'
+                ],
+                hint: 'El Ingeniero de pruebas reúne los 4 modelos (Casos de uso, Análisis, Diseño, Implementación), Requisitos adicionales y Descripción de arquitectura (vistas arquitectónicas de los modelos) para generar el Plan de prueba.'
+            },
+            {
+                id: 'diag-24',
+                evalNumber: 24,
+                group: 'prueba',
+                type: 'activity_io',
+                shortTitle: '24. Diseñar prueba',
+                title: '24. Actividad: Diseñar la prueba',
+                categoryLabel: 'Prueba',
+                typeLabel: 'Actividad: Entradas y Salidas',
+                worker: { icon: 'worker', label: 'Ingeniero de pruebas', placeholder: 'Trabajador' },
+                activity: { icon: 'activity', label: 'Diseñar prueba', placeholder: 'Actividad' },
+                inputs: [
+                    { icon: 'document', label: 'Requisitos adicionales', placeholder: 'Documento entrada' },
+                    { icon: 'package', label: 'Modelo de casos de uso', placeholder: 'Paquete entrada' },
+                    { icon: 'package', label: 'Modelo de análisis', placeholder: 'Paquete entrada' },
+                    { icon: 'package', label: 'Modelo de diseño', placeholder: 'Paquete entrada' },
+                    { icon: 'package', label: 'Modelo de implementación', placeholder: 'Paquete entrada' },
+                    { icon: 'document', label: 'Descripción de arquitectura (vistas arquitectónicas de los modelos)', placeholder: 'Documento entrada' },
+                    { icon: 'document', label: 'Plan de prueba (estrategia de prueba y planificación)', placeholder: 'Documento entrada' }
+                ],
+                outputs: [
+                    { icon: 'test_case', label: 'Caso de prueba', placeholder: 'Caso prueba salida' },
+                    { icon: 'test_procedure', label: 'Procedimiento de prueba', placeholder: 'Procedimiento salida' }
+                ],
+                distractors: [
+                    'Ingeniero de componentes',
+                    'Ingeniero de pruebas de sistema',
+                    'Planificar prueba',
+                    'Implementar prueba',
+                    'Componente de prueba',
+                    'Defecto',
+                    'Modelo de prueba',
+                    'Evaluación de prueba (para una iteración)'
+                ],
+                hint: 'El Ingeniero de pruebas toma las mismas 6 entradas de planificación más el "Plan de prueba (estrategia de prueba y planificación)" para producir "Caso de prueba" y "Procedimiento de prueba".'
+            },
+            {
+                id: 'diag-25',
+                evalNumber: 25,
+                group: 'prueba',
+                type: 'activity_io',
+                shortTitle: '25. Implementar prueba',
+                title: '25. Actividad: Implementar la prueba',
+                categoryLabel: 'Prueba',
+                typeLabel: 'Actividad: Entradas y Salidas',
+                worker: { icon: 'worker', label: 'Ingeniero de componentes', placeholder: 'Trabajador' },
+                activity: { icon: 'activity', label: 'Implementar prueba', placeholder: 'Actividad' },
+                inputs: [
+                    { icon: 'test_case', label: 'Caso de prueba', placeholder: 'Caso prueba entrada' },
+                    { icon: 'test_procedure', label: 'Procedimiento de prueba', placeholder: 'Procedimiento entrada' },
+                    { icon: 'package', label: 'Modelo de implementación (construida para ser probada)', placeholder: 'Paquete entrada' }
+                ],
+                outputs: [
+                    { icon: 'component', label: 'Componente de prueba', placeholder: 'Componente salida' }
+                ],
+                distractors: [
+                    'Ingeniero de pruebas',
+                    'Ingeniero de pruebas de integración',
+                    'Diseñar prueba',
+                    'Realizar pruebas de integración',
+                    'Defecto',
+                    'Componente (implementado)',
+                    'Modelo de prueba',
+                    'Plan de prueba'
+                ],
+                hint: 'El Ingeniero de componentes automatiza la prueba tomando Caso de prueba, Procedimiento de prueba y Modelo de implementación (construida para ser probada) para generar "Componente de prueba".'
+            },
+            {
+                id: 'diag-26',
+                evalNumber: 26,
+                group: 'prueba',
+                type: 'activity_io',
+                shortTitle: '26. Pruebas integración',
+                title: '26. Actividad: Efectuar pruebas de integración',
+                categoryLabel: 'Prueba',
+                typeLabel: 'Actividad: Entradas y Salidas',
+                worker: { icon: 'worker', label: 'Ingeniero de pruebas de integración', placeholder: 'Trabajador' },
+                activity: { icon: 'activity', label: 'Realizar pruebas de integración', placeholder: 'Actividad' },
+                inputs: [
+                    { icon: 'test_case', label: 'Caso de prueba', placeholder: 'Caso prueba entrada' },
+                    { icon: 'test_procedure', label: 'Procedimiento de prueba', placeholder: 'Procedimiento entrada' },
+                    { icon: 'component', label: 'Componente de prueba', placeholder: 'Componente entrada' },
+                    { icon: 'package', label: 'Modelo de implementación (construida para ser probada)', placeholder: 'Paquete entrada' }
+                ],
+                outputs: [
+                    { icon: 'defect', label: 'Defecto', placeholder: 'Defecto salida' }
+                ],
+                distractors: [
+                    'Ingeniero de pruebas de sistema',
+                    'Ingeniero de pruebas',
+                    'Realizar prueba de sistema',
+                    'Implementar prueba',
+                    'Evaluación de prueba (para una iteración)',
+                    'Plan de prueba',
+                    'Modelo de implementación (construcción a probar)',
+                    'Componente (unidades probadas)'
+                ],
+                hint: 'El Ingeniero de pruebas de integración ejecuta las pruebas sobre "Modelo de implementación (construida para ser probada)" y registra cada "Defecto".'
+            },
+            {
+                id: 'diag-27',
+                evalNumber: 27,
+                group: 'prueba',
+                type: 'activity_io',
+                shortTitle: '27. Prueba de sistema',
+                title: '27. Actividad: Realizar la prueba de sistema',
+                categoryLabel: 'Prueba',
+                typeLabel: 'Actividad: Entradas y Salidas',
+                worker: { icon: 'worker', label: 'Ingeniero de pruebas de sistema', placeholder: 'Trabajador' },
+                activity: { icon: 'activity', label: 'Realizar prueba de sistema', placeholder: 'Actividad' },
+                inputs: [
+                    { icon: 'test_case', label: 'Caso de prueba', placeholder: 'Caso prueba entrada' },
+                    { icon: 'test_procedure', label: 'Procedimiento de prueba', placeholder: 'Procedimiento entrada' },
+                    { icon: 'component', label: 'Componente de prueba', placeholder: 'Componente entrada' },
+                    { icon: 'package', label: 'Modelo de implementación (construcción a probar)', placeholder: 'Paquete entrada' }
+                ],
+                outputs: [
+                    { icon: 'defect', label: 'Defecto', placeholder: 'Defecto salida' }
+                ],
+                distractors: [
+                    'Ingeniero de pruebas de integración',
+                    'Ingeniero de pruebas',
+                    'Realizar pruebas de integración',
+                    'Evaluar prueba',
+                    'Evaluación de prueba (para una iteración)',
+                    'Modelo de prueba',
+                    'Modelo de implementación (construida para ser probada)',
+                    'Plan de prueba'
+                ],
+                hint: '¡Ojo al detalle! En prueba de sistema la entrada es "Modelo de implementación (construcción a probar)" (mientras que en integración era "construida para ser probada").'
+            },
+            {
+                id: 'diag-28',
+                evalNumber: 28,
+                group: 'prueba',
+                type: 'activity_io',
+                shortTitle: '28. Evaluar prueba',
+                title: '28. Actividad: Evaluar la prueba',
+                categoryLabel: 'Prueba',
+                typeLabel: 'Actividad: Entradas y Salidas',
+                worker: { icon: 'worker', label: 'Ingeniero de pruebas', placeholder: 'Trabajador' },
+                activity: { icon: 'activity', label: 'Evaluar prueba', placeholder: 'Actividad' },
+                inputs: [
+                    { icon: 'document', label: 'Plan de prueba', placeholder: 'Documento entrada' },
+                    { icon: 'package', label: 'Modelo de prueba', placeholder: 'Paquete entrada' },
+                    { icon: 'defect', label: 'Defecto', placeholder: 'Defecto entrada' }
+                ],
+                outputs: [
+                    { icon: 'document', label: 'Evaluación de prueba (para una iteración)', placeholder: 'Documento salida' }
+                ],
+                distractors: [
+                    'Ingeniero de pruebas de sistema',
+                    'Ingeniero de componentes',
+                    'Planificar prueba',
+                    'Realizar prueba de sistema',
+                    'Caso de prueba',
+                    'Procedimiento de prueba',
+                    'Componente de prueba',
+                    'Modelo de implementación'
+                ],
+                hint: 'El Ingeniero de pruebas compara el Plan de prueba, el Modelo de prueba y cada Defecto encontrado para emitir "Evaluación de prueba (para una iteración)".'
+            },
+            {
+                id: 'diag-29',
+                evalNumber: 29,
+                group: 'prueba',
+                type: 'responsibilities',
+                shortTitle: '29. Trabajadores y Artefactos',
+                title: '29. Trabajadores y artefactos: Prueba (Fig. 11.1)',
+                categoryLabel: 'Prueba',
+                typeLabel: 'Responsabilidades (Trabajador → Artefactos)',
+                columns: [
+                    {
+                        flexWeight: 3.1,
+                        worker: { icon: 'worker', label: 'Ingeniero de pruebas', placeholder: 'Trabajador 1' },
+                        artifacts: [
+                            { icon: 'package', label: 'Modelo de pruebas', placeholder: 'Artefacto 1A' },
+                            { icon: 'test_case', label: 'Caso de pruebas', placeholder: 'Artefacto 1B' },
+                            { icon: 'test_procedure', label: 'Procedimiento de pruebas', placeholder: 'Artefacto 1C' },
+                            { icon: 'document', label: 'Evaluación de pruebas', placeholder: 'Artefacto 1D' },
+                            { icon: 'document', label: 'Plan de pruebas', placeholder: 'Artefacto 1E' }
+                        ]
+                    },
+                    {
+                        flexWeight: 1,
+                        worker: { icon: 'worker', label: 'Ingeniero de componentes', placeholder: 'Trabajador 2' },
+                        artifacts: [
+                            { icon: 'component', label: 'Componente de pruebas', placeholder: 'Artefacto 2' }
+                        ]
+                    },
+                    {
+                        flexWeight: 1.7,
+                        workers: [
+                            { icon: 'worker', label: 'Ingeniero de pruebas de integración', placeholder: 'Trabajador 3A' },
+                            { icon: 'worker', label: 'Ingeniero de pruebas de sistema', placeholder: 'Trabajador 3B' }
+                        ],
+                        artifacts: [
+                            { icon: 'defect', label: 'Defecto', placeholder: 'Artefacto 3' }
+                        ]
+                    }
+                ],
+                distractors: [
+                    'Arquitecto',
+                    'Integrador de sistemas',
+                    'Modelo de implementación',
+                    'Componente',
+                    'Requisitos adicionales',
+                    'Descripción de la arquitectura',
+                    'Clase de diseño',
+                    'Interfaz'
+                ],
+                hint: 'El Ingeniero de pruebas es responsable de 5 artefactos (Modelo, Caso, Procedimiento, Evaluación y Plan de pruebas); el Ingeniero de componentes de Componente de pruebas; y ambos ingenieros de pruebas (integración y sistema) de Defecto.'
+            },
+
+            // --- GRUPO 6: REFERENCIA DE SOLO LECTURA (5 Flujos de Trabajo Swimlanes) ---
+            {
+                id: 'ref-req-workflow',
+                readOnly: true,
+                group: 'referencia',
+                type: 'swimlanes_readonly',
+                shortTitle: 'Flujo: Requisitos',
+                title: 'Flujo de trabajo: Captura de requisitos (Swimlanes)',
+                categoryLabel: 'Referencia Visual · Solo Lectura',
+                typeLabel: 'Vista de referencia completa (sin arrastrar)',
+                viewBoxHeight: 460,
+                lanes: [
+                    {
+                        worker: { icon: 'worker', label: 'Analista de sistemas' },
+                        activities: [
+                            { x: 42, y: 12, label: 'Encontrar actores y casos de uso' },
+                            { x: 83, y: 12, label: 'Estructurar el modelo de casos de uso' }
+                        ]
+                    },
+                    {
+                        worker: { icon: 'worker', label: 'Arquitecto' },
+                        activities: [
+                            { x: 50, y: 37, label: 'Priorizar los casos de uso' }
+                        ]
+                    },
+                    {
+                        worker: { icon: 'worker', label: 'Especificador de casos de uso' },
+                        activities: [
+                            { x: 67, y: 62, label: 'Detallar un caso de uso' }
+                        ]
+                    },
+                    {
+                        worker: { icon: 'worker', label: 'Diseñador de interfaces de usuario' },
+                        activities: [
+                            { x: 75, y: 87, label: 'Prototipar la interfaz de usuario' }
+                        ]
+                    }
+                ],
+                arrows: [
+                    { x1: 445, y1: 94, x2: 478, y2: 136 },
+                    { x1: 540, y1: 205, x2: 625, y2: 250 },
+                    { x1: 710, y1: 248, x2: 832, y2: 100 },
+                    { x1: 695, y1: 328, x2: 725, y2: 365 }
+                ]
+            },
+            {
+                id: 'ref-ana-workflow',
+                readOnly: true,
+                group: 'referencia',
+                type: 'swimlanes_readonly',
+                shortTitle: 'Flujo: Análisis',
+                title: 'Flujo de trabajo: Análisis (Swimlanes)',
+                categoryLabel: 'Referencia Visual · Solo Lectura',
+                typeLabel: 'Vista de referencia completa (sin arrastrar)',
+                viewBoxHeight: 400,
+                lanes: [
+                    {
+                        worker: { icon: 'worker', label: 'Arquitecto' },
+                        activities: [
+                            { x: 36, y: 16, label: 'Análisis de la arquitectura' }
+                        ]
+                    },
+                    {
+                        worker: { icon: 'worker', label: 'Ingeniero de casos de uso' },
+                        activities: [
+                            { x: 52, y: 50, label: 'Analizar un caso de uso' }
+                        ]
+                    },
+                    {
+                        worker: { icon: 'worker', label: 'Ingeniero de componentes' },
+                        activities: [
+                            { x: 67, y: 83, label: 'Analizar una clase' },
+                            { x: 89, y: 83, label: 'Analizar un paquete' }
+                        ]
+                    }
+                ],
+                arrows: [
+                    { x1: 405, y1: 102, x2: 475, y2: 158 },
+                    { x1: 560, y1: 238, x2: 632, y2: 290 },
+                    { x1: 735, y1: 325, x2: 825, y2: 325 }
+                ]
+            },
+            {
+                id: 'ref-dis-workflow',
+                readOnly: true,
+                group: 'referencia',
+                type: 'swimlanes_readonly',
+                shortTitle: 'Flujo: Diseño',
+                title: 'Flujo de trabajo: Diseño (Swimlanes)',
+                categoryLabel: 'Referencia Visual · Solo Lectura',
+                typeLabel: 'Vista de referencia completa (sin arrastrar)',
+                viewBoxHeight: 400,
+                lanes: [
+                    {
+                        worker: { icon: 'worker', label: 'Arquitecto' },
+                        activities: [
+                            { x: 36, y: 16, label: 'Diseño de la arquitectura' }
+                        ]
+                    },
+                    {
+                        worker: { icon: 'worker', label: 'Ingeniero de casos de uso' },
+                        activities: [
+                            { x: 52, y: 50, label: 'Diseñar un caso de uso' }
+                        ]
+                    },
+                    {
+                        worker: { icon: 'worker', label: 'Ingeniero de componentes' },
+                        activities: [
+                            { x: 67, y: 83, label: 'Diseñar una clase' },
+                            { x: 89, y: 83, label: 'Diseñar un subsistema' }
+                        ]
+                    }
+                ],
+                arrows: [
+                    { x1: 405, y1: 102, x2: 475, y2: 158 },
+                    { x1: 560, y1: 238, x2: 632, y2: 290 },
+                    { x1: 735, y1: 325, x2: 825, y2: 325 }
+                ]
+            },
+            {
+                id: 'ref-imp-workflow',
+                readOnly: true,
+                group: 'referencia',
+                type: 'swimlanes_readonly',
+                shortTitle: 'Flujo: Implementación',
+                title: 'Flujo de trabajo: Implementación (Swimlanes)',
+                categoryLabel: 'Referencia Visual · Solo Lectura',
+                typeLabel: 'Vista de referencia completa (sin arrastrar)',
+                viewBoxHeight: 430,
+                lanes: [
+                    {
+                        worker: { icon: 'worker', label: 'Arquitecto' },
+                        activities: [
+                            { x: 34, y: 16, label: 'Implementación de la arquitectura' }
+                        ]
+                    },
+                    {
+                        worker: { icon: 'worker', label: 'Integrador de sistemas' },
+                        activities: [
+                            { x: 46, y: 50, label: 'Integrar sistema' }
+                        ]
+                    },
+                    {
+                        worker: { icon: 'worker', label: 'Ingeniero de componentes' },
+                        activities: [
+                            { x: 56, y: 83, label: 'Implementar un subsistema' },
+                            { x: 75, y: 83, label: 'Implementar una clase' },
+                            { x: 92, y: 83, label: 'Realizar prueba de unidad' }
+                        ]
+                    }
+                ],
+                arrows: [
+                    { x1: 375, y1: 112, x2: 430, y2: 170 },
+                    { x1: 485, y1: 255, x2: 535, y2: 315 },
+                    { x1: 632, y1: 355, x2: 682, y2: 355 },
+                    { x1: 815, y1: 355, x2: 855, y2: 355 }
+                ]
+            },
+            {
+                id: 'ref-pru-workflow',
+                readOnly: true,
+                group: 'referencia',
+                type: 'swimlanes_readonly',
+                shortTitle: 'Flujo: Prueba',
+                title: 'Flujo de trabajo: Prueba (Swimlanes)',
+                categoryLabel: 'Referencia Visual · Solo Lectura',
+                typeLabel: 'Vista de referencia completa (sin arrastrar)',
+                viewBoxHeight: 490,
+                lanes: [
+                    {
+                        worker: { icon: 'worker', label: 'Ingeniero de pruebas' },
+                        activities: [
+                            { x: 35, y: 12, label: 'Planificar prueba' },
+                            { x: 54, y: 12, label: 'Diseñar prueba' },
+                            { x: 90, y: 12, label: 'Evaluar prueba' }
+                        ]
+                    },
+                    {
+                        worker: { icon: 'worker', label: 'Ingeniero de componentes' },
+                        activities: [
+                            { x: 65, y: 37, label: 'Implementar prueba' }
+                        ]
+                    },
+                    {
+                        worker: { icon: 'worker', label: 'Ingeniero de pruebas de integración' },
+                        activities: [
+                            { x: 74, y: 62, label: 'Realizar pruebas de integración' }
+                        ]
+                    },
+                    {
+                        worker: { icon: 'worker', label: 'Ingeniero de pruebas de sistema' },
+                        activities: [
+                            { x: 83, y: 87, label: 'Realizar prueba de sistema' }
+                        ]
+                    }
+                ],
+                arrows: [
+                    { x1: 425, y1: 62, x2: 472, y2: 62 },
+                    { x1: 565, y1: 95, x2: 620, y2: 145 },
+                    { x1: 675, y1: 215, x2: 715, y2: 265 },
+                    { x1: 765, y1: 335, x2: 805, y2: 385 },
+                    { x1: 845, y1: 382, x2: 895, y2: 105 }
+                ]
+            }
+        ];
+
+        const EVALUABLE_DIAGRAMS = DIAGRAMS.filter(d => !d.readOnly);
+
+        const GLOBAL_EXTRA_DISTRACTORS = [
+            'Ingeniero de pruebas',
+            'Diseñador de sistemas',
+            'Analista de negocios',
+            'Modelo de diseño',
+            'Clase del diseño (terminada)',
+            'Realización de caso de uso - diseño',
+            'Subsistema del diseño',
+            'Especificar un caso de uso',
+            'Diseñar una clase',
+            'Diseñar un paquete',
+            'Descripción de la arquitectura (vista del modelo de diseño)'
+        ];
+
+        // =========================================================================
+        // 3. ESTADO DE LA APLICACIÓN
+        // =========================================================================
+        let currentDiagramIndex = 0;
+        let isHardMode = false;
+        let draggedChip = null;
+        let selectedChip = null;
+        const completedDiagrams = new Set();
+
+        // Referencias DOM
+        const groupReqBtn = document.getElementById('group-req-btn');
+        const groupAnaBtn = document.getElementById('group-ana-btn');
+        const groupDisBtn = document.getElementById('group-dis-btn');
+        const groupImpBtn = document.getElementById('group-imp-btn');
+        const groupPruBtn = document.getElementById('group-pru-btn');
+        const groupRefBtn = document.getElementById('group-ref-btn');
+        const tabsContainer = document.getElementById('diagram-tabs');
+        const leftDiagramPanel = document.getElementById('left-diagram-panel');
+        const rightBankPanel = document.getElementById('right-bank-panel');
+        const canvasViewport = document.getElementById('canvas-viewport');
+        const wordBank = document.getElementById('word-bank');
+        const feedbackBanner = document.getElementById('feedback-banner');
+        const remainingCounter = document.getElementById('remaining-counter');
+        const globalProgressBadge = document.getElementById('global-progress-badge');
+        const btnPrev = document.getElementById('btn-prev');
+        const btnNext = document.getElementById('btn-next');
+        const toggleHardMode = document.getElementById('toggle-hard-mode');
+
+        // =========================================================================
+        // 4. UTILIDADES Y NAVEGACIÓN AGRUPADA
+        // =========================================================================
+        function shuffleArray(array) {
+            const arr = [...array];
+            for (let i = arr.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [arr[i], arr[j]] = [arr[j], arr[i]];
+            }
+            return arr;
+        }
+
+        function updateProgressBadge() {
+            globalProgressBadge.textContent = `${completedDiagrams.size} / ${EVALUABLE_DIAGRAMS.length} evaluables dominados`;
+        }
+
+        function renderNavigation() {
+            const currentDiag = DIAGRAMS[currentDiagramIndex];
+            const grp = currentDiag.group;
+
+            const activeBtnClass = 'px-2 py-1 rounded-lg text-xs font-bold bg-slate-900 text-white shadow-2xs transition';
+            const inactiveBtnClass = 'px-2 py-1 rounded-lg text-xs font-semibold bg-white text-slate-600 border border-slate-200 hover:bg-slate-100 transition';
+
+            groupReqBtn.className = grp === 'requisitos' ? activeBtnClass : inactiveBtnClass;
+            groupAnaBtn.className = grp === 'analisis' ? activeBtnClass : inactiveBtnClass;
+            groupDisBtn.className = grp === 'diseno' ? activeBtnClass : inactiveBtnClass;
+            groupImpBtn.className = grp === 'implementacion' ? activeBtnClass : inactiveBtnClass;
+            groupPruBtn.className = grp === 'prueba' ? activeBtnClass : inactiveBtnClass;
+
+            groupRefBtn.className = grp === 'referencia'
+                ? 'px-2 py-1 rounded-lg text-xs font-bold bg-indigo-700 text-white shadow-2xs transition flex items-center gap-1'
+                : 'px-2 py-1 rounded-lg text-xs font-semibold bg-indigo-50 text-indigo-700 border border-indigo-200 hover:bg-indigo-100 transition flex items-center gap-1';
+
+            tabsContainer.innerHTML = '';
+            DIAGRAMS.forEach((diag, idx) => {
+                if (diag.group !== grp) return;
+
+                const btn = document.createElement('button');
+                const active = idx === currentDiagramIndex;
+                const done = completedDiagrams.has(diag.id);
+
+                if (diag.readOnly) {
+                    btn.className = active
+                        ? 'px-2 py-0.5 rounded-lg text-xs font-bold bg-indigo-600 text-white shadow-2xs transition flex items-center gap-1.5'
+                        : 'px-2 py-0.5 rounded-lg text-xs font-medium bg-white text-indigo-800 border border-indigo-200 hover:bg-indigo-50 transition flex items-center gap-1.5';
+                    btn.innerHTML = `<span>${diag.shortTitle}</span><span class="px-1.5 py-0.2 bg-indigo-100 text-indigo-800 text-[10px] font-bold rounded">Solo lectura</span>`;
+                } else {
+                    btn.className = active
+                        ? 'px-2 py-0.5 rounded-lg text-xs font-bold bg-blue-600 text-white shadow-2xs transition flex items-center gap-1.5'
+                        : 'px-2 py-0.5 rounded-lg text-xs font-medium bg-white text-slate-700 border border-slate-200 hover:bg-slate-100 transition flex items-center gap-1.5';
+                    const checkDot = done
+                        ? `<span class="w-2 h-2 rounded-full ${active ? 'bg-emerald-300' : 'bg-emerald-500'}" title="Completado correctamente"></span>`
+                        : '';
+                    btn.innerHTML = `${checkDot}<span>${diag.shortTitle}</span>`;
+                }
+
+                btn.addEventListener('click', () => loadDiagram(idx));
+                tabsContainer.appendChild(btn);
+            });
+
+            btnPrev.disabled = currentDiagramIndex === 0;
+            btnNext.disabled = currentDiagramIndex === DIAGRAMS.length - 1;
+        }
+
+        // =========================================================================
+        // 5. RENDERIZADORES DE DIAGRAMAS (EVALUABLES Y REFERENCIA SOLO LECTURA)
+        // =========================================================================
+        function createDropzoneHTML(expectedLabel, placeholder, widthClass = 'w-48') {
+            return `
+                <div class="dropzone ${widthClass} rounded-lg border-2 border-dashed border-slate-400 bg-white/95 px-2 py-1 flex items-center justify-center text-center shadow-2xs"
+                     data-expected="${expectedLabel.replace(/"/g, '&quot;')}">
+                    <span class="placeholder-text text-[11px] text-slate-400 pointer-events-none leading-tight">${placeholder}</span>
+                </div>
+            `;
+        }
+
+        // TIPO A: Actividad Entrada -> Centro -> Salida
+        function renderActivityIODiagram(diag) {
+            const maxItems = Math.max(diag.inputs.length, diag.outputs.length);
+            const height = maxItems >= 7 ? 650 : (maxItems === 6 ? 580 : (maxItems === 5 ? 520 : (maxItems === 4 ? 450 : 395)));
+            const gearCenterY = Math.round(height * 0.58);
+            const gearLeftX = 425;
+            const gearRightX = 575;
+            const inputX = 250;
+            const outputX = 755;
+
+            let arrowsSVG = '';
+            diag.inputs.forEach((_, i) => {
+                const step = height / (diag.inputs.length + 1);
+                const startY = Math.round(step * (i + 1)) - 8;
+                const endY = gearCenterY + Math.round((i - (diag.inputs.length - 1) / 2) * (maxItems >= 6 ? 10 : 14));
+                arrowsSVG += `<line x1="${inputX}" y1="${startY}" x2="${gearLeftX}" y2="${endY}" stroke="#1e293b" stroke-width="2" stroke-dasharray="6,5" marker-end="url(#arrowhead)" />`;
+            });
+
+            diag.outputs.forEach((_, j) => {
+                const step = height / (diag.outputs.length + 1);
+                const endY = Math.round(step * (j + 1)) - 8;
+                const startY = gearCenterY + Math.round((j - (diag.outputs.length - 1) / 2) * 14);
+                arrowsSVG += `<line x1="${gearRightX}" y1="${startY}" x2="${outputX}" y2="${endY}" stroke="#1e293b" stroke-width="2" stroke-dasharray="6,5" marker-end="url(#arrowhead)" />`;
+            });
+
+            const inputsHTML = diag.inputs.map(inp => `
+                <div class="flex flex-col items-center">
+                    ${UML_ICONS[inp.icon]}
+                    ${createDropzoneHTML(inp.label, inp.placeholder, 'w-52')}
+                </div>
+            `).join('');
+
+            const outputsHTML = diag.outputs.map(out => `
+                <div class="flex flex-col items-center">
+                    ${UML_ICONS[out.icon]}
+                    ${createDropzoneHTML(out.label, out.placeholder, 'w-52')}
+                </div>
+            `).join('');
+
+            canvasViewport.innerHTML = `
+                <div class="w-full min-w-[680px] max-w-4xl mx-auto relative bg-white" style="height: ${height}px;">
+                    <svg class="absolute inset-0 w-full h-full pointer-events-none z-0" viewBox="0 0 1000 ${height}" preserveAspectRatio="none">
+                        <defs>
+                            <marker id="arrowhead" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto">
+                                <path d="M 1 1.5 L 9.5 5.5 L 1 9.5" fill="none" stroke="#1e293b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </marker>
+                        </defs>
+                        <line x1="355" y1="8" x2="355" y2="${height - 8}" stroke="#94a3b8" stroke-width="2" stroke-dasharray="7,5,2,5" />
+                        <line x1="645" y1="8" x2="645" y2="${height - 8}" stroke="#94a3b8" stroke-width="2" stroke-dasharray="7,5,2,5" />
+                        ${arrowsSVG}
+                    </svg>
+
+                    <div class="relative z-10 grid grid-cols-3 h-full">
+                        <div class="flex flex-col justify-around py-1.5 pr-3">${inputsHTML}</div>
+                        <div class="flex flex-col items-center justify-between py-4 px-2">
+                            <div class="flex flex-col items-center">
+                                ${UML_ICONS[diag.worker.icon]}
+                                ${createDropzoneHTML(diag.worker.label, diag.worker.placeholder, 'w-48')}
+                            </div>
+                            <div class="flex flex-col items-center mb-8">
+                                ${UML_ICONS[diag.activity.icon]}
+                                ${createDropzoneHTML(diag.activity.label, diag.activity.placeholder, 'w-52')}
+                            </div>
+                        </div>
+                        <div class="flex flex-col justify-around py-1.5 pl-3">${outputsHTML}</div>
+                    </div>
+                </div>
+            `;
+        }
+
+        // TIPO B: Responsabilidades Trabajador -> Artefactos
+        function renderResponsibilitiesDiagram(diag) {
+            const totalCols = diag.columns.length;
+            const colsHTML = diag.columns.map(col => {
+                const artCount = col.artifacts.length;
+                const workerList = col.workers ? col.workers : [col.worker];
+                let arrowsSVG = '';
+
+                if (workerList.length === 2 && artCount === 1) {
+                    arrowsSVG = `
+                        <line x1="85" y1="6" x2="142" y2="96" stroke="#1e293b" stroke-width="2" marker-end="url(#resp-arrow)" />
+                        <line x1="215" y1="6" x2="158" y2="96" stroke="#1e293b" stroke-width="2" marker-end="url(#resp-arrow)" />
+                    `;
+                } else if (artCount === 5) {
+                    arrowsSVG = `
+                        <line x1="115" y1="6" x2="28" y2="96" stroke="#1e293b" stroke-width="2" marker-end="url(#resp-arrow)" />
+                        <line x1="132" y1="6" x2="88" y2="96" stroke="#1e293b" stroke-width="2" marker-end="url(#resp-arrow)" />
+                        <line x1="150" y1="6" x2="150" y2="96" stroke="#1e293b" stroke-width="2" marker-end="url(#resp-arrow)" />
+                        <line x1="168" y1="6" x2="212" y2="96" stroke="#1e293b" stroke-width="2" marker-end="url(#resp-arrow)" />
+                        <line x1="185" y1="6" x2="272" y2="96" stroke="#1e293b" stroke-width="2" marker-end="url(#resp-arrow)" />
+                    `;
+                } else if (artCount === 3) {
+                    arrowsSVG = `
+                        <line x1="120" y1="6" x2="48" y2="96" stroke="#1e293b" stroke-width="2" marker-end="url(#resp-arrow)" />
+                        <line x1="150" y1="6" x2="150" y2="96" stroke="#1e293b" stroke-width="2" marker-end="url(#resp-arrow)" />
+                        <line x1="180" y1="6" x2="252" y2="96" stroke="#1e293b" stroke-width="2" marker-end="url(#resp-arrow)" />
+                    `;
+                } else if (artCount === 2) {
+                    arrowsSVG = `
+                        <line x1="132" y1="6" x2="72" y2="96" stroke="#1e293b" stroke-width="2" marker-end="url(#resp-arrow)" />
+                        <line x1="168" y1="6" x2="228" y2="96" stroke="#1e293b" stroke-width="2" marker-end="url(#resp-arrow)" />
+                    `;
+                } else {
+                    arrowsSVG = `
+                        <line x1="150" y1="6" x2="150" y2="96" stroke="#1e293b" stroke-width="2" marker-end="url(#resp-arrow)" />
+                    `;
+                }
+
+                const dzWidth = artCount >= 5 ? 'w-24' : (artCount === 3 ? 'w-28' : (totalCols === 3 ? 'w-32' : 'w-36'));
+
+                const workersHTML = workerList.map(w => `
+                    <div class="flex flex-col items-center">
+                        ${UML_ICONS[w.icon]}
+                        ${createDropzoneHTML(w.label, w.placeholder, workerList.length > 1 ? 'w-36' : (totalCols === 3 ? 'w-44' : 'w-40'))}
+                    </div>
+                `).join('');
+
+                const artifactsHTML = col.artifacts.map(art => `
+                    <div class="flex flex-col items-center">
+                        ${UML_ICONS[art.icon]}
+                        ${createDropzoneHTML(art.label, art.placeholder, dzWidth)}
+                    </div>
+                `).join('');
+
+                return `
+                    <div class="flex flex-col items-center px-1" style="flex: ${col.flexWeight};">
+                        <div class="w-full flex items-start justify-around gap-1">
+                            ${workersHTML}
+                        </div>
+
+                        <div class="relative w-full h-24 flex items-center justify-center my-1">
+                            <svg class="w-full h-full pointer-events-none" viewBox="0 0 300 105" preserveAspectRatio="none">
+                                <defs>
+                                    <marker id="resp-arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+                                        <path d="M 1 1.5 L 8.5 5 L 1 8.5" fill="none" stroke="#1e293b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </marker>
+                                </defs>
+                                ${arrowsSVG}
+                            </svg>
+                            <span class="absolute bg-white/95 px-2 py-0.5 rounded text-[11px] font-semibold text-slate-700 border border-slate-200/80 shadow-2xs">
+                                responsable de
+                            </span>
+                        </div>
+
+                        <div class="w-full flex items-start justify-around gap-1">
+                            ${artifactsHTML}
+                        </div>
+                    </div>
+                `;
+            }).join('');
+
+            canvasViewport.innerHTML = `
+                <div class="w-full min-w-[780px] max-w-5xl mx-auto py-2 flex items-start justify-between gap-1">
+                    ${colsHTML}
+                </div>
+            `;
+        }
+
+        // TIPO C: Flujos de Trabajo en Calles Horizontales — SOLO LECTURA / REFERENCIA VISUAL
+        function renderReadOnlySwimlanesDiagram(diag) {
+            const vh = diag.viewBoxHeight || 460;
+            const laneCount = diag.lanes.length;
+            const laneHeightPct = 100 / laneCount;
+
+            let dividersSVG = '';
+            for (let i = 1; i < laneCount; i++) {
+                const yPos = Math.round((vh / laneCount) * i);
+                dividersSVG += `<line x1="20" y1="${yPos}" x2="980" y2="${yPos}" stroke="#94a3b8" stroke-width="2" stroke-dasharray="8,6" />`;
+            }
+
+            const arrowsSVG = diag.arrows.map(a =>
+                `<line x1="${a.x1}" y1="${a.y1}" x2="${a.x2}" y2="${a.y2}" stroke="#1e293b" stroke-width="2" marker-end="url(#solid-arrow)" />`
+            ).join('');
+
+            const workersHTML = diag.lanes.map((lane, idx) => {
+                const topCenterPct = (idx + 0.5) * laneHeightPct;
+                return `
+                    <div class="absolute left-4 -translate-y-1/2 flex flex-col items-center z-10" style="top: ${topCenterPct}%;">
+                        ${UML_ICONS[lane.worker.icon]}
+                        <div class="px-3 py-1 rounded-lg bg-slate-900 text-white text-xs font-bold text-center shadow-2xs max-w-[190px] leading-tight">
+                            ${lane.worker.label}
+                        </div>
+                    </div>
+                `;
+            }).join('');
+
+            let activitiesHTML = '';
+            diag.lanes.forEach(lane => {
+                lane.activities.forEach(act => {
+                    activitiesHTML += `
+                        <div class="absolute -translate-x-1/2 -translate-y-1/2 flex flex-col items-center z-10" style="left: ${act.x}%; top: ${act.y}%;">
+                            ${UML_ICONS.activity}
+                            <div class="px-3 py-1 rounded-lg bg-white border border-slate-300 text-slate-900 text-xs font-semibold text-center shadow-2xs max-w-[195px] leading-tight">
+                                ${act.label}
+                            </div>
+                        </div>
+                    `;
+                });
+            });
+
+            canvasViewport.innerHTML = `
+                <div class="w-full flex flex-col items-center gap-3">
+                    <div class="w-full max-w-4xl bg-indigo-50/90 border border-indigo-200 rounded-xl px-4 py-2 flex items-center justify-between gap-3 text-xs text-indigo-950">
+                        <div class="flex items-center gap-2">
+                            <span class="px-2 py-0.5 bg-indigo-600 text-white font-bold rounded text-[10px] uppercase tracking-wider">Solo lectura · Referencia</span>
+                            <span>Este diagrama muestra la secuencia general de trabajadores y actividades del flujo para repaso rápido (no requiere arrastrar etiquetas).</span>
+                        </div>
+                    </div>
+
+                    <div class="w-full min-w-[780px] max-w-4xl mx-auto relative bg-white rounded-xl border border-slate-200 shadow-2xs" style="height: ${vh}px;">
+                        <svg class="absolute inset-0 w-full h-full pointer-events-none z-0" viewBox="0 0 1000 ${vh}" preserveAspectRatio="none">
+                            <defs>
+                                <marker id="solid-arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+                                    <path d="M 1 1.5 L 8.5 5 L 1 8.5" fill="none" stroke="#1e293b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </marker>
+                            </defs>
+                            ${dividersSVG}
+                            ${arrowsSVG}
+                        </svg>
+                        ${workersHTML}
+                        ${activitiesHTML}
+                    </div>
+                </div>
+            `;
+        }
+
+        // Controlador principal de carga de diagrama
+        function loadDiagram(index) {
+            currentDiagramIndex = index;
+            const diag = DIAGRAMS[index];
+
+            clearSelection();
+            feedbackBanner.classList.add('hidden');
+            renderNavigation();
+
+            if (diag.readOnly) {
+                leftDiagramPanel.className = 'w-full bg-white rounded-2xl border border-slate-200 shadow-xs p-2.5 sm:p-3 flex flex-col min-h-0';
+                rightBankPanel.classList.add('hidden');
+                document.getElementById('diagram-badge').textContent = 'Referencia Visual';
+                document.getElementById('diagram-badge').className = 'px-2 py-0.5 bg-indigo-100 text-indigo-800 text-[11px] font-bold rounded-md';
+            } else {
+                leftDiagramPanel.className = 'w-full md:w-[68%] bg-white rounded-2xl border border-slate-200 shadow-xs p-2.5 sm:p-3 flex flex-col min-h-0';
+                rightBankPanel.classList.remove('hidden');
+                document.getElementById('diagram-badge').textContent = `Evaluable ${diag.evalNumber} de ${EVALUABLE_DIAGRAMS.length}`;
+                document.getElementById('diagram-badge').className = 'px-2 py-0.5 bg-blue-100 text-blue-800 text-[11px] font-bold rounded-md';
+            }
+
+            document.getElementById('diagram-category-badge').textContent = diag.categoryLabel;
+            document.getElementById('diagram-heading').textContent = diag.title;
+            document.getElementById('diagram-type-label').textContent = diag.typeLabel;
+
+            if (diag.type === 'activity_io') {
+                renderActivityIODiagram(diag);
+            } else if (diag.type === 'responsibilities') {
+                renderResponsibilitiesDiagram(diag);
+            } else if (diag.type === 'swimlanes_readonly') {
+                renderReadOnlySwimlanesDiagram(diag);
+            }
+
+            if (!diag.readOnly) {
+                attachDropzoneEvents();
+                populateWordBank();
+                updateCounter();
+            }
+        }
+
+        // =========================================================================
+        // 6. BANCO DE ETIQUETAS LATERAL
+        // =========================================================================
+        function extractValidLabels(diag) {
+            if (diag.type === 'activity_io') {
+                return [
+                    diag.worker.label,
+                    diag.activity.label,
+                    ...diag.inputs.map(i => i.label),
+                    ...diag.outputs.map(o => o.label)
+                ];
+            } else if (diag.type === 'responsibilities') {
+                const list = [];
+                diag.columns.forEach(c => {
+                    if (c.workers) {
+                        c.workers.forEach(w => list.push(w.label));
+                    } else if (c.worker) {
+                        list.push(c.worker.label);
+                    }
+                    c.artifacts.forEach(a => list.push(a.label));
+                });
+                return list;
+            }
+            return [];
+        }
+
+        function buildBankLabels() {
+            const diag = DIAGRAMS[currentDiagramIndex];
+
+            if (!isHardMode) {
+                const validLabels = extractValidLabels(diag);
+                return Array.from(new Set([...validLabels, ...diag.distractors]));
+            } else {
+                const unifiedSet = new Set();
+                EVALUABLE_DIAGRAMS.forEach(d => {
+                    extractValidLabels(d).forEach(lbl => unifiedSet.add(lbl));
+                    d.distractors.forEach(dist => unifiedSet.add(dist));
+                });
+                GLOBAL_EXTRA_DISTRACTORS.forEach(dist => unifiedSet.add(dist));
+                return Array.from(unifiedSet);
+            }
+        }
+
+        function populateWordBank() {
+            wordBank.innerHTML = '';
+            const diag = DIAGRAMS[currentDiagramIndex];
+            const validCount = new Set(extractValidLabels(diag)).size;
+            const labels = shuffleArray(buildBankLabels());
+
+            document.getElementById('bank-title').textContent = isHardMode
+                ? `Banco Unificado (${labels.length})`
+                : `Banco (${validCount} + ${labels.length - validCount} trampa)`;
+
+            labels.forEach((text, idx) => {
+                wordBank.appendChild(createChipElement(text, `chip-${currentDiagramIndex}-${idx}`));
+            });
+        }
+
+        function createChipElement(text, id) {
+            const chip = document.createElement('div');
+            chip.id = id;
+            chip.draggable = true;
+            chip.dataset.text = text;
+            chip.className = 'draggable-chip px-2 py-1 bg-white border border-slate-300 rounded-lg shadow-2xs text-[11px] font-medium text-slate-800 hover:border-blue-400 hover:bg-blue-50/40 text-center leading-tight';
+            chip.textContent = text;
+
+            chip.addEventListener('dragstart', (e) => {
+                draggedChip = chip;
+                chip.classList.add('dragging');
+                clearSelection();
+                e.dataTransfer.setData('text/plain', id);
+                e.dataTransfer.effectAllowed = 'move';
+            });
+
+            chip.addEventListener('dragend', () => {
+                chip.classList.remove('dragging');
+                draggedChip = null;
+            });
+
+            chip.addEventListener('click', (e) => {
+                e.stopPropagation();
+                clearValidationStyles();
+
+                if (chip.parentElement && chip.parentElement.classList.contains('dropzone')) {
+                    returnChipToBank(chip);
+                    updateCounter();
+                    return;
+                }
+
+                if (selectedChip === chip) {
+                    clearSelection();
+                } else {
+                    clearSelection();
+                    selectedChip = chip;
+                    chip.classList.add('selected-chip');
+                    highlightEmptyDropzones(true);
+                }
+            });
+
+            chip.addEventListener('dblclick', (e) => {
+                e.stopPropagation();
+                if (chip.parentElement && chip.parentElement.classList.contains('dropzone')) {
+                    returnChipToBank(chip);
+                    clearValidationStyles();
+                    updateCounter();
+                }
+            });
+
+            return chip;
+        }
+
+        // =========================================================================
+        // 7. INTERACCIÓN DROPZONES Y VALIDACIÓN
+        // =========================================================================
+        function getDropzones() {
+            return document.querySelectorAll('.dropzone');
+        }
+
+        function clearSelection() {
+            if (selectedChip) {
+                selectedChip.classList.remove('selected-chip');
+                selectedChip = null;
+            }
+            highlightEmptyDropzones(false);
+        }
+
+        function highlightEmptyDropzones(active) {
+            getDropzones().forEach(dz => {
+                if (active && !dz.querySelector('.draggable-chip')) {
+                    dz.classList.add('highlight-target');
+                } else {
+                    dz.classList.remove('highlight-target');
+                }
+            });
+        }
+
+        function returnChipToBank(chip) {
+            const parentDz = chip.parentElement;
+            wordBank.appendChild(chip);
+            chip.classList.remove('w-full', 'border-transparent', 'shadow-none', 'bg-transparent', 'py-0.5');
+            chip.classList.add('bg-white', 'border-slate-300', 'shadow-2xs', 'py-1');
+            if (parentDz && parentDz.classList.contains('dropzone')) {
+                togglePlaceholder(parentDz, true);
+            }
+        }
+
+        function togglePlaceholder(dz, show) {
+            const placeholder = dz.querySelector('.placeholder-text');
+            if (placeholder) {
+                placeholder.style.display = show ? 'inline' : 'none';
+            }
+        }
+
+        function placeChipInDropzone(chip, targetDz) {
+            clearValidationStyles();
+            const sourceParent = chip.parentElement;
+            const existingChip = targetDz.querySelector('.draggable-chip');
+
+            if (existingChip && existingChip !== chip) {
+                if (sourceParent && sourceParent.classList.contains('dropzone')) {
+                    sourceParent.appendChild(existingChip);
+                    togglePlaceholder(sourceParent, false);
+                } else {
+                    returnChipToBank(existingChip);
+                }
+            } else if (sourceParent && sourceParent.classList.contains('dropzone') && sourceParent !== targetDz) {
+                togglePlaceholder(sourceParent, true);
+            }
+
+            targetDz.appendChild(chip);
+            togglePlaceholder(targetDz, false);
+            chip.classList.remove('bg-white', 'border-slate-300', 'shadow-2xs', 'py-1');
+            chip.classList.add('w-full', 'bg-transparent', 'border-transparent', 'shadow-none', 'py-0.5');
+            clearSelection();
+            updateCounter();
+        }
+
+        function attachDropzoneEvents() {
+            getDropzones().forEach(dz => {
+                dz.addEventListener('dragover', (e) => {
+                    e.preventDefault();
+                    e.dataTransfer.dropEffect = 'move';
+                    dz.classList.add('drag-over');
+                });
+
+                dz.addEventListener('dragleave', () => {
+                    dz.classList.remove('drag-over');
+                });
+
+                dz.addEventListener('drop', (e) => {
+                    e.preventDefault();
+                    dz.classList.remove('drag-over');
+                    if (draggedChip) {
+                        placeChipInDropzone(draggedChip, dz);
+                    }
+                });
+
+                dz.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    if (selectedChip) {
+                        placeChipInDropzone(selectedChip, dz);
+                    }
+                });
+            });
+        }
+
+        wordBank.addEventListener('dragover', (e) => {
+            e.preventDefault();
+            e.dataTransfer.dropEffect = 'move';
+            wordBank.classList.add('bg-blue-50/50', 'border-blue-300');
+        });
+
+        wordBank.addEventListener('dragleave', () => {
+            wordBank.classList.remove('bg-blue-50/50', 'border-blue-300');
+        });
+
+        wordBank.addEventListener('drop', (e) => {
+            e.preventDefault();
+            wordBank.classList.remove('bg-blue-50/50', 'border-blue-300');
+            if (draggedChip && draggedChip.parentElement !== wordBank) {
+                returnChipToBank(draggedChip);
+                clearValidationStyles();
+                updateCounter();
+            }
+        });
+
+        document.addEventListener('click', () => clearSelection());
+
+        function updateCounter() {
+            const dzs = getDropzones();
+            let filled = 0;
+            dzs.forEach(dz => {
+                if (dz.querySelector('.draggable-chip')) filled++;
+            });
+            const missing = dzs.length - filled;
+            if (missing === 0) {
+                remainingCounter.textContent = '¡Listo para verificar!';
+                remainingCounter.className = 'text-[11px] font-semibold bg-blue-100 text-blue-700 px-2.5 py-0.5 rounded-full shrink-0';
+            } else {
+                remainingCounter.textContent = `${missing} pendiente${missing > 1 ? 's' : ''}`;
+                remainingCounter.className = 'text-[11px] font-semibold bg-slate-100 text-slate-600 px-2.5 py-0.5 rounded-full shrink-0';
+            }
+        }
+
+        function clearValidationStyles() {
+            getDropzones().forEach(dz => dz.classList.remove('correct', 'incorrect'));
+            feedbackBanner.classList.add('hidden');
+        }
+
+        // =========================================================================
+        // 8. EVENTOS DE BOTONES DE CONTROL
+        // =========================================================================
+        document.getElementById('btn-verify').addEventListener('click', () => {
+            const diag = DIAGRAMS[currentDiagramIndex];
+            if (diag.readOnly) return;
+
+            clearSelection();
+            const dzs = getDropzones();
+            let correctCount = 0;
+            let emptyCount = 0;
+
+            dzs.forEach(dz => {
+                dz.classList.remove('correct', 'incorrect');
+                const chip = dz.querySelector('.draggable-chip');
+                if (!chip) {
+                    emptyCount++;
+                    dz.classList.add('incorrect');
+                } else if (chip.dataset.text === dz.dataset.expected) {
+                    correctCount++;
+                    dz.classList.add('correct');
+                } else {
+                    dz.classList.add('incorrect');
+                }
+            });
+
+            const total = dzs.length;
+            const feedbackTitle = document.getElementById('feedback-title');
+            const feedbackDesc = document.getElementById('feedback-desc');
+            const scoreBadge = document.getElementById('score-badge');
+
+            feedbackBanner.classList.remove('hidden');
+            scoreBadge.textContent = `${correctCount}/${total}`;
+
+            if (correctCount === total) {
+                completedDiagrams.add(diag.id);
+                updateProgressBadge();
+                renderNavigation();
+
+                feedbackBanner.className = 'shrink-0 rounded-xl p-2.5 border border-green-300 bg-green-50 text-green-900 text-xs';
+                scoreBadge.className = 'px-2 py-0.5 rounded-full font-bold text-[11px] bg-green-600 text-white shrink-0';
+                feedbackTitle.textContent = '¡Diagrama resuelto al 100%!';
+                feedbackDesc.textContent = 'Todos los trabajadores, actividades y artefactos están en su lugar exacto.';
+            } else {
+                feedbackBanner.className = 'shrink-0 rounded-xl p-2.5 border border-amber-300 bg-amber-50 text-amber-900 text-xs';
+                scoreBadge.className = 'px-2 py-0.5 rounded-full font-bold text-[11px] bg-amber-600 text-white shrink-0';
+                feedbackTitle.textContent = emptyCount > 0 ? 'Faltan casillas o hay errores' : 'Revisá las casillas en rojo';
+                feedbackDesc.textContent = `Pista: ${diag.hint}`;
+            }
+        });
+
+        document.getElementById('btn-clear').addEventListener('click', () => {
+            clearSelection();
+            clearValidationStyles();
+            getDropzones().forEach(dz => {
+                const chip = dz.querySelector('.draggable-chip');
+                if (chip) returnChipToBank(chip);
+            });
+            updateCounter();
+        });
+
+        document.getElementById('btn-shuffle').addEventListener('click', () => {
+            loadDiagram(currentDiagramIndex);
+        });
+
+        document.getElementById('btn-solution').addEventListener('click', () => {
+            const diag = DIAGRAMS[currentDiagramIndex];
+            if (diag.readOnly) return;
+
+            loadDiagram(currentDiagramIndex);
+            getDropzones().forEach(dz => {
+                const expectedText = dz.dataset.expected;
+                const matchingChip = Array.from(wordBank.children).find(c => c.dataset.text === expectedText);
+                if (matchingChip) {
+                    placeChipInDropzone(matchingChip, dz);
+                    dz.classList.add('correct');
+                }
+            });
+            feedbackBanner.classList.add('hidden');
+        });
+
+        // Navegación entre los 4 grupos
+        groupReqBtn.addEventListener('click', () => {
+            if (DIAGRAMS[currentDiagramIndex].group !== 'requisitos') {
+                loadDiagram(0);
+            }
+        });
+
+        groupAnaBtn.addEventListener('click', () => {
+            if (DIAGRAMS[currentDiagramIndex].group !== 'analisis') {
+                const idx = DIAGRAMS.findIndex(d => d.group === 'analisis');
+                loadDiagram(idx !== -1 ? idx : 0);
+            }
+        });
+
+        groupDisBtn.addEventListener('click', () => {
+            if (DIAGRAMS[currentDiagramIndex].group !== 'diseno') {
+                const idx = DIAGRAMS.findIndex(d => d.group === 'diseno');
+                loadDiagram(idx !== -1 ? idx : 0);
+            }
+        });
+
+        groupImpBtn.addEventListener('click', () => {
+            if (DIAGRAMS[currentDiagramIndex].group !== 'implementacion') {
+                const idx = DIAGRAMS.findIndex(d => d.group === 'implementacion');
+                loadDiagram(idx !== -1 ? idx : 0);
+            }
+        });
+
+        groupPruBtn.addEventListener('click', () => {
+            if (DIAGRAMS[currentDiagramIndex].group !== 'prueba') {
+                const idx = DIAGRAMS.findIndex(d => d.group === 'prueba');
+                loadDiagram(idx !== -1 ? idx : 0);
+            }
+        });
+
+        groupRefBtn.addEventListener('click', () => {
+            if (DIAGRAMS[currentDiagramIndex].group !== 'referencia') {
+                const idx = DIAGRAMS.findIndex(d => d.group === 'referencia');
+                loadDiagram(idx !== -1 ? idx : 0);
+            }
+        });
+
+        btnPrev.addEventListener('click', () => {
+            if (currentDiagramIndex > 0) loadDiagram(currentDiagramIndex - 1);
+        });
+
+        btnNext.addEventListener('click', () => {
+            if (currentDiagramIndex < DIAGRAMS.length - 1) loadDiagram(currentDiagramIndex + 1);
+        });
+
+        toggleHardMode.addEventListener('change', (e) => {
+            isHardMode = e.target.checked;
+            loadDiagram(currentDiagramIndex);
+        });
+
+        // Inicialización
+        window.addEventListener('DOMContentLoaded', () => {
+            updateProgressBadge();
+            loadDiagram(0);
+        });
+    </script>
+</body>
+</html>

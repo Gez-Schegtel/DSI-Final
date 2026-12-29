@@ -531,3 +531,25 @@ fuente: Relato de un final; «Apunte Diseño (Final)»
 - [ ] Cada proceso del DFD se convierte en un programa
 - [ ] Cada procesador ejecuta un solo programa
 > La estructura de módulos de cada programa se diseña con análisis de **transformación** o de **transacción**, y se mejora con acoplamiento, cohesión y heurísticas. Los procesos del DFD ya se habían repartido antes, primero entre procesadores y después entre tareas.
+
+## [ED-61] ¿Cuál es la relación ideal entre el alcance de control y el alcance de efecto en el diseño estructurado?
+tipo: multiple
+examen: t2-2024#7
+fuente: Cátedra, segundo parcial de teoría 2024
+- [ ] El alcance de control debe ser mayor que el alcance de efecto
+- [ ] El alcance de control debe estar contenido dentro del alcance de efecto
+- [ ] El alcance de efecto debe ser siempre mayor que el alcance de control
+- [ ] El alcance de efecto y el alcance de control son inversamente proporcionales
+- [x] El alcance de efecto debe estar contenido dentro del alcance de control
+> **Efecto**: los módulos que dependen de una decisión. **Control**: el módulo que decide y todos sus subordinados. Los afectados tienen que estar **por debajo** de quien decide. «Mayor que» no alcanza: podría ser más grande y no contenerlo.
+
+## [ED-62] Dado el siguiente diagrama marcar las afirmaciones verdaderas
+tipo: multiple
+examen: r2-2024#15
+fuente: Cátedra, segundo recuperatorio de teoría 2024. El diagrama está vuelto a dibujar
+![Diagrama de estructura: Actualizar Archivo llama a Ingresar línea de pantalla, a Obtener Campo Editado y a Actualizar Registro. Obtener Campo Editado llama a Formatear Campo y a Editar Campo](../assets/diagramas/teo-editar-campo.svg)
+- [x] El módulo «Actualizar Archivo» es el que se ejecutará primero
+- [ ] El *fan out* del módulo «Obtener Campo Editado» es 3
+- [x] «otra línea» es un flujo de control
+- [ ] El alcance de control de «Obtener campo editado» es «Formatear campo» y «Editar Campo»
+> El *fan out* cuenta a cuántos módulos **llama**: son 2. «Otra línea» tiene el círculo **lleno**, que es control; vacío es dato. Al alcance de control le falta **el propio módulo**: es él más sus subordinados.

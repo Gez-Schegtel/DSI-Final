@@ -15,7 +15,7 @@ subtitle: "Correcciones reales de finales y parciales"
 > 9. Caminos alternativos **sin título** o sin describir.
 > 10. Tarjetas CRC con **una sola responsabilidad** o sin el colaborador evidente.
 
-Lo que está entre comillas son observaciones **literales** de exámenes corregidos entre 2020 y 2021. La columna «Qué hacer» es propia. Las *pautas* salen de un resumen de estudiantes que cursaron con Gaona. Lo más nuevo es lo que se corrigió [en clase](que-descuentan.md#lo-que-corrigen-en-clase) en 2024.
+Lo que está entre comillas son observaciones **literales** de exámenes corregidos entre 2020 y 2023. La columna «Qué hacer» es propia. Las *pautas* salen de un resumen de estudiantes que cursaron con Gaona. Lo más nuevo es lo que se corrigió [en clase](que-descuentan.md#lo-que-corrigen-en-clase) en 2024.
 
 ## Casos de uso
 
@@ -40,6 +40,8 @@ Lo que está entre comillas son observaciones **literales** de exámenes corregi
 | «Está incompleto», sobre «5.a El cliente selecciona tarjeta de débito. Vuelve al 6» | Contá **qué cambia**. Un alternativo sin pasos propios no dice nada |
 | «¿Qué sucede si es un equipo que ya inscribió la persona?» | El primer alternativo que hay que pensar es el **duplicado** |
 | Alternativos sin título o sin describir | Cada uno lleva **título**, el paso en el que se abre y a dónde vuelve |
+| «¿De vuelta debería ingresar todo?» (2023) | El alternativo volvía a un paso que obligaba a cargar todo otra vez. Volvé al paso **justo** |
+| «Fin del CU» (2023) | Lo agregó la cátedra abajo del último paso. El camino estándar tiene que decir dónde **termina** |
 
 ## Tarjetas CRC
 
@@ -71,7 +73,7 @@ Lo que está entre comillas son observaciones **literales** de exámenes corregi
 
 ## Secuencia
 
-Es el punto que más vale y donde más se pierde.
+Es donde más se pierde, y hasta 2023 fue el punto que más valía.
 
 | Observación | Qué hacer |
 |:---|:---|
@@ -107,10 +109,14 @@ Dos pautas más:
 
 ## Cuánto se perdió en cada punto
 
-Puntajes reales, para ver dónde se va la nota:
+Puntajes reales, para ver dónde se va la nota.
+
+> [!WARNING] El punto que no entregás es el que más caro sale
+> El final de [abril de 2023](../practico/repuestos-de-motos.md#que-le-corrigieron-a-una-entrega-real) que se conserva tiene **28 de 30** en casos de uso y descripción, y está **desaprobado con 40**: no entregó las clases (25) ni el informe (15). Repartí el tiempo antes de empezar y dejá algo escrito en todos.
 
 | Examen | Punto | Nota | Por qué |
 |:---|:---|:---:|:---|
+| Final de abril de 2023 | Secuencia | 12 de 30 | Sin el diagrama de clases, no se puede ver si las operaciones existen |
 | Segundo parcial 2021 | Secuencia | 15 de 28 | Clientes que no se usan, forma de pago que nadie pide, pago sin registrar |
 | Primer parcial 2021 | Secuencia | 17 de 35 | Buscaba lo activo donde no estaba y no lo agregaba al usuario |
 | Primer parcial 2021, otra entrega | Secuencia | 25 de 35 | Un objeto que nadie llamó mandaba mensajes, y faltaba el `break`. Sacó 78 en total: **un 7** |
@@ -223,7 +229,9 @@ De entradas y salidas, sobre informes, Warnier y mapas de navegación:
 - [ ] Ninguna entidad le manda mensajes al control.
 - [ ] Los nombres de la secuencia **existen** en el diagrama de clases, con los mismos parámetros.
 - [ ] Hay un `alt` donde algo puede fallar, con el mensaje a la persona.
+- [ ] La máquina de estados es de **una** clase, con inicial, final y un evento en cada flecha.
 - [ ] La pantalla tiene título, rótulos, botón principal y un mensaje de error de ejemplo.
+- [ ] Hay **algo** escrito en cada punto que vale puntos.
 - [ ] El propósito de cada CRC dice algo que el nombre de la clase no decía.
 
-*Fuentes: final de noviembre de 2021 (Glam Eventos), primer y segundo parcial de 2020 (Off-Side) y de 2021 (Músculo) con correcciones de la cátedra; clases grabadas del 16 y el 23 de junio, del 11 y el 25 de agosto y del 1 de septiembre de 2021, y del 12 de junio y del 21 de agosto de 2024; anotaciones de las clases de abril, agosto y septiembre de 2020, y pautas del resumen de estudiantes, de la carpeta «Material para final» que comparten los estudiantes.*
+*Fuentes: finales de noviembre de 2021 (Glam Eventos) y de abril de 2023 (repuestos de motos), primer y segundo parcial de 2020 (Off-Side) y de 2021 (Músculo) con correcciones de la cátedra; clases grabadas del 16 y el 23 de junio, del 11 y el 25 de agosto y del 1 de septiembre de 2021, y del 12 de junio y del 21 de agosto de 2024; anotaciones de las clases de abril, agosto y septiembre de 2020, y pautas del resumen de estudiantes, de la carpeta «Material para final» que comparten los estudiantes.*

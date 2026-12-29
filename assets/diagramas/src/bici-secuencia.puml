@@ -1,0 +1,45 @@
+@startuml
+!include _estilo.iuml
+skinparam sequenceMessageAlign center
+hide footbox
+actor "Usuario" as A
+participant ":UIReservarVehiculo" as UI
+participant ":CTRLReservarVehiculo" as C
+participant ":ServicioAlquiler" as S
+participant "LE(e): Estacion" as E
+participant ":CTRLSesion" as CS
+participant "u: Usuario" as U
+create C
+A --> C : create()
+activate C
+create UI
+C --> UI : create()
+C -> S ++ : getEstaciones()
+return LE
+C -> UI ++ : mostrarEstaciones(LE)
+UI -> A : estaciones y ubicación
+A --> UI : estación
+UI -> C : elegirEstacion(e)
+deactivate UI
+ref over C, E : Buscar vehículos disponibles\n(devuelve LVD)
+C -> UI ++ : mostrarVehiculos(LVD)
+UI -> A : vehículos disponibles
+A --> UI : vehículo
+UI -> C : elegirVehiculo(v)
+deactivate UI
+C -> CS ++ : getUsuario()
+return u
+ref over C, U : Verificar si puede reservar\n(devuelve verdadero)
+C -> UI ++ : mostrarResumen(v, e)
+UI -> A : resumen
+A --> UI : confirma
+UI -> C : confirmar()
+deactivate UI
+ref over C, U : Registrar reserva\n(devuelve r)
+C -> UI ++ : mostrarConfirmacion(r)
+UI -> A : número y hora límite
+deactivate UI
+C -> UI : destroy()
+destroy UI
+destroy C
+@enduml
